@@ -1,0 +1,239 @@
+{
+  "make": "rivian",
+  "colors": {
+    "A1AJ": {
+      "slug": "midnight-metallic",
+      "name": "Midnight Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "A1AL": {
+      "slug": "la-silver-metallic",
+      "name": "La Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "A1AM": {
+      "slug": "el-cap-granite-metallic",
+      "name": "El Cap Granite Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "A1AN": {
+      "slug": "forest-green-metallic",
+      "name": "Forest Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "A1AP": {
+      "slug": "red-canyon-metallic",
+      "name": "Red Canyon Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "A1BH": {
+      "slug": "launch-green-metallic",
+      "name": "Launch Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "A1BL": {
+      "slug": "limestone-metallic",
+      "name": "Limestone Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "A1BP": {
+      "slug": "compass-yellow",
+      "name": "Compass Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "B6A": {
+      "slug": "rivian-black",
+      "name": "Rivian Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "EXP003": {
+      "slug": "glacier-white",
+      "name": "Glacier White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "EXP007": {
+      "slug": "rivian-blue-metallic",
+      "name": "Rivian Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "EXP012": {
+      "slug": "squid-ink",
+      "name": "Squid Ink",
+      "hex": "#6F7377",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "r1s",
+      "display_name": "R1S",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "R1S"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "A1AJ",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AL",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AM",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AN",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AP",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1BH",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "A1BL",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "A1BP",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "B6A",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "EXP003",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "EXP007",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "EXP012",
+              "from": 2023,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "r1t",
+      "display_name": "R1T",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "R1T"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "A1AJ",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AL",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AM",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AN",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1AP",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "A1BH",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "A1BL",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "A1BP",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "B6A",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "EXP003",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "EXP007",
+              "from": 2021,
+              "to": 2024
+            },
+            {
+              "code": "EXP012",
+              "from": 2023,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

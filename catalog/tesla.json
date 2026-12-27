@@ -1,0 +1,603 @@
+{
+  "make": "tesla",
+  "colors": {
+    "1RD00": {
+      "slug": "fusion-red",
+      "name": "Fusion Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "2BK00": {
+      "slug": "obsidian-black-metallic",
+      "name": "Obsidian Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "2RD00": {
+      "slug": "radiant-red-metallic",
+      "name": "Radiant Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3BK00": {
+      "slug": "jet-black",
+      "name": "Jet Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "3OG00": {
+      "slug": "very-orange-metallic",
+      "name": "Very Orange Metallic",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "B04": {
+      "slug": "racing-green",
+      "name": "Racing Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "B105": {
+      "slug": "twilight-blue-pearl",
+      "name": "Twilight Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B115": {
+      "slug": "sterling-silver-metallic",
+      "name": "Sterling Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "B120": {
+      "slug": "electric-blue-metallic",
+      "name": "Electric Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B122": {
+      "slug": "thunder-gray-metallic",
+      "name": "Thunder Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "108E": {
+      "slug": "obsidian-black-metallic-2",
+      "name": "Obsidian Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "B101E": {
+      "slug": "ocean-blue-pearl-metallic",
+      "name": "Ocean Blue Pearl Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "E211RU415T": {
+      "slug": "sunset-red-pearl-new-red-pearl",
+      "name": "Sunset Red Pearl / New Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "MSS": {
+      "slug": "starlight-silver-metallic",
+      "name": "Starlight Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "NEU101E": {
+      "slug": "pearl-multicoat-pearl",
+      "name": "Pearl Multicoat Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "NEU105E": {
+      "slug": "solid-black",
+      "name": "Solid Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "NEU112E": {
+      "slug": "midnight-silver-pearl-metallic",
+      "name": "Midnight Silver Pearl Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "PMMR": {
+      "slug": "sunset-red-pearl-new-red-pearl-2",
+      "name": "Sunset Red Pearl / New Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "PPSR": {
+      "slug": "signature-red-pearl",
+      "name": "Signature Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "R-113E": {
+      "slug": "ultra-red-metallic",
+      "name": "Ultra Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "E100E": {
+      "slug": "sycamore-brown-metallic",
+      "name": "Sycamore Brown Metallic",
+      "hex": "#5C4738",
+      "aliases": []
+    },
+    "E211AU322T": {
+      "slug": "dolphin-gray-metallic",
+      "name": "Dolphin Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "NEU-104E": {
+      "slug": "dolphin-grey-metallic",
+      "name": "Dolphin Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "PBCW": {
+      "slug": "catalina-white",
+      "name": "Catalina White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "PMSG": {
+      "slug": "sequoia-green-metallic",
+      "name": "Sequoia Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "PN01": {
+      "slug": "stealth-grey-metallic",
+      "name": "Stealth Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "R211BU223T": {
+      "slug": "pacific-blue-pearl",
+      "name": "Pacific Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "NEU-119E": {
+      "slug": "onyx-black-matte",
+      "name": "Onyx Black Matte",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "PMMB": {
+      "slug": "pacific-blue-pearl-2",
+      "name": "Pacific Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "NEU262E": {
+      "slug": "quicksilver-metallic",
+      "name": "Quicksilver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "PR00": {
+      "slug": "crimson-red-pearl",
+      "name": "Crimson Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "roadster",
+      "display_name": "Roadster",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Roadster"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2007,
+            "to": 2012
+          },
+          "colors": [
+            {
+              "code": "1RD00",
+              "from": 2010,
+              "to": 2012
+            },
+            {
+              "code": "2BK00",
+              "from": 2007,
+              "to": 2012
+            },
+            {
+              "code": "2RD00",
+              "from": 2010,
+              "to": 2012
+            },
+            {
+              "code": "3BK00",
+              "from": 2007,
+              "to": 2012
+            },
+            {
+              "code": "3OG00",
+              "from": 2010,
+              "to": 2012
+            },
+            {
+              "code": "B04",
+              "from": 2007,
+              "to": 2012
+            },
+            {
+              "code": "B105",
+              "from": 2010,
+              "to": 2012
+            },
+            {
+              "code": "B115",
+              "from": 2010,
+              "to": 2012
+            },
+            {
+              "code": "B120",
+              "from": 2007,
+              "to": 2012
+            },
+            {
+              "code": "B122",
+              "from": 2010,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-3",
+      "display_name": "Model 3",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Model 3"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "108E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "B101E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "E211RU415T",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "MSS",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU101E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU105E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU112E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PMMR",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "PPSR",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "R-113E",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-s",
+      "display_name": "Model S",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Model S"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "108E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "B101E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "E100E",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "E211AU322T",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "E211RU415T",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "MSS",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU-104E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU101E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU105E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU112E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PBCW",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "PMMR",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "PMSG",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "PN01",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PPSR",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "R-113E",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "R211BU223T",
+              "from": 2011,
+              "to": 2018
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-x",
+      "display_name": "Model X",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Model X"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "108E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "B101E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "E100E",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "E211RU415T",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "MSS",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU-119E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU101E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU105E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "NEU112E",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PBCW",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "PMMB",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "PMMR",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "PN01",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PPSR",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "R-113E",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "R211BU223T",
+              "from": 2018,
+              "to": 2018
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-y",
+      "display_name": "Model Y",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Model Y"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "B101E",
+              "from": 2018,
+              "to": 2024
+            },
+            {
+              "code": "MSS",
+              "from": 2018,
+              "to": 2024
+            },
+            {
+              "code": "NEU101E",
+              "from": 2018,
+              "to": 2024
+            },
+            {
+              "code": "NEU105E",
+              "from": 2018,
+              "to": 2024
+            },
+            {
+              "code": "NEU112E",
+              "from": 2018,
+              "to": 2024
+            },
+            {
+              "code": "NEU262E",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PMMR",
+              "from": 2011,
+              "to": 2024
+            },
+            {
+              "code": "PPSR",
+              "from": 2011,
+              "to": 2024
+            },
+            {
+              "code": "PR00",
+              "from": 2024,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

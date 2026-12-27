@@ -1,0 +1,2516 @@
+{
+  "make": "buick",
+  "colors": {
+    "140X": {
+      "slug": "abalone-white-mica",
+      "name": "Abalone White Mica",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "8555": {
+      "slug": "black",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "8624": {
+      "slug": "olympic-white",
+      "name": "Olympic White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "GB8-384A": {
+      "slug": "stellar-black-metallic",
+      "name": "Stellar Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "15": {
+      "slug": "cashmere-metallic",
+      "name": "Cashmere Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "19N": {
+      "slug": "black-2",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "257C": {
+      "slug": "dark-toreador-metallic",
+      "name": "Dark Toreador Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "49": {
+      "slug": "light-sandrift-metallic",
+      "name": "Light Sandrift Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "519F": {
+      "slug": "galaxy-silver-metallic",
+      "name": "Galaxy Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "528F": {
+      "slug": "dark-bronzemist-metallic",
+      "name": "Dark Bronzemist Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "6246": {
+      "slug": "dark-argent-metallic",
+      "name": "Dark Argent Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "703J": {
+      "slug": "superior-blue-metallic",
+      "name": "Superior Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "76": {
+      "slug": "dark-bronzemist-metallic-2",
+      "name": "Dark Bronzemist Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "817K": {
+      "slug": "sport-red-metallic",
+      "name": "Sport Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "8554": {
+      "slug": "white",
+      "name": "White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "88": {
+      "slug": "medium-spiral-gray-metallic",
+      "name": "Medium Spiral Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "9539": {
+      "slug": "medium-green-metallic",
+      "name": "Medium Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "G56": {
+      "slug": "stealth-gray-metallic",
+      "name": "Stealth Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "GCD": {
+      "slug": "bright-white",
+      "name": "Bright White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "WA5322": {
+      "slug": "light-driftwood-metallic",
+      "name": "Light Driftwood Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA648H": {
+      "slug": "dark-otter-metallic",
+      "name": "Dark Otter Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA931L": {
+      "slug": "blue-ice-metallic",
+      "name": "Blue Ice Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WA994L": {
+      "slug": "light-tarnished-silver-metallic",
+      "name": "Light Tarnished Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "9789": {
+      "slug": "light-gray-metallic",
+      "name": "Light Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "25": {
+      "slug": "dark-ming-blue-metallic",
+      "name": "Dark Ming Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "GKR-254K": {
+      "slug": "typhoon-metallic-2",
+      "name": "Typhoon Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GLU": {
+      "slug": "darkmoon-blue-metallic",
+      "name": "Darkmoon Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "GNT-170H": {
+      "slug": "cherry-red-metallic",
+      "name": "Cherry Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "GXD-130H": {
+      "slug": "sharkskin-1-metallic",
+      "name": "Sharkskin 1 Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GXP": {
+      "slug": "cosmonaut-i-metallic",
+      "name": "Cosmonaut I Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GZA": {
+      "slug": "sharkskin-2-metallic",
+      "name": "Sharkskin 2 Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GZC": {
+      "slug": "opulent-metallic-2",
+      "name": "Opulent Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA133H": {
+      "slug": "truffle-metallic-1",
+      "name": "Truffle Metallic 1",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA186J": {
+      "slug": "night-shade-2-metallic",
+      "name": "Night Shade 2 Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA192J": {
+      "slug": "grey-metallic",
+      "name": "Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WA472B": {
+      "slug": "abalone-white-2-mica",
+      "name": "Abalone White 2 Mica",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "WA892T": {
+      "slug": "daydream-beige-metallic",
+      "name": "Daydream Beige Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "WA8945": {
+      "slug": "charcoal-gray-metallic",
+      "name": "Charcoal Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "180H": {
+      "slug": "sharkskin-3-metallic",
+      "name": "Sharkskin 3 Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "430E": {
+      "slug": "pow-zinga-3-pearl-metallic",
+      "name": "Pow Zinga 3 Pearl Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "506B": {
+      "slug": "black-meet-kettle-metallic-3",
+      "name": "Black Meet Kettle Metallic 3",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "GEJ-293F": {
+      "slug": "cinnabar-metallic",
+      "name": "Cinnabar Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GFM-294F": {
+      "slug": "cinnabar-metallic-2",
+      "name": "Cinnabar Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GIW": {
+      "slug": "graystone-metallic",
+      "name": "Graystone Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "GKN": {
+      "slug": "marina-3-metallic",
+      "name": "Marina 3 Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GP5": {
+      "slug": "branco-abalone-metallic",
+      "name": "Branco Abalone Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA190J": {
+      "slug": "copper-ice-metallic",
+      "name": "Copper Ice Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA193J": {
+      "slug": "ocean-blue-metallic",
+      "name": "Ocean Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "GAS": {
+      "slug": "apex-red-solid",
+      "name": "Apex Red Solid",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "WA185J": {
+      "slug": "truffle-2-metallic",
+      "name": "Truffle 2 Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9243": {
+      "slug": "gunmetal-metallic",
+      "name": "Gunmetal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "654G": {
+      "slug": "cypress-metallic-2",
+      "name": "Cypress Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9260": {
+      "slug": "victory-red",
+      "name": "Victory Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "GZK-183H": {
+      "slug": "zephyr-metallic-2",
+      "name": "Zephyr Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA207D": {
+      "slug": "dark-charcoal",
+      "name": "Dark Charcoal",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "408G": {
+      "slug": "medium-red-metallic",
+      "name": "Medium Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "529F": {
+      "slug": "dark-bronzemist-metallic-3",
+      "name": "Dark Bronzemist Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "810K": {
+      "slug": "dark-meander-metallic",
+      "name": "Dark Meander Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "811K": {
+      "slug": "berry-metallic",
+      "name": "Berry Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9529": {
+      "slug": "dark-polo-green-metallic",
+      "name": "Dark Polo Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "GBN": {
+      "slug": "white-diamond-pearl",
+      "name": "White Diamond Pearl",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "WA417G": {
+      "slug": "medium-blue-metallic",
+      "name": "Medium Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WA534F": {
+      "slug": "light-bronzemist-metallic",
+      "name": "Light Bronzemist Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA609H": {
+      "slug": "silverleaf-metallic",
+      "name": "Silverleaf Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "WA702F": {
+      "slug": "medium-dark-gray",
+      "name": "Medium Dark Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WA806K": {
+      "slug": "silver-steel-gray-metallic",
+      "name": "Silver Steel Gray Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "961L": {
+      "slug": "white-gold-pearl",
+      "name": "White Gold Pearl",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "WA183E": {
+      "slug": "stealth-gray",
+      "name": "Stealth Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WA984L": {
+      "slug": "green-jewel-frost-metallic",
+      "name": "Green Jewel Frost Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "59": {
+      "slug": "granite-metallic",
+      "name": "Granite Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "379E": {
+      "slug": "red-tint-coat-metallic",
+      "name": "Red Tint Coat Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "38": {
+      "slug": "emerald-jewel-metallic",
+      "name": "Emerald Jewel Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA391E": {
+      "slug": "storm-gray-metallic",
+      "name": "Storm Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WA805K": {
+      "slug": "dark-spiral-gray-metallic",
+      "name": "Dark Spiral Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WA9792": {
+      "slug": "indigo-blue-metallic",
+      "name": "Indigo Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WA208M": {
+      "slug": "blue-frost-metallic",
+      "name": "Blue Frost Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WA619H": {
+      "slug": "graymist-metallic",
+      "name": "Graymist Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WA822K": {
+      "slug": "cappuccino-frost-metallic",
+      "name": "Cappuccino Frost Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA919L": {
+      "slug": "dark-steel-blue-metallic",
+      "name": "Dark Steel Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WA305D": {
+      "slug": "opal-blue-metallic",
+      "name": "Opal Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "43": {
+      "slug": "emerald-green-metallic",
+      "name": "Emerald Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "246K": {
+      "slug": "hysteria-metallic-2",
+      "name": "Hysteria Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GKM-248K": {
+      "slug": "drift-metallic-2",
+      "name": "Drift Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA249K": {
+      "slug": "reef-metallic",
+      "name": "Reef Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "WA299F": {
+      "slug": "flare-metallic-2",
+      "name": "Flare Metallic 2",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "170D": {
+      "slug": "ocean-metallic",
+      "name": "Ocean Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GAG-221K": {
+      "slug": "habanero",
+      "name": "Habanero",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GK7": {
+      "slug": "ocean-blue-metallic-2",
+      "name": "Ocean Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "L50S": {
+      "slug": "pull-me-over-red-4",
+      "name": "Pull Me Over Red 4",
+      "hex": "#B31F2B",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "cascada",
+      "display_name": "Cascada",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cascada"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "140X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "century",
+      "display_name": "Century",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Century"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "257C",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "49",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "519F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "528F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "703J",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "76",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "817K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8554",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "88",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "9539",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "G56",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA5322",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA648H",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA931L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "electra",
+      "display_name": "Electra",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Electra"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "257C",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "9789",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GCD",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enclave",
+      "display_name": "Enclave",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Enclave"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "140X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GKR-254K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GLU",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GNT-170H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GXD-130H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GXP",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZA",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZC",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA133H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA186J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA192J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA472B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA892T",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA8945",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "encore",
+      "display_name": "Encore",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Encore"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "140X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "180H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "430E",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "506B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GEJ-293F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GFM-294F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GIW",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GKN",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GP5",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZA",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA190J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA193J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA8945",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "envision",
+      "display_name": "Envision",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Envision"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "180H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "430E",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "GAS",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GEJ-293F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZA",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZC",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA185J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA472B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA892T",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA8945",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lacrosse",
+      "display_name": "Lacrosse",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Lacrosse"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "140X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "180H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "519F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "654G",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "703J",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "817K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8554",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "88",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "9260",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "G56",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GEJ-293F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GKR-254K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GLU",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZA",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZC",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZK-183H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA186J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA207D",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA472B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA892T",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA8945",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA931L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lesabre",
+      "display_name": "Lesabre",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Lesabre"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "25",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "257C",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "408G",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "519F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "528F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "529F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "810K",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "811K",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8554",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "9529",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "9789",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GBN",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GCD",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA417G",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA534F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA609H",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA702F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA806K",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA8945",
+              "from": 2003,
+              "to": 2022
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lucerne",
+      "display_name": "Lucerne",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Lucerne"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8554",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "9260",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "961L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA183E",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA8945",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA931L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA984L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "park-avenue",
+      "display_name": "Park Avenue",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Park Avenue"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "25",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "257C",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "408G",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "519F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "529F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "59",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "6246",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "810K",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "811K",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8554",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "9529",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GBN",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GCD",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA417G",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA534F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA609H",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA806K",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rainier",
+      "display_name": "Rainier",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Rainier"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "379E",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "38",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "408G",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "703J",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "9243",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "9260",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "9789",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "G56",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GIW",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA207D",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA391E",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA805K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA9792",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reatta",
+      "display_name": "Reatta",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Reatta"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "regal",
+      "display_name": "Regal",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Regal"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "140X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "180H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "257C",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "49",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "528F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "703J",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "76",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "88",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GEJ-293F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZK-183H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA391E",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA472B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA5322",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA648H",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA931L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rendezvous",
+      "display_name": "Rendezvous",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Rendezvous"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "408G",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "49",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "528F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "529F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "817K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "9260",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "9789",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "G56",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA207D",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA208M",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA391E",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA5322",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA619H",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA648H",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA822K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA919L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA9792",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA984L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "riviera",
+      "display_name": "Riviera",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Riviera"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "257C",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "528F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "529F",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "9243",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "9529",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "9789",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GCD",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA417G",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "roadmaster",
+      "display_name": "Roadmaster",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Roadmaster"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "49",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "9789",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GCD",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA5322",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "skylark",
+      "display_name": "Skylark",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Skylark"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "49",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2022
+            },
+            {
+              "code": "9789",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "GCD",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WA305D",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "terraza",
+      "display_name": "Terraza",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Terraza"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "15",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "25",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "38",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "43",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "528F",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "6246",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "76",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "817K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "9260",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "G56",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "GCD",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA183E",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA208M",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA822K",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA919L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA984L",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "WA994L",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "verano",
+      "display_name": "Verano",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Verano"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "140X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "180H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "19N",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "246K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "430E",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "8555",
+              "from": 1984,
+              "to": 2005
+            },
+            {
+              "code": "8624",
+              "from": 2005,
+              "to": 2025
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GEJ-293F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GKM-248K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZA",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA249K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA299F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA472B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA892T",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "catera",
+      "display_name": "Catera",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Catera"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1997,
+            "to": 1997
+          },
+          "colors": [
+            {
+              "code": "170D",
+              "from": 1997,
+              "to": 1997
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "envista",
+      "display_name": "Envista",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Envista"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2003,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "180H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "430E",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "506B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "8624",
+              "from": 2003,
+              "to": 2025
+            },
+            {
+              "code": "GAG-221K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GB8-384A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GEJ-293F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GFM-294F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GK7",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GKN",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GLU",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GP5",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GZA",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA190J",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA249K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA472B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA892T",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
