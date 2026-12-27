@@ -7161,6 +7161,36 @@
               "code": "3K4",
               "from": 1995,
               "to": 1997
+            },
+            {
+              "code": "179",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "8D8",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "3H7",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "3H4",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "147",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "045",
+              "from": 1991,
+              "to": 1995
             }
           ]
         },
@@ -7816,101 +7846,6 @@
       "alias_status": {},
       "market_names": {
         "GT": "Hiace"
-      }
-    },
-    {
-      "name": "toyota-pickup",
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1991,
-            "to": 1995
-          },
-          "colors": [
-            {
-              "code": "202",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "179",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "8E3",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "6J7",
-              "from": 1991,
-              "to": 1993
-            },
-            {
-              "code": "8D8",
-              "from": 1991,
-              "to": 1993
-            },
-            {
-              "code": "8H8",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "3H7",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "3K4",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "3H4",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "147",
-              "from": 1991,
-              "to": 1993
-            },
-            {
-              "code": "045",
-              "from": 1991,
-              "to": 1995
-            },
-            {
-              "code": "3K3",
-              "from": 1992,
-              "to": 1995
-            },
-            {
-              "code": "751",
-              "from": 1993,
-              "to": 1995
-            },
-            {
-              "code": "196",
-              "from": 1993,
-              "to": 1995
-            },
-            {
-              "code": "4M4",
-              "from": 1993,
-              "to": 1995
-            }
-          ]
-        }
-      ],
-      "display_name": "Toyota Pickup",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Toyota Pickup"
       }
     },
     {

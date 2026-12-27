@@ -2855,6 +2855,66 @@
               "code": "ABP",
               "from": 2012,
               "to": 2013
+            },
+            {
+              "code": "O9",
+              "from": 2010,
+              "to": 2011
+            },
+            {
+              "code": "N1",
+              "from": 2010,
+              "to": 2010
+            },
+            {
+              "code": "LC",
+              "from": 2010,
+              "to": 2012
+            },
+            {
+              "code": "AE2",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "K3N",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "MST",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "M9Y",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "AYE",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "AYB",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "D7U",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "SWP",
+              "from": 2013,
+              "to": 2013
+            },
+            {
+              "code": "K3R",
+              "from": 2013,
+              "to": 2013
             }
           ]
         },
@@ -2914,6 +2974,26 @@
               "code": "K3R",
               "from": 2014,
               "to": 2015
+            },
+            {
+              "code": "AE2",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "UD",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "AYE",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "AYB",
+              "from": 2014,
+              "to": 2014
             }
           ]
         },
@@ -2968,6 +3048,55 @@
               "code": "UD",
               "from": 2023,
               "to": 2024
+            }
+          ]
+        },
+        {
+          "name": "extra",
+          "years": {
+            "from": 2003,
+            "to": 2006
+          },
+          "colors": [
+            {
+              "code": "6C",
+              "from": 2003,
+              "to": 2006
+            },
+            {
+              "code": "UD",
+              "from": 2004,
+              "to": 2006
+            },
+            {
+              "code": "EB",
+              "from": 2004,
+              "to": 2006
+            },
+            {
+              "code": "4Y",
+              "from": 2004,
+              "to": 2006
+            },
+            {
+              "code": "VR",
+              "from": 2004,
+              "to": 2006
+            },
+            {
+              "code": "S5",
+              "from": 2005,
+              "to": 2006
+            },
+            {
+              "code": "1C",
+              "from": 2005,
+              "to": 2006
+            },
+            {
+              "code": "1S",
+              "from": 2005,
+              "to": 2006
             }
           ]
         }
@@ -5186,66 +5315,6 @@
       }
     },
     {
-      "name": "mohave",
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2008,
-            "to": 2014
-          },
-          "colors": [
-            {
-              "code": "D0",
-              "from": 2008,
-              "to": 2012
-            },
-            {
-              "code": "IM",
-              "from": 2008,
-              "to": 2012
-            },
-            {
-              "code": "3D",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "UD",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "EB",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "QG",
-              "from": 2009,
-              "to": 2010
-            },
-            {
-              "code": "IY",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "O9",
-              "from": 2009,
-              "to": 2011
-            }
-          ]
-        }
-      ],
-      "display_name": "Mohave",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Mohave"
-      }
-    },
-    {
       "name": "borrego",
       "generations": [
         {
@@ -5312,209 +5381,6 @@
       },
       "market_names": {
         "GT": "Borrego"
-      }
-    },
-    {
-      "name": "cerato",
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2003,
-            "to": 2006
-          },
-          "colors": [
-            {
-              "code": "6C",
-              "from": 2003,
-              "to": 2006
-            },
-            {
-              "code": "UD",
-              "from": 2004,
-              "to": 2006
-            },
-            {
-              "code": "EB",
-              "from": 2004,
-              "to": 2006
-            },
-            {
-              "code": "4Y",
-              "from": 2004,
-              "to": 2006
-            },
-            {
-              "code": "VR",
-              "from": 2004,
-              "to": 2006
-            },
-            {
-              "code": "S5",
-              "from": 2005,
-              "to": 2006
-            },
-            {
-              "code": "1C",
-              "from": 2005,
-              "to": 2006
-            },
-            {
-              "code": "1S",
-              "from": 2005,
-              "to": 2006
-            }
-          ]
-        },
-        {
-          "name": "2g",
-          "years": {
-            "from": 2007,
-            "to": 2012
-          },
-          "colors": [
-            {
-              "code": "D0",
-              "from": 2008,
-              "to": 2012
-            },
-            {
-              "code": "IY",
-              "from": 2008,
-              "to": 2012
-            },
-            {
-              "code": "O9",
-              "from": 2008,
-              "to": 2011
-            },
-            {
-              "code": "3D",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "N1",
-              "from": 2009,
-              "to": 2010
-            },
-            {
-              "code": "UD",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "IR",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "EB",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "LC",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "HO",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "IM",
-              "from": 2009,
-              "to": 2012
-            },
-            {
-              "code": "DRR",
-              "from": 2011,
-              "to": 2012
-            }
-          ]
-        },
-        {
-          "name": "3g",
-          "years": {
-            "from": 2013,
-            "to": 2015
-          },
-          "colors": [
-            {
-              "code": "AE2",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "ABP",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "3D",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "UD",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "K3N",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "MST",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "M9Y",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "AYE",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "AYB",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "D7U",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "DRR",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "SWP",
-              "from": 2013,
-              "to": 2014
-            },
-            {
-              "code": "K3R",
-              "from": 2013,
-              "to": 2014
-            }
-          ]
-        }
-      ],
-      "display_name": "Cerato",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Cerato"
       }
     },
     {
