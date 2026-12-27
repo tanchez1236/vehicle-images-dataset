@@ -3449,6 +3449,24 @@
       "slug": "terrabeige-metallic",
       "name": "Terrabeige Metallic",
       "hex": "#BFAF97"
+    },
+    "9950": {
+      "slug": "black-magic-pearl",
+      "name": "Black Magic Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "A1SL": {
+      "slug": "schwarz",
+      "name": "Schwarz",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LY3D": {
+      "slug": "tornadorot",
+      "name": "Tornadorot",
+      "hex": "#6F7377",
+      "aliases": []
     }
   },
   "models": [
@@ -8986,7 +9004,33 @@
             "from": 1991,
             "to": 1998
           },
-          "colors": []
+          "colors": [
+            {
+              "code": "9950",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "A1SL",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "B9A",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "D8",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "LY3D",
+              "from": 1991,
+              "to": 1998
+            }
+          ]
         },
         {
           "name": "2g",

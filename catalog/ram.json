@@ -1,0 +1,995 @@
+{
+  "make": "ram",
+  "colors": {
+    "103": {
+      "slug": "black-gray",
+      "name": "Black Gray",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "154": {
+      "slug": "carbon-black-metallic",
+      "name": "Carbon Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "212": {
+      "slug": "broom-yellow",
+      "name": "Broom Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "224": {
+      "slug": "graphite-gray",
+      "name": "Graphite Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "3432": {
+      "slug": "flame-red",
+      "name": "Flame Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3548": {
+      "slug": "amber-red-metallic",
+      "name": "Amber Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3603": {
+      "slug": "flame-red-2",
+      "name": "Flame Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "5389": {
+      "slug": "steel-blue",
+      "name": "Steel Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "601": {
+      "slug": "black",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "708": {
+      "slug": "silver-gray",
+      "name": "Silver Gray",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "830": {
+      "slug": "aqua-green",
+      "name": "Aqua Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "957": {
+      "slug": "vanda-blue",
+      "name": "Vanda Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "AB5": {
+      "slug": "electric-blue-pearl",
+      "name": "Electric Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "AC10812": {
+      "slug": "bright-white",
+      "name": "Bright White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "AJC": {
+      "slug": "light-khaki-metallic",
+      "name": "Light Khaki Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "ARH": {
+      "slug": "inferno-red-crystal-pearl",
+      "name": "Inferno Red Crystal Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "ARJ": {
+      "slug": "inferno-red-crystal-pearl-2",
+      "name": "Inferno Red Crystal Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "AT97HAV": {
+      "slug": "dark-charcoal-pearl",
+      "name": "Dark Charcoal Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "AU106BWA": {
+      "slug": "viper-bright-white",
+      "name": "Viper Bright White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "AU106WYR": {
+      "slug": "viper-race-yellow",
+      "name": "Viper Race Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "AY110VYH": {
+      "slug": "solar-yellow",
+      "name": "Solar Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "AY112FQD": {
+      "slug": "surf-blue-pearl",
+      "name": "Surf Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "AY120WEL": {
+      "slug": "inferno-red-pearl",
+      "name": "Inferno Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "AY95PR4": {
+      "slug": "poppy-red",
+      "name": "Poppy Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "AY95SW1": {
+      "slug": "stone-white",
+      "name": "Stone White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "AY97AXR": {
+      "slug": "brilliant-black-pearl",
+      "name": "Brilliant Black Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "BSL": {
+      "slug": "warm-silver-metallic-matte-low-gloss",
+      "name": "Warm Silver Metallic Matte - Low Gloss",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "CB6": {
+      "slug": "marine-blue-pearl",
+      "name": "Marine Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "CD7": {
+      "slug": "dark-slate-matte-low-gloss",
+      "name": "Dark Slate Matte - Low Gloss",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "DBM": {
+      "slug": "steel-blue-metallic",
+      "name": "Steel Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "DT2712": {
+      "slug": "yellow",
+      "name": "Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "EDA": {
+      "slug": "light-graystone-pearl",
+      "name": "Light Graystone Pearl",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "ERS": {
+      "slug": "venom-red-pearl",
+      "name": "Venom Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "FHF": {
+      "slug": "crimson-crystal-pearl",
+      "name": "Crimson Crystal Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "FHG": {
+      "slug": "plum-crazy-pearl",
+      "name": "Plum Crazy Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "FKG": {
+      "slug": "light-sandstone-metallic",
+      "name": "Light Sandstone Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "FKL": {
+      "slug": "austin-tan-pearl",
+      "name": "Austin Tan Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "FLC": {
+      "slug": "hemi-orange-pearl",
+      "name": "Hemi Orange Pearl",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "GBS": {
+      "slug": "deep-water-blue-pearl",
+      "name": "Deep Water Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "GFG": {
+      "slug": "optic-green-pearl",
+      "name": "Optic Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "GGS": {
+      "slug": "snakeskin-green-pearl",
+      "name": "Snakeskin Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "GK3": {
+      "slug": "viper-bright-orange-pearl",
+      "name": "Viper Bright Orange Pearl",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "GUV": {
+      "slug": "dark-cordovan-metallic",
+      "name": "Dark Cordovan Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "HBV": {
+      "slug": "blackberry-pearl",
+      "name": "Blackberry Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "HD3": {
+      "slug": "brilliant-silver-metallic",
+      "name": "Brilliant Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "HGN": {
+      "slug": "natural-green-pearl",
+      "name": "Natural Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "HGR": {
+      "slug": "anaconda-green-pearl",
+      "name": "Anaconda Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "JRP": {
+      "slug": "deep-cherry-red-crystal-pearl",
+      "name": "Deep Cherry Red Crystal Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "MS2": {
+      "slug": "bright-silver-metallic",
+      "name": "Bright Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "P01": {
+      "slug": "arctic-white",
+      "name": "Arctic White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "P02": {
+      "slug": "black-blue",
+      "name": "Black Blue",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "P03": {
+      "slug": "calcite-yellow",
+      "name": "Calcite Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "P07": {
+      "slug": "stone-gray",
+      "name": "Stone Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "P12": {
+      "slug": "coca-cola-red",
+      "name": "Coca Cola Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "P18": {
+      "slug": "ups-brown",
+      "name": "Ups Brown",
+      "hex": "#5C4738",
+      "aliases": []
+    },
+    "P41": {
+      "slug": "jet-black",
+      "name": "Jet Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "PA4": {
+      "slug": "silver-steel-metallic",
+      "name": "Silver Steel Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "PAF": {
+      "slug": "hibiscus-red",
+      "name": "Hibiscus Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "PAM": {
+      "slug": "velvet-red",
+      "name": "Velvet Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "PBC": {
+      "slug": "viper-bright-blue-pearl",
+      "name": "Viper Bright Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "PBL": {
+      "slug": "modern-blue-pearl",
+      "name": "Modern Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "PBM": {
+      "slug": "jasper-blue-metallic",
+      "name": "Jasper Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "PBW": {
+      "slug": "sapphire-blue-pearl",
+      "name": "Sapphire Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "PCH": {
+      "slug": "brilliant-blue",
+      "name": "Brilliant Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "PDM": {
+      "slug": "mineral-gray-metallic",
+      "name": "Mineral Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "PDR": {
+      "slug": "graphite-metallic",
+      "name": "Graphite Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PDT": {
+      "slug": "dark-titanium-metallic",
+      "name": "Dark Titanium Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PHP": {
+      "slug": "furious-fuchsia-pearl",
+      "name": "Furious Fuchsia Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PPL": {
+      "slug": "melbourne-green-pearl",
+      "name": "Melbourne Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "PQN": {
+      "slug": "city-teal-metallic",
+      "name": "City Teal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PRC": {
+      "slug": "caliente-red-pearl",
+      "name": "Caliente Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "PTW": {
+      "slug": "rugged-brown-pearl",
+      "name": "Rugged Brown Pearl",
+      "hex": "#5C4738",
+      "aliases": []
+    },
+    "PV6": {
+      "slug": "sunburst-orange-pearl",
+      "name": "Sunburst Orange Pearl",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "PVG": {
+      "slug": "mango-tango-pearl",
+      "name": "Mango Tango Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PY2655": {
+      "slug": "light-ivory-cream",
+      "name": "Light Ivory Cream",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PY5269": {
+      "slug": "omaha-orange",
+      "name": "Omaha Orange",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "PYB": {
+      "slug": "detonator-yellow",
+      "name": "Detonator Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "RN": {
+      "slug": "viper-red",
+      "name": "Viper Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "RXF": {
+      "slug": "jet-black-matte",
+      "name": "Jet Black Matte",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "SBE": {
+      "slug": "viper-gts-blue-pearl",
+      "name": "Viper Gts Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "UG": {
+      "slug": "white-gold-metallic",
+      "name": "White Gold Metallic",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "VA9": {
+      "slug": "viper-silver-metallic",
+      "name": "Viper Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "X13": {
+      "slug": "black-2",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "X3": {
+      "slug": "viper-black",
+      "name": "Viper Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "XBQ": {
+      "slug": "steel-blue-pearl",
+      "name": "Steel Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "XS9": {
+      "slug": "dark-gray-metallic",
+      "name": "Dark Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "ZR3": {
+      "slug": "torred",
+      "name": "Torred",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "ZSP": {
+      "slug": "deep-gray",
+      "name": "Deep Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "1500",
+      "display_name": "1500",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "1500"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1994,
+            "to": 2010
+          },
+          "colors": [
+            {
+              "code": "103",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "154",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "212",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "224",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "3432",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "3548",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "3603",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "5389",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "601",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "708",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "830",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "957",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AB5",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AC10812",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AJC",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "ARH",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "ARJ",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AT97HAV",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AU106BWA",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AU106WYR",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AY110VYH",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AY112FQD",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AY120WEL",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AY95PR4",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AY95SW1",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "AY97AXR",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "BSL",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "CB6",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "CD7",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "DBM",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "DT2712",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "EDA",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "ERS",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "FHF",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "FHG",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "FKG",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "FKL",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "FLC",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "GBS",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "GFG",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "GGS",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "GK3",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "GUV",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "HBV",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "HD3",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "HGN",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "HGR",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "JRP",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "MS2",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P01",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P02",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P03",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P07",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P12",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P18",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "P41",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PA4",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PAF",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PAM",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PBC",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PBL",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PBM",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PBW",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PCH",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PDM",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PDR",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PDT",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PHP",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PPL",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PQN",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PRC",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PTW",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PV6",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PVG",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PY2655",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PY5269",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "PYB",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "RN",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "RXF",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "SBE",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "UG",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "VA9",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "X13",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "X3",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "XBQ",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "XS9",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "ZR3",
+              "from": 1994,
+              "to": 2010
+            },
+            {
+              "code": "ZSP",
+              "from": 1994,
+              "to": 2010
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
