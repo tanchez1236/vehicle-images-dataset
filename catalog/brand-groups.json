@@ -1,10 +1,76 @@
 {
-  "american": ["chevrolet", "ford", "gmc", "dodge", "ram", "jeep"],
-  "european": ["volkswagen", "audi", "bmw", "mercedes-benz", "peugeot", "renault", "citroen", "fiat", "seat", "land-rover"],
+  "american": [
+    "chevrolet",
+    "ford",
+    "gmc",
+    "dodge",
+    "ram",
+    "jeep",
+    "tesla",
+    "chrysler",
+    "buick",
+    "cadillac",
+    "lincoln",
+    "rivian"
+  ],
+  "european": [
+    "volkswagen",
+    "mercedes-benz",
+    "audi",
+    "bmw",
+    "peugeot",
+    "renault",
+    "citroen",
+    "fiat",
+    "seat",
+    "land-rover",
+    "porsche",
+    "volvo",
+    "alfa-romeo",
+    "mini",
+    "jaguar",
+    "maserati",
+    "opel",
+    "skoda",
+    "ds"
+  ],
   "asian": {
-    "japanese": ["toyota", "lexus", "honda", "acura", "nissan", "mazda", "mitsubishi", "subaru", "suzuki", "isuzu"],
-    "korean": ["hyundai", "kia", "genesis"],
-    "chinese": ["byd", "chery", "changan", "geely", "mg", "great-wall", "haval", "jac", "baic", "dongfeng", "foton"],
-    "indian": ["mahindra"]
+    "japanese": [
+      "toyota",
+      "lexus",
+      "honda",
+      "acura",
+      "nissan",
+      "mazda",
+      "mitsubishi",
+      "subaru",
+      "suzuki",
+      "isuzu"
+    ],
+    "korean": [
+      "hyundai",
+      "kia",
+      "genesis"
+    ],
+    "chinese": [],
+    "indian": []
+  },
+  "pending": {
+    "chinese": [
+      "byd",
+      "chery",
+      "changan",
+      "geely",
+      "mg",
+      "great-wall",
+      "haval",
+      "jac",
+      "baic",
+      "dongfeng",
+      "foton"
+    ],
+    "indian": [
+      "mahindra"
+    ]
   }
 }
