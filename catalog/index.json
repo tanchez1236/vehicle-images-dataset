@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T04:09:28.309830Z",
-  "totalMakes": 29,
+  "updatedAt": "2026-12-27T04:17:01.128192Z",
+  "totalMakes": 36,
   "makes": [
     "acura",
+    "alfa-romeo",
     "audi",
     "bmw",
     "chevrolet",
@@ -16,21 +17,27 @@
     "honda",
     "hyundai",
     "isuzu",
+    "jaguar",
     "jeep",
     "kia",
     "land-rover",
     "lexus",
+    "maserati",
     "mazda",
     "mercedes-benz",
+    "mini",
     "mitsubishi",
     "nissan",
+    "opel",
     "peugeot",
+    "porsche",
     "ram",
     "renault",
     "seat",
     "subaru",
     "suzuki",
     "toyota",
-    "volkswagen"
+    "volkswagen",
+    "volvo"
   ]
 }

@@ -1,0 +1,1938 @@
+{
+  "make": "mini",
+  "colors": {
+    "668": {
+      "slug": "jet-black",
+      "name": "Jet Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "851": {
+      "slug": "chili-red",
+      "name": "Chili Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "899": {
+      "slug": "aspen-white",
+      "name": "Aspen White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "900": {
+      "slug": "pure-silver-metallic",
+      "name": "Pure Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "A48": {
+      "slug": "royal-gray-metallic",
+      "name": "Royal Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "A58": {
+      "slug": "mellow-yellow",
+      "name": "Mellow Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "A59": {
+      "slug": "laser-blue-metallic",
+      "name": "Laser Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "A60": {
+      "slug": "sparkling-silver-metallic",
+      "name": "Sparkling Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "A62": {
+      "slug": "white-silver-metallic",
+      "name": "White Silver Metallic",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "A63": {
+      "slug": "lightning-blue-metallic",
+      "name": "Lightning Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "A88": {
+      "slug": "hot-chocolate-metallic",
+      "name": "Hot Chocolate Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "A93": {
+      "slug": "horizon-blue-metallic",
+      "name": "Horizon Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "A94": {
+      "slug": "midnight-black-metallic",
+      "name": "Midnight Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "A95": {
+      "slug": "interchange-yellow-uni",
+      "name": "Interchange Yellow Uni",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "B11": {
+      "slug": "absolute-black-metallic",
+      "name": "Absolute Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "B12": {
+      "slug": "crystal-silver-metallic",
+      "name": "Crystal Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "B13": {
+      "slug": "cosmic-blue-metallic",
+      "name": "Cosmic Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B14": {
+      "slug": "true-blue-metallic",
+      "name": "True Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B15": {
+      "slug": "light-white",
+      "name": "Light White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "B16": {
+      "slug": "pure-red",
+      "name": "Pure Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "B17": {
+      "slug": "bright-yellow",
+      "name": "Bright Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "B18": {
+      "slug": "surf-blue",
+      "name": "Surf Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B19": {
+      "slug": "light-coffee",
+      "name": "Light Coffee",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "B22": {
+      "slug": "british-racing-green-ii-metall",
+      "name": "British Racing Green II Metall",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "B23": {
+      "slug": "spice-orange-metallic",
+      "name": "Spice Orange Metallic",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "B24": {
+      "slug": "eclipse-gray-metallic",
+      "name": "Eclipse Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "B26": {
+      "slug": "oxford-green-metallic",
+      "name": "Oxford Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "B28": {
+      "slug": "ice-blue",
+      "name": "Ice Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B30": {
+      "slug": "reef-blue-metallic",
+      "name": "Reef Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B31": {
+      "slug": "velvet-silver-metallic",
+      "name": "Velvet Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "B46": {
+      "slug": "laguna-green-metallic",
+      "name": "Laguna Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "B48": {
+      "slug": "kite-blue-metallic",
+      "name": "Kite Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "B49": {
+      "slug": "iced-chocolate-metallic",
+      "name": "Iced Chocolate Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "B52": {
+      "slug": "pure-silver-ii-metallic",
+      "name": "Pure Silver II Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "B62": {
+      "slug": "starlight-blue-metallic",
+      "name": "Starlight Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "C3B": {
+      "slug": "british-racing-green-metallic-4",
+      "name": "British Racing Green Metallic 4",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "C45": {
+      "slug": "highclass-gray-metallic",
+      "name": "Highclass Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "C4R": {
+      "slug": "black-sapphire-metallic",
+      "name": "Black Sapphire Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "C6A": {
+      "slug": "nanuq-white-pearl",
+      "name": "Nanuq White Pearl",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "C6B": {
+      "slug": "melting-silver-metallic",
+      "name": "Melting Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "C6K": {
+      "slug": "blazing-blue-metallic",
+      "name": "Blazing Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "C6L": {
+      "slug": "icy-sunshine-blue-metallic",
+      "name": "Icy Sunshine Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "C6N": {
+      "slug": "sunny-side-yellow",
+      "name": "Sunny Side Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "C6T": {
+      "slug": "indigo-sunset-blue-roof-xir-metallic",
+      "name": "Indigo Sunset Blue Roof Xir Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "C71": {
+      "slug": "smokey-green-metallic",
+      "name": "Smokey Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "C7R": {
+      "slug": "indigo-sunset-blue-metallic",
+      "name": "Indigo Sunset Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "NNX": {
+      "slug": "pepper-white",
+      "name": "Pepper White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "WC6M": {
+      "slug": "ocean-wave-green-metallic",
+      "name": "Ocean Wave Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "WC6P": {
+      "slug": "legend-grey-metallic",
+      "name": "Legend Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "WC70": {
+      "slug": "slate-blue-metallic",
+      "name": "Slate Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WC72": {
+      "slug": "rebel-red-metallic",
+      "name": "Rebel Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "YC74": {
+      "slug": "chili-red-ii",
+      "name": "Chili Red II",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "B43": {
+      "slug": "highclass-gray-metallic-2",
+      "name": "Highclass Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "B47": {
+      "slug": "roof-top-grey-metallic",
+      "name": "Roof Top Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "B71": {
+      "slug": "moonwalk-gray-metallic",
+      "name": "Moonwalk Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "C19": {
+      "slug": "rebel-green",
+      "name": "Rebel Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "C2K": {
+      "slug": "melting-silver-metallic-2",
+      "name": "Melting Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "C2M": {
+      "slug": "island-blue-metallic",
+      "name": "Island Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "C3Y": {
+      "slug": "enigmatic-black-metallic",
+      "name": "Enigmatic Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "C4H": {
+      "slug": "zesty-yellow-uni",
+      "name": "Zesty Yellow Uni",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "WC5Y": {
+      "slug": "sage-green-metallic",
+      "name": "Sage Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "cabrio",
+      "display_name": "Cabrio",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cabrio"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A95",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B17",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B22",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B23",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B24",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B30",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B31",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B49",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C3B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C45",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clubman",
+      "display_name": "Clubman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Clubman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B15",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B22",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C3B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4R",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper",
+      "display_name": "Cooper",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A95",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B11",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B12",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B13",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B14",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B15",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B16",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B19",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B22",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B23",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B24",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B26",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B30",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B31",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B46",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B49",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C3B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C45",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C4R",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6L",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6N",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C7R",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "WC6M",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "YC74",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-clubman",
+      "display_name": "Cooper Clubman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper Clubman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B22",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B23",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B31",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C45",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-convertible",
+      "display_name": "Cooper Convertible",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper Convertible"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A95",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B23",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B31",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-countryman",
+      "display_name": "Cooper Countryman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper Countryman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2024
+            },
+            {
+              "code": "899",
+              "from": 2011,
+              "to": 2024
+            },
+            {
+              "code": "A48",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B11",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B13",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B15",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B16",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B17",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B18",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B19",
+              "from": 2011,
+              "to": 2011
+            },
+            {
+              "code": "B26",
+              "from": 2011,
+              "to": 2011
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-paceman",
+      "display_name": "Cooper Paceman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper Paceman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "A48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B11",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B12",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B13",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B15",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B26",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B62",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-s",
+      "display_name": "Cooper S",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper S"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A95",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B11",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B12",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B13",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B14",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B15",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B16",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B19",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B22",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B23",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B24",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B26",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B30",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B46",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B49",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C3B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C45",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-s-clubman",
+      "display_name": "Cooper S Clubman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper S Clubman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B24",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B30",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B43",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B49",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-s-convertible",
+      "display_name": "Cooper S Convertible",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper S Convertible"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "900",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A58",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A59",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A60",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A63",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A88",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A93",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A95",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B23",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B24",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B28",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "NNX",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cooper-s-countryman",
+      "display_name": "Cooper S Countryman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cooper S Countryman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B11",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B13",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B14",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B15",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B16",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B17",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B18",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B19",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B26",
+              "from": 2012,
+              "to": 2012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "countryman",
+      "display_name": "Countryman",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Countryman"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "668",
+              "from": 1990,
+              "to": 2012
+            },
+            {
+              "code": "851",
+              "from": 2012,
+              "to": 2025
+            },
+            {
+              "code": "899",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "A94",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B11",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B12",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B13",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B15",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B22",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B48",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "B62",
+              "from": 2012,
+              "to": 2012
+            },
+            {
+              "code": "C3B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4R",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C71",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C7R",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WC6P",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WC70",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "YC74",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "john-cooper-works",
+      "display_name": "John Cooper Works",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "John Cooper Works"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1999,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "851",
+              "from": 1999,
+              "to": 2023
+            },
+            {
+              "code": "B47",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "B71",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "C19",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "C2K",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "C2M",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "C3Y",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "C4H",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "NNX",
+              "from": 1999,
+              "to": 2023
+            },
+            {
+              "code": "WC5Y",
+              "from": 2023,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "john-coop-works-conv",
+      "display_name": "John Coop Works Conv",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "John Coop Works Conv"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2005,
+            "to": 2015
+          },
+          "colors": [
+            {
+              "code": "A59",
+              "from": 2005,
+              "to": 2010
+            },
+            {
+              "code": "A88",
+              "from": 2010,
+              "to": 2010
+            },
+            {
+              "code": "A93",
+              "from": 2010,
+              "to": 2010
+            },
+            {
+              "code": "A95",
+              "from": 2010,
+              "to": 2010
+            },
+            {
+              "code": "B23",
+              "from": 2010,
+              "to": 2015
+            },
+            {
+              "code": "B24",
+              "from": 2010,
+              "to": 2015
+            },
+            {
+              "code": "B28",
+              "from": 2010,
+              "to": 2015
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

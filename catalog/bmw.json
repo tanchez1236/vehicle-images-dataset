@@ -1554,1084 +1554,309 @@
       "name": "Blue Planet Metallic",
       "hex": "#234073",
       "aliases": []
+    },
+    "086": {
+      "slug": "schwarz",
+      "name": "Schwarz",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "237": {
+      "slug": "granite-silver-metallic",
+      "name": "Granite Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "244": {
+      "slug": "sterling-silver-metallic",
+      "name": "Sterling Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "252": {
+      "slug": "calypso-red-metallic",
+      "name": "Calypso Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "259": {
+      "slug": "brocade-red-metallic",
+      "name": "Brocade Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "266": {
+      "slug": "laguna-green-metallic",
+      "name": "Laguna Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "269": {
+      "slug": "arctic-gray-metallic",
+      "name": "Arctic Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "275": {
+      "slug": "boston-green-metallic",
+      "name": "Boston Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "280": {
+      "slug": "gletscherblau-metallic",
+      "name": "Gletscherblau Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "282": {
+      "slug": "samana-beige-metallic",
+      "name": "Samana Beige Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "283": {
+      "slug": "daytona-violet-metallic",
+      "name": "Daytona Violet Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "286": {
+      "slug": "cordoba-red-metallic",
+      "name": "Cordoba Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "287": {
+      "slug": "mauritiusblau-metallic",
+      "name": "Mauritiusblau Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "288": {
+      "slug": "morea-green-metallic",
+      "name": "Morea Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "290": {
+      "slug": "malediven-blue-metallic",
+      "name": "Malediven Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "294": {
+      "slug": "azure-blue-metallic",
+      "name": "Azure Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "295": {
+      "slug": "samoa-blue-metallic",
+      "name": "Samoa Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "301": {
+      "slug": "cashmere-beige-metallic",
+      "name": "Cashmere Beige Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "302": {
+      "slug": "madeira-violet-metallic",
+      "name": "Madeira Violet Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "304": {
+      "slug": "violet-black",
+      "name": "Violet Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "307": {
+      "slug": "dark-green-ii",
+      "name": "Dark Green II",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "308": {
+      "slug": "brillantrot",
+      "name": "Brillantrot",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "310": {
+      "slug": "fjord-gray-metallic",
+      "name": "Fjord Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "328": {
+      "slug": "violet-red-ii",
+      "name": "Violet Red II",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "329": {
+      "slug": "vulkan-gray",
+      "name": "Vulkan Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "331": {
+      "slug": "mojave-brown-metallic",
+      "name": "Mojave Brown Metallic",
+      "hex": "#5C4738",
+      "aliases": []
+    },
+    "346": {
+      "slug": "bordeaux-rot",
+      "name": "Bordeaux Rot",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "348": {
+      "slug": "aubergine",
+      "name": "Aubergine",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "353": {
+      "slug": "ascot-green-metallic",
+      "name": "Ascot Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "374": {
+      "slug": "nepalsilber-metallic",
+      "name": "Nepalsilber Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "419": {
+      "slug": "tuerkis-metallic",
+      "name": "Tuerkis Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "520": {
+      "slug": "cayenne-metallic",
+      "name": "Cayenne Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "527": {
+      "slug": "santorinblau",
+      "name": "Santorinblau",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "550": {
+      "slug": "eisblau",
+      "name": "Eisblau",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "552": {
+      "slug": "romantikrot-metallic",
+      "name": "Romantikrot Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "553": {
+      "slug": "british-racing-green",
+      "name": "British Racing Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "556": {
+      "slug": "byzanz-metallic",
+      "name": "Byzanz Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "558": {
+      "slug": "blau-metallic",
+      "name": "Blau Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "560": {
+      "slug": "orinocco-metallic-2",
+      "name": "Orinocco Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "247": {
+      "slug": "barbadosgruen-metallic",
+      "name": "Barbadosgruen Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "256": {
+      "slug": "tobagoblau-metallic",
+      "name": "Tobagoblau Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "315": {
+      "slug": "titan-red",
+      "name": "Titan Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "322": {
+      "slug": "nautic-green",
+      "name": "Nautic Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "312": {
+      "slug": "british-racing-green-2",
+      "name": "British Racing Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "327": {
+      "slug": "santorin-blau-ii",
+      "name": "Santorin Blau II",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "341": {
+      "slug": "panamabraun-metallic",
+      "name": "Panamabraun Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "356": {
+      "slug": "vermont-green-metallic",
+      "name": "Vermont Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "360": {
+      "slug": "sorrent-blue-metallic",
+      "name": "Sorrent Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "366": {
+      "slug": "imola-red-3",
+      "name": "Imola Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "388": {
+      "slug": "peach-metallic",
+      "name": "Peach Metallic",
+      "hex": "#6F7377",
+      "aliases": []
     }
   },
   "models": [
-    {
-      "name": "all-models",
-      "display_name": "All 1980 Bmw Models",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "All 1980 Bmw Models"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1980,
-            "to": 2025
-          },
-          "colors": [
-            {
-              "code": "016",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "018",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "019",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "037",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "045",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "052",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "054",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "060",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "075",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "083",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "085",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "087",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "104",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "118",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "128",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "143",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "144",
-              "from": 1980,
-              "to": 2003
-            },
-            {
-              "code": "146",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "149",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "151",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "152",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "154",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "156",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "157",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "230",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "263",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "276",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "278",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "297",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "299",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "300",
-              "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "303",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "306",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "309",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "316",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "317",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "324",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "334",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "335",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "337",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "339",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "349",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "351",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "354",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "358",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "359",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "362",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "363",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "364",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "372",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "376",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "379",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "381",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "386",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "390",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "393",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "397",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "399",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "400",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "406",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "411",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "414",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "415",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "416",
-              "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "418",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "421",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "423",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "425",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "430",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "436",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "439",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "440",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "442",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "443",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "446",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "449",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "454",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "462",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "468",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "469",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "470",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "471",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "472",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "476",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "478",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "480",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "481",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "482",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "496",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "512",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "557",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "629",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "630",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "633",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "635",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "668",
-              "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "7058",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "79",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "833",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "835",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "842",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "850",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "871",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "891",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "892",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "893",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "894",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "895",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "897",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "898",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "900",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "907",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "944",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A02",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A06",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A07",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A08",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A09",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A10",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A11",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A12",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A13",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A14",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A15",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A23",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A26",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A27",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A41",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "C1K",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C1M",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C31",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C37",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C3D",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C3G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4H",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4P",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4R",
-              "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "C4S",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C56",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C5A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C5L",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C66",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6B",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6E",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6T",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C7Y",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "D14",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "F01",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F02",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F08",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F10",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F13",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F14",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F17",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F18",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F20",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F24",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "F40",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "FE60-51G6",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "FQ70-1573",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "FQ95-4480",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "FQ95-4481",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "M27",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "M474",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "P7X",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "P80",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "P9F",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "R41785",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "R75622.9",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S02",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S03",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S04",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S07",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S10",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "U08",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "U314",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "U405",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "U438",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "U448",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WA36",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WA46",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC1F",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC34",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC35",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC36",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC3N",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4E",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4F",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4W",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC57",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC5Y",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC68",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC72",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC7A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WP9G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WP9M",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WS01",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WX16",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WX1A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WX1B",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WX1E",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "YA04",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF03",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF05",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF09",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF19",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF22",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF25",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "YF28",
-              "from": 2003,
-              "to": 2003
-            }
-          ]
-        }
-      ]
-    },
     {
       "name": "3-series",
       "display_name": "3-Series",
@@ -2644,20 +1869,299 @@
         {
           "name": "1g",
           "years": {
-            "from": 1980,
-            "to": 2025
+            "from": 1991,
+            "to": 1998
           },
           "colors": [
             {
-              "code": "146",
-              "from": 1980,
-              "to": 1980
+              "code": "086",
+              "from": 1991,
+              "to": 1998
             },
             {
-              "code": "152",
-              "from": 1980,
-              "to": 1980
+              "code": "181",
+              "from": 1991,
+              "to": 1998
             },
+            {
+              "code": "218",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "237",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "244",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "252",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "259",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "263",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "266",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "269",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "275",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "276",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "280",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "282",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "283",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "286",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "287",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "288",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "290",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "294",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "295",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "297",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "299",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "300",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "301",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "302",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "303",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "304",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "307",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "308",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "309",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "310",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "316",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "317",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "324",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "328",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "329",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "331",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "339",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "346",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "348",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "353",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "374",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "419",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "512",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "520",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "527",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "550",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "552",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "553",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "556",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "557",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "558",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "560",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "U314",
+              "from": 1991,
+              "to": 1998
+            },
+            {
+              "code": "WP9M",
+              "from": 1991,
+              "to": 1998
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 1998,
+            "to": 2005
+          },
+          "colors": [
             {
               "code": "263",
               "from": 2003,
@@ -2671,7 +2175,7 @@
             {
               "code": "300",
               "from": 2003,
-              "to": 2025
+              "to": 2005
             },
             {
               "code": "303",
@@ -2786,7 +2290,7 @@
             {
               "code": "416",
               "from": 2003,
-              "to": 2025
+              "to": 2005
             },
             {
               "code": "421",
@@ -2896,7 +2400,7 @@
             {
               "code": "668",
               "from": 2003,
-              "to": 2025
+              "to": 2005
             },
             {
               "code": "893",
@@ -2944,59 +2448,9 @@
               "to": 2003
             },
             {
-              "code": "C1M",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C31",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C3G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4H",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4P",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "C4R",
               "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "C4S",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C5A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C7Y",
-              "from": 2025,
-              "to": 2025
+              "to": 2005
             },
             {
               "code": "FQ70-1573",
@@ -3012,11 +2466,6 @@
               "code": "FQ95-4481",
               "from": 2003,
               "to": 2003
-            },
-            {
-              "code": "M27",
-              "from": 2025,
-              "to": 2025
             },
             {
               "code": "M474",
@@ -3049,11 +2498,6 @@
               "to": 2003
             },
             {
-              "code": "U08",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "U314",
               "from": 2003,
               "to": 2003
@@ -3067,6 +2511,163 @@
               "code": "U438",
               "from": 2003,
               "to": 2003
+            },
+            {
+              "code": "WP9M",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WS01",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2005,
+            "to": 2012
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2005,
+              "to": 2012
+            },
+            {
+              "code": "416",
+              "from": 2005,
+              "to": 2012
+            },
+            {
+              "code": "668",
+              "from": 2005,
+              "to": 2012
+            },
+            {
+              "code": "C4R",
+              "from": 2005,
+              "to": 2012
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2012,
+            "to": 2019
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "416",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "668",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "C4R",
+              "from": 2012,
+              "to": 2019
+            }
+          ]
+        },
+        {
+          "name": "5g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "416",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "668",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "C1M",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C31",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C3G",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4G",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4H",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4P",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4R",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "C4S",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C5A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C7Y",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "M27",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "U08",
+              "from": 2025,
+              "to": 2025
             },
             {
               "code": "WC1F",
@@ -3102,16 +2703,6 @@
               "code": "WC68",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "WP9M",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WS01",
-              "from": 2003,
-              "to": 2003
             },
             {
               "code": "WX16",
@@ -3144,20 +2735,179 @@
         {
           "name": "1g",
           "years": {
-            "from": 1980,
-            "to": 2025
+            "from": 1991,
+            "to": 1996
           },
           "colors": [
             {
-              "code": "146",
-              "from": 1980,
-              "to": 1980
+              "code": "086",
+              "from": 1991,
+              "to": 1996
             },
             {
-              "code": "152",
-              "from": 1980,
-              "to": 1980
+              "code": "181",
+              "from": 1991,
+              "to": 1996
             },
+            {
+              "code": "218",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "237",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "244",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "247",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "252",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "256",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "259",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "263",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "269",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "276",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "280",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "282",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "283",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "287",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "288",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "290",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "294",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "295",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "300",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "301",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "308",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "309",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "310",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "315",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "317",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "324",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "329",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "374",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "U314",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "WP9M",
+              "from": 1991,
+              "to": 1996
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 1996,
+            "to": 2003
+          },
+          "colors": [
             {
               "code": "263",
               "from": 2003,
@@ -3176,7 +2926,7 @@
             {
               "code": "300",
               "from": 2003,
-              "to": 2025
+              "to": 2003
             },
             {
               "code": "303",
@@ -3276,7 +3026,7 @@
             {
               "code": "416",
               "from": 2003,
-              "to": 2025
+              "to": 2003
             },
             {
               "code": "430",
@@ -3366,7 +3116,7 @@
             {
               "code": "668",
               "from": 2003,
-              "to": 2025
+              "to": 2003
             },
             {
               "code": "892",
@@ -3414,49 +3164,9 @@
               "to": 2003
             },
             {
-              "code": "C1K",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C1M",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C31",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4P",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "C4R",
               "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "C4S",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C5A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6B",
-              "from": 2025,
-              "to": 2025
+              "to": 2003
             },
             {
               "code": "FQ95-4480",
@@ -3469,19 +3179,9 @@
               "to": 2003
             },
             {
-              "code": "M27",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "M474",
               "from": 2003,
               "to": 2003
-            },
-            {
-              "code": "P7X",
-              "from": 2025,
-              "to": 2025
             },
             {
               "code": "R41785",
@@ -3524,6 +3224,487 @@
               "to": 2003
             },
             {
+              "code": "WP9M",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WS01",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2003,
+            "to": 2010
+          },
+          "colors": [
+            {
+              "code": "263",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "276",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "299",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "300",
+              "from": 2003,
+              "to": 2010
+            },
+            {
+              "code": "303",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "317",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "324",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "335",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "337",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "339",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "349",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "354",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "359",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "362",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "363",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "364",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "372",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "379",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "381",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "390",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "397",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "399",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "406",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "416",
+              "from": 2003,
+              "to": 2010
+            },
+            {
+              "code": "430",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "436",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "440",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "443",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "445",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "446",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "449",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "454",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "469",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "472",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "481",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "482",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "496",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "512",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "557",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "630",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "633",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "668",
+              "from": 2003,
+              "to": 2010
+            },
+            {
+              "code": "892",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "894",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "897",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "A06",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "A07",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "A08",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "A09",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "A10",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "A23",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "C4R",
+              "from": 2003,
+              "to": 2010
+            },
+            {
+              "code": "FQ95-4480",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "FQ95-4481",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "M474",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "R41785",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "R75622.9",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "S02",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "S07",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "S10",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "U314",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "U405",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "U438",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WP9M",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WS01",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2010,
+            "to": 2017
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2010,
+              "to": 2017
+            },
+            {
+              "code": "416",
+              "from": 2010,
+              "to": 2017
+            },
+            {
+              "code": "668",
+              "from": 2010,
+              "to": 2017
+            },
+            {
+              "code": "C4R",
+              "from": 2010,
+              "to": 2017
+            }
+          ]
+        },
+        {
+          "name": "5g",
+          "years": {
+            "from": 2017,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2017,
+              "to": 2024
+            },
+            {
+              "code": "416",
+              "from": 2017,
+              "to": 2024
+            },
+            {
+              "code": "668",
+              "from": 2017,
+              "to": 2024
+            },
+            {
+              "code": "C4R",
+              "from": 2017,
+              "to": 2024
+            }
+          ]
+        },
+        {
+          "name": "6g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "416",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "668",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "C1K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C1M",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C31",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4P",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4R",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "C4S",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C5A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6B",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "M27",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "P7X",
+              "from": 2025,
+              "to": 2025
+            },
+            {
               "code": "WC4E",
               "from": 2025,
               "to": 2025
@@ -3554,16 +3735,6 @@
               "to": 2025
             },
             {
-              "code": "WP9M",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WS01",
-              "from": 2003,
-              "to": 2003
-            },
-            {
               "code": "WX16",
               "from": 2025,
               "to": 2025
@@ -3589,94 +3760,82 @@
         {
           "name": "1g",
           "years": {
-            "from": 1980,
-            "to": 2025
+            "from": 2004,
+            "to": 2011
           },
           "colors": [
             {
-              "code": "146",
-              "from": 1980,
-              "to": 1980
-            },
-            {
-              "code": "152",
-              "from": 1980,
-              "to": 1980
-            },
-            {
               "code": "300",
-              "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "317",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "349",
-              "from": 2003,
-              "to": 2003
+              "from": 2004,
+              "to": 2011
             },
             {
               "code": "416",
-              "from": 2003,
-              "to": 2025
-            },
-            {
-              "code": "430",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "440",
-              "from": 2003,
-              "to": 2003
+              "from": 2004,
+              "to": 2011
             },
             {
               "code": "668",
-              "from": 2003,
+              "from": 2004,
+              "to": 2011
+            },
+            {
+              "code": "C4R",
+              "from": 2004,
+              "to": 2011
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2011,
+            "to": 2018
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "416",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "668",
+              "from": 2011,
+              "to": 2018
+            },
+            {
+              "code": "C4R",
+              "from": 2011,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2018,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2018,
               "to": 2025
             },
             {
-              "code": "892",
-              "from": 2003,
-              "to": 2003
+              "code": "416",
+              "from": 2018,
+              "to": 2025
             },
             {
-              "code": "894",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A06",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A07",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A08",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A09",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A13",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A14",
-              "from": 2003,
-              "to": 2003
+              "code": "668",
+              "from": 2018,
+              "to": 2025
             },
             {
               "code": "C1M",
@@ -3690,7 +3849,7 @@
             },
             {
               "code": "C4R",
-              "from": 2003,
+              "from": 2018,
               "to": 2025
             },
             {
@@ -3704,11 +3863,6 @@
               "to": 2025
             },
             {
-              "code": "F17",
-              "from": 2003,
-              "to": 2003
-            },
-            {
               "code": "M27",
               "from": 2025,
               "to": 2025
@@ -3717,16 +3871,6 @@
               "code": "U08",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "U405",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WA36",
-              "from": 2003,
-              "to": 2003
             },
             {
               "code": "WA46",
@@ -3764,15 +3908,333 @@
         {
           "name": "1g",
           "years": {
-            "from": 1980,
-            "to": 2025
+            "from": 1991,
+            "to": 1994
           },
           "colors": [
             {
-              "code": "152",
-              "from": 1980,
-              "to": 1980
+              "code": "086",
+              "from": 1991,
+              "to": 1994
             },
+            {
+              "code": "181",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "218",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "237",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "244",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "247",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "252",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "256",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "259",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "276",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "280",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "287",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "294",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "301",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "315",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "322",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "329",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "U314",
+              "from": 1991,
+              "to": 1994
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 1994,
+            "to": 2001
+          },
+          "colors": [
+            {
+              "code": "086",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "247",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "252",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "263",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "269",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "276",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "288",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "290",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "295",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "297",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "299",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "300",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "301",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "303",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "304",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "307",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "309",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "310",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "312",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "317",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "324",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "327",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "331",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "334",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "335",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "337",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "339",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "341",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "343",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "346",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "348",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "353",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "356",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "360",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "363",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "366",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "372",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "388",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "399",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "557",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "560",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "U314",
+              "from": 1994,
+              "to": 2001
+            },
+            {
+              "code": "WP9M",
+              "from": 1994,
+              "to": 2001
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2001,
+            "to": 2008
+          },
+          "colors": [
             {
               "code": "263",
               "from": 2003,
@@ -3791,7 +4253,7 @@
             {
               "code": "300",
               "from": 2003,
-              "to": 2025
+              "to": 2008
             },
             {
               "code": "303",
@@ -3891,7 +4353,7 @@
             {
               "code": "416",
               "from": 2003,
-              "to": 2025
+              "to": 2008
             },
             {
               "code": "418",
@@ -3986,7 +4448,7 @@
             {
               "code": "668",
               "from": 2003,
-              "to": 2025
+              "to": 2008
             },
             {
               "code": "891",
@@ -4039,6 +4501,143 @@
               "to": 2003
             },
             {
+              "code": "C4R",
+              "from": 2003,
+              "to": 2008
+            },
+            {
+              "code": "FQ95-4480",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "FQ95-4481",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "M474",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "R41785",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "S07",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "S10",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "U314",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "U405",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WP9M",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "WS01",
+              "from": 2003,
+              "to": 2003
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2008,
+            "to": 2015
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2008,
+              "to": 2015
+            },
+            {
+              "code": "416",
+              "from": 2008,
+              "to": 2015
+            },
+            {
+              "code": "668",
+              "from": 2008,
+              "to": 2015
+            },
+            {
+              "code": "C4R",
+              "from": 2008,
+              "to": 2015
+            }
+          ]
+        },
+        {
+          "name": "5g",
+          "years": {
+            "from": 2015,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2015,
+              "to": 2022
+            },
+            {
+              "code": "416",
+              "from": 2015,
+              "to": 2022
+            },
+            {
+              "code": "668",
+              "from": 2015,
+              "to": 2022
+            },
+            {
+              "code": "C4R",
+              "from": 2015,
+              "to": 2022
+            }
+          ]
+        },
+        {
+          "name": "6g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "416",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "668",
+              "from": 2022,
+              "to": 2025
+            },
+            {
               "code": "C1M",
               "from": 2025,
               "to": 2025
@@ -4050,7 +4649,7 @@
             },
             {
               "code": "C4R",
-              "from": 2003,
+              "from": 2022,
               "to": 2025
             },
             {
@@ -4084,54 +4683,14 @@
               "to": 2025
             },
             {
-              "code": "FQ95-4480",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "FQ95-4481",
-              "from": 2003,
-              "to": 2003
-            },
-            {
               "code": "M27",
               "from": 2025,
               "to": 2025
             },
             {
-              "code": "M474",
-              "from": 2003,
-              "to": 2003
-            },
-            {
               "code": "P7X",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "R41785",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S07",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S10",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "U314",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "U405",
-              "from": 2003,
-              "to": 2003
             },
             {
               "code": "WA46",
@@ -4147,16 +4706,6 @@
               "code": "WC57",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "WP9M",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "WS01",
-              "from": 2003,
-              "to": 2003
             },
             {
               "code": "WX16",
@@ -4419,14 +4968,14 @@
         {
           "name": "1g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 2004,
+            "to": 2011
           },
           "colors": [
             {
               "code": "300",
               "from": 2004,
-              "to": 2025
+              "to": 2011
             },
             {
               "code": "309",
@@ -4451,7 +5000,7 @@
             {
               "code": "416",
               "from": 2004,
-              "to": 2025
+              "to": 2011
             },
             {
               "code": "496",
@@ -4460,8 +5009,8 @@
             },
             {
               "code": "668",
-              "from": 1983,
-              "to": 2025
+              "from": 2004,
+              "to": 2011
             },
             {
               "code": "A17",
@@ -4484,24 +5033,9 @@
               "to": 2004
             },
             {
-              "code": "C1M",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "C4R",
               "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "C5A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6A",
-              "from": 2025,
-              "to": 2025
+              "to": 2011
             },
             {
               "code": "S44",
@@ -4529,21 +5063,6 @@
               "to": 2004
             },
             {
-              "code": "WC1F",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC3N",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4W",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "WS11",
               "from": 2004,
               "to": 2004
@@ -4557,6 +5076,94 @@
               "code": "YA21",
               "from": 2004,
               "to": 2004
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2011,
+            "to": 2019
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2011,
+              "to": 2019
+            },
+            {
+              "code": "416",
+              "from": 2011,
+              "to": 2019
+            },
+            {
+              "code": "668",
+              "from": 2011,
+              "to": 2019
+            },
+            {
+              "code": "C4R",
+              "from": 2011,
+              "to": 2019
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "416",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "668",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "C1M",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4R",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "C5A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WC1F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WC3N",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WC4W",
+              "from": 2025,
+              "to": 2025
             }
           ]
         }
@@ -4574,24 +5181,43 @@
         {
           "name": "1g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 2014,
+            "to": 2021
           },
           "colors": [
             {
               "code": "300",
-              "from": 2004,
+              "from": 2014,
+              "to": 2021
+            },
+            {
+              "code": "668",
+              "from": 2014,
+              "to": 2021
+            },
+            {
+              "code": "C4R",
+              "from": 2014,
+              "to": 2021
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2021,
               "to": 2025
             },
             {
               "code": "668",
-              "from": 1983,
+              "from": 2021,
               "to": 2025
-            },
-            {
-              "code": "A17",
-              "from": 2004,
-              "to": 2004
             },
             {
               "code": "C1M",
@@ -4615,7 +5241,7 @@
             },
             {
               "code": "C4R",
-              "from": 2004,
+              "from": 2021,
               "to": 2025
             },
             {
@@ -4694,28 +5320,52 @@
         {
           "name": "1g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 2014,
+            "to": 2020
           },
           "colors": [
             {
               "code": "300",
-              "from": 2004,
+              "from": 2014,
+              "to": 2020
+            },
+            {
+              "code": "416",
+              "from": 2014,
+              "to": 2020
+            },
+            {
+              "code": "668",
+              "from": 2014,
+              "to": 2020
+            },
+            {
+              "code": "C4R",
+              "from": 2014,
+              "to": 2020
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2020,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2020,
               "to": 2025
             },
             {
               "code": "416",
-              "from": 2004,
+              "from": 2020,
               "to": 2025
             },
             {
-              "code": "481",
-              "from": 2004,
-              "to": 2004
-            },
-            {
               "code": "668",
-              "from": 1983,
+              "from": 2020,
               "to": 2025
             },
             {
@@ -4727,11 +5377,6 @@
               "code": "C3G",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "C47",
-              "from": 2004,
-              "to": 2004
             },
             {
               "code": "C4G",
@@ -4750,7 +5395,7 @@
             },
             {
               "code": "C4R",
-              "from": 2004,
+              "from": 2020,
               "to": 2025
             },
             {
@@ -4767,16 +5412,6 @@
               "code": "C6A",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "U405",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "WA29",
-              "from": 2004,
-              "to": 2004
             },
             {
               "code": "WC1F",
@@ -6203,51 +6838,6 @@
       ]
     },
     {
-      "name": "m7",
-      "display_name": "M7",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "M7"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1983,
-            "to": 2025
-          },
-          "colors": [
-            {
-              "code": "300",
-              "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "668",
-              "from": 1983,
-              "to": 2025
-            },
-            {
-              "code": "C47",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "C4R",
-              "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "WC57",
-              "from": 2025,
-              "to": 2025
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "roadster",
       "display_name": "Roadster",
       "aliases": [],
@@ -6304,34 +6894,67 @@
         {
           "name": "1g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 2009,
+            "to": 2015
           },
           "colors": [
             {
               "code": "300",
-              "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "381",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "481",
-              "from": 2004,
-              "to": 2004
+              "from": 2009,
+              "to": 2015
             },
             {
               "code": "668",
-              "from": 1983,
+              "from": 2009,
+              "to": 2015
+            },
+            {
+              "code": "C4R",
+              "from": 2009,
+              "to": 2015
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2015,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2015,
+              "to": 2022
+            },
+            {
+              "code": "668",
+              "from": 2015,
+              "to": 2022
+            },
+            {
+              "code": "C4R",
+              "from": 2015,
+              "to": 2022
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2022,
               "to": 2025
             },
             {
-              "code": "900",
-              "from": 2004,
-              "to": 2004
+              "code": "668",
+              "from": 2022,
+              "to": 2025
             },
             {
               "code": "C1M",
@@ -6345,7 +6968,7 @@
             },
             {
               "code": "C4R",
-              "from": 2004,
+              "from": 2022,
               "to": 2025
             },
             {
@@ -6372,11 +6995,6 @@
               "code": "C6B",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "WA22",
-              "from": 2004,
-              "to": 2004
             },
             {
               "code": "WC1F",
@@ -6514,19 +7132,14 @@
         {
           "name": "1g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 2003,
+            "to": 2010
           },
           "colors": [
             {
-              "code": "146",
-              "from": 1983,
-              "to": 1983
-            },
-            {
               "code": "300",
               "from": 2004,
-              "to": 2025
+              "to": 2010
             },
             {
               "code": "309",
@@ -6541,7 +7154,7 @@
             {
               "code": "416",
               "from": 2004,
-              "to": 2025
+              "to": 2010
             },
             {
               "code": "430",
@@ -6570,8 +7183,8 @@
             },
             {
               "code": "668",
-              "from": 1983,
-              "to": 2025
+              "from": 2003,
+              "to": 2010
             },
             {
               "code": "891",
@@ -6624,6 +7237,108 @@
               "to": 2004
             },
             {
+              "code": "C4R",
+              "from": 2004,
+              "to": 2010
+            },
+            {
+              "code": "WA35",
+              "from": 2004,
+              "to": 2004
+            },
+            {
+              "code": "WX03",
+              "from": 2004,
+              "to": 2004
+            },
+            {
+              "code": "YA21",
+              "from": 2004,
+              "to": 2004
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2010,
+            "to": 2017
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2010,
+              "to": 2017
+            },
+            {
+              "code": "416",
+              "from": 2010,
+              "to": 2017
+            },
+            {
+              "code": "668",
+              "from": 2010,
+              "to": 2017
+            },
+            {
+              "code": "C4R",
+              "from": 2010,
+              "to": 2017
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2017,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2017,
+              "to": 2024
+            },
+            {
+              "code": "416",
+              "from": 2017,
+              "to": 2024
+            },
+            {
+              "code": "668",
+              "from": 2017,
+              "to": 2024
+            },
+            {
+              "code": "C4R",
+              "from": 2017,
+              "to": 2024
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "416",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "668",
+              "from": 2024,
+              "to": 2025
+            },
+            {
               "code": "C1K",
               "from": 2025,
               "to": 2025
@@ -6650,7 +7365,7 @@
             },
             {
               "code": "C4R",
-              "from": 2004,
+              "from": 2024,
               "to": 2025
             },
             {
@@ -6679,11 +7394,6 @@
               "to": 2025
             },
             {
-              "code": "WA35",
-              "from": 2004,
-              "to": 2004
-            },
-            {
               "code": "WC4F",
               "from": 2025,
               "to": 2025
@@ -6707,16 +7417,6 @@
               "code": "WC7A",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "WX03",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "YA21",
-              "from": 2004,
-              "to": 2004
             }
           ]
         }
@@ -6824,8 +7524,8 @@
         {
           "name": "1g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 1999,
+            "to": 2006
           },
           "colors": [
             {
@@ -6836,7 +7536,7 @@
             {
               "code": "300",
               "from": 2004,
-              "to": 2025
+              "to": 2006
             },
             {
               "code": "309",
@@ -6906,7 +7606,7 @@
             {
               "code": "416",
               "from": 2004,
-              "to": 2025
+              "to": 2006
             },
             {
               "code": "418",
@@ -6985,8 +7685,8 @@
             },
             {
               "code": "668",
-              "from": 1983,
-              "to": 2025
+              "from": 1999,
+              "to": 2006
             },
             {
               "code": "A06",
@@ -7019,69 +7719,19 @@
               "to": 2004
             },
             {
-              "code": "C1K",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C1M",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C3D",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C3G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "C47",
               "from": 2004,
               "to": 2004
             },
             {
-              "code": "C4G",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4P",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "C4R",
               "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "C4S",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C5A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6A",
-              "from": 2025,
-              "to": 2025
+              "to": 2006
             },
             {
               "code": "FQ95-4480",
               "from": 2004,
               "to": 2004
-            },
-            {
-              "code": "M27",
-              "from": 2025,
-              "to": 2025
             },
             {
               "code": "M474",
@@ -7124,21 +7774,6 @@
               "to": 2004
             },
             {
-              "code": "WC35",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC36",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4W",
-              "from": 2025,
-              "to": 2025
-            },
-            {
               "code": "WP9M",
               "from": 2004,
               "to": 2004
@@ -7152,66 +7787,88 @@
               "code": "WX03",
               "from": 2004,
               "to": 2004
-            },
-            {
-              "code": "WX1B",
-              "from": 2025,
-              "to": 2025
             }
           ]
-        }
-      ]
-    },
-    {
-      "name": "x6",
-      "display_name": "X6",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "X6"
-      },
-      "generations": [
+        },
         {
-          "name": "1g",
+          "name": "2g",
           "years": {
-            "from": 1983,
-            "to": 2025
+            "from": 2006,
+            "to": 2013
           },
           "colors": [
             {
               "code": "300",
-              "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "309",
-              "from": 2004,
-              "to": 2004
+              "from": 2006,
+              "to": 2013
             },
             {
               "code": "416",
-              "from": 2004,
-              "to": 2025
-            },
-            {
-              "code": "496",
-              "from": 2004,
-              "to": 2004
+              "from": 2006,
+              "to": 2013
             },
             {
               "code": "668",
-              "from": 1983,
+              "from": 2006,
+              "to": 2013
+            },
+            {
+              "code": "C4R",
+              "from": 2006,
+              "to": 2013
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2013,
+            "to": 2018
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2013,
+              "to": 2018
+            },
+            {
+              "code": "416",
+              "from": 2013,
+              "to": 2018
+            },
+            {
+              "code": "668",
+              "from": 2013,
+              "to": 2018
+            },
+            {
+              "code": "C4R",
+              "from": 2013,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2018,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2018,
               "to": 2025
             },
             {
-              "code": "A14",
-              "from": 2004,
-              "to": 2004
+              "code": "416",
+              "from": 2018,
+              "to": 2025
             },
             {
-              "code": "A38",
-              "from": 2004,
-              "to": 2004
+              "code": "668",
+              "from": 2018,
+              "to": 2025
             },
             {
               "code": "C1K",
@@ -7234,11 +7891,6 @@
               "to": 2025
             },
             {
-              "code": "C47",
-              "from": 2004,
-              "to": 2004
-            },
-            {
               "code": "C4G",
               "from": 2025,
               "to": 2025
@@ -7250,7 +7902,7 @@
             },
             {
               "code": "C4R",
-              "from": 2004,
+              "from": 2018,
               "to": 2025
             },
             {
@@ -7274,24 +7926,172 @@
               "to": 2025
             },
             {
-              "code": "N19",
-              "from": 2004,
-              "to": 2004
+              "code": "WC35",
+              "from": 2025,
+              "to": 2025
             },
             {
-              "code": "WA22",
-              "from": 2004,
-              "to": 2004
+              "code": "WC36",
+              "from": 2025,
+              "to": 2025
             },
             {
-              "code": "WA29",
-              "from": 2004,
-              "to": 2004
+              "code": "WC4W",
+              "from": 2025,
+              "to": 2025
             },
             {
-              "code": "WA35",
-              "from": 2004,
-              "to": 2004
+              "code": "WX1B",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "x6",
+      "display_name": "X6",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "X6"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2008,
+            "to": 2014
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2008,
+              "to": 2014
+            },
+            {
+              "code": "416",
+              "from": 2008,
+              "to": 2014
+            },
+            {
+              "code": "668",
+              "from": 2008,
+              "to": 2014
+            },
+            {
+              "code": "C4R",
+              "from": 2008,
+              "to": 2014
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2014,
+            "to": 2019
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2014,
+              "to": 2019
+            },
+            {
+              "code": "416",
+              "from": 2014,
+              "to": 2019
+            },
+            {
+              "code": "668",
+              "from": 2014,
+              "to": 2019
+            },
+            {
+              "code": "C4R",
+              "from": 2014,
+              "to": 2019
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "300",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "416",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "668",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "C1K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C1M",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C3D",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C3G",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4G",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4P",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C4R",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "C4S",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C5A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C6A",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "M27",
+              "from": 2025,
+              "to": 2025
             },
             {
               "code": "WC36",
@@ -7307,11 +8107,6 @@
               "code": "WC57",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "WX03",
-              "from": 2004,
-              "to": 2004
             },
             {
               "code": "WX1B",
@@ -7692,666 +8487,6 @@
               "code": "YA04",
               "from": 2004,
               "to": 2004
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "3-series-cabrio",
-      "display_name": "3-SERIES Cabrio",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "3-SERIES Cabrio"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1984,
-            "to": 2023
-          },
-          "colors": [
-            {
-              "code": "181",
-              "from": 1984,
-              "to": 1984
-            },
-            {
-              "code": "314",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "316",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "317",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "349",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "362",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "364",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "372",
-              "from": 2004,
-              "to": 2023
-            },
-            {
-              "code": "376",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "381",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "400",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "405",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "416",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "438",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "468",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "470",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A07",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A08",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A13",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A17",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A18",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A22",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A34",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "A35",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "R41785",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "S44",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "WS11",
-              "from": 2004,
-              "to": 2004
-            },
-            {
-              "code": "WX03",
-              "from": 2004,
-              "to": 2004
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "z-series",
-      "display_name": "Z-Series",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Z-Series"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1988,
-            "to": 2025
-          },
-          "colors": [
-            {
-              "code": "218",
-              "from": 1988,
-              "to": 2007
-            },
-            {
-              "code": "300",
-              "from": 2007,
-              "to": 2025
-            },
-            {
-              "code": "317",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "335",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "359",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "372",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "379",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "406",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "416",
-              "from": 2007,
-              "to": 2025
-            },
-            {
-              "code": "445",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "449",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "451",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "481",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "512",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "621",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "891",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "892",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "894",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "A07",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "A10",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "A11",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "A38",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "C47",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "M474",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "S07",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "S10",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "S12",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "WA31",
-              "from": 2007,
-              "to": 2007
-            },
-            {
-              "code": "WS01",
-              "from": 2007,
-              "to": 2007
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "m-series",
-      "display_name": "M-Series",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "M-Series"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1990,
-            "to": 2025
-          },
-          "colors": [
-            {
-              "code": "250",
-              "from": 1990,
-              "to": 1990
-            },
-            {
-              "code": "300",
-              "from": 2008,
-              "to": 2025
-            },
-            {
-              "code": "335",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "349",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "381",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "399",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "406",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "416",
-              "from": 2008,
-              "to": 2025
-            },
-            {
-              "code": "440",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "482",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "490",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "496",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "512",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "621",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "A08",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "A14",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "A81",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "A82",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "A92",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "C47",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "C6E",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "M27",
-              "from": 2008,
-              "to": 2025
-            },
-            {
-              "code": "N19",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "S10",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "S12",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "S44",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "U314",
-              "from": 1990,
-              "to": 2008
-            },
-            {
-              "code": "U405",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA22",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA31",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA32",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA52",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA53",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA72",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA75",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WA76",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WX03",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "WX04",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "X01",
-              "from": 2008,
-              "to": 2008
-            },
-            {
-              "code": "YA61",
-              "from": 2008,
-              "to": 2008
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "alpina",
-      "display_name": "Alpina",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Alpina"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1993,
-            "to": 2025
-          },
-          "colors": [
-            {
-              "code": "300",
-              "from": 1993,
-              "to": 2025
-            },
-            {
-              "code": "416",
-              "from": 2009,
-              "to": 2025
-            },
-            {
-              "code": "C1K",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C31",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C3D",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4P",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C4R",
-              "from": 2009,
-              "to": 2025
-            },
-            {
-              "code": "C4S",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C5A",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "C6A",
-              "from": 2009,
-              "to": 2025
-            },
-            {
-              "code": "C7Y",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "U08",
-              "from": 2009,
-              "to": 2025
-            },
-            {
-              "code": "WA46",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC1F",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC36",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4E",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC4W",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WC57",
-              "from": 2025,
-              "to": 2025
-            },
-            {
-              "code": "WX1B",
-              "from": 2025,
-              "to": 2025
             }
           ]
         }
@@ -9098,191 +9233,6 @@
       ]
     },
     {
-      "name": "m",
-      "display_name": "M",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "M"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1996,
-            "to": 2001
-          },
-          "colors": [
-            {
-              "code": "343",
-              "from": 1996,
-              "to": 2001
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "3-series-individual",
-      "display_name": "3-Series Individual",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "3-Series Individual"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1997,
-            "to": 2019
-          },
-          "colors": [
-            {
-              "code": "379",
-              "from": 2005,
-              "to": 2019
-            },
-            {
-              "code": "405",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "416",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "445",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "470",
-              "from": 1997,
-              "to": 2005
-            },
-            {
-              "code": "A10",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "FQ70-1573",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "S03",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "S04",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "S10",
-              "from": 2005,
-              "to": 2005
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "5-series-individual",
-      "display_name": "5-SERIES Individual",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "5-SERIES Individual"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1998,
-            "to": 2008
-          },
-          "colors": [
-            {
-              "code": "621",
-              "from": 1998,
-              "to": 2008
-            },
-            {
-              "code": "FQ70-1573",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "S10",
-              "from": 2003,
-              "to": 2008
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "6-series-individual",
-      "display_name": "6-SERIES Individual",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "6-SERIES Individual"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1998,
-            "to": 2011
-          },
-          "colors": [
-            {
-              "code": "440",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "621",
-              "from": 1998,
-              "to": 1998
-            },
-            {
-              "code": "A10",
-              "from": 2005,
-              "to": 2011
-            },
-            {
-              "code": "A14",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "A39",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "FQ70-1573",
-              "from": 2005,
-              "to": 2005
-            },
-            {
-              "code": "S10",
-              "from": 2005,
-              "to": 2005
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "ix3",
       "display_name": "IX3",
       "aliases": [],
@@ -9322,191 +9272,6 @@
               "code": "WA72",
               "from": 2012,
               "to": 2012
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "7-series-individual",
-      "display_name": "7-SERIES Individual",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "7-SERIES Individual"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2002,
-            "to": 2011
-          },
-          "colors": [
-            {
-              "code": "A10",
-              "from": 2002,
-              "to": 2011
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "z4-m",
-      "display_name": "Z4 M",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Z4 M"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2002,
-            "to": 2012
-          },
-          "colors": [
-            {
-              "code": "A08",
-              "from": 2002,
-              "to": 2012
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "3-series-coupe",
-      "display_name": "3-Series Coupe",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "3-Series Coupe"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2003,
-            "to": 2017
-          },
-          "colors": [
-            {
-              "code": "A13",
-              "from": 2003,
-              "to": 2003
-            },
-            {
-              "code": "A17",
-              "from": 2010,
-              "to": 2017
-            },
-            {
-              "code": "A22",
-              "from": 2010,
-              "to": 2010
-            },
-            {
-              "code": "A53",
-              "from": 2010,
-              "to": 2010
-            },
-            {
-              "code": "S44",
-              "from": 2010,
-              "to": 2010
-            },
-            {
-              "code": "WS11",
-              "from": 2010,
-              "to": 2010
-            },
-            {
-              "code": "WX03",
-              "from": 2010,
-              "to": 2017
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "6-series-cabrio",
-      "display_name": "6-Series Cabrio",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "6-Series Cabrio"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2004,
-            "to": 2008
-          },
-          "colors": [
-            {
-              "code": "440",
-              "from": 2004,
-              "to": 2008
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "motorcycle",
-      "display_name": "Motorcycle",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Motorcycle"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2017,
-            "to": 2018
-          },
-          "colors": [
-            {
-              "code": "M4T",
-              "from": 2017,
-              "to": 2017
-            },
-            {
-              "code": "M4Z",
-              "from": 2017,
-              "to": 2018
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "townstar",
-      "display_name": "Townstar",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Townstar"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2021,
-            "to": 2025
-          },
-          "colors": [
-            {
-              "code": "WC4W",
-              "from": 2021,
-              "to": 2025
             }
           ]
         }
