@@ -1,0 +1,937 @@
+{
+  "make": "skoda",
+  "colors": {
+    "L8Z8": {
+      "slug": "brillant-silver",
+      "name": "Brillant Silver",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "LA2Z": {
+      "slug": "phoenix-orange",
+      "name": "Phoenix Orange",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "LA7W": {
+      "slug": "reflex-silver",
+      "name": "Reflex Silver",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "LF3K": {
+      "slug": "corrida-red",
+      "name": "Corrida Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "LF3P": {
+      "slug": "velvet-red",
+      "name": "Velvet Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "LF5W": {
+      "slug": "race-blue",
+      "name": "Race Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LF6Z": {
+      "slug": "rally-green",
+      "name": "Rally Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "LF7A": {
+      "slug": "steel-grey",
+      "name": "Steel Grey",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "LF7C": {
+      "slug": "graphite-grey",
+      "name": "Graphite Grey",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "LF7M": {
+      "slug": "business-gray",
+      "name": "Business Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "LF7Y": {
+      "slug": "quartz-gray",
+      "name": "Quartz Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "LF8H": {
+      "slug": "capu-ino-beige",
+      "name": "Capuçino Beige",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "LF8V": {
+      "slug": "magnetik-kahve",
+      "name": "Magnetik Kahve",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LF8Z": {
+      "slug": "maple-kahve",
+      "name": "Maple Kahve",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LF9E": {
+      "slug": "candy-wh-te",
+      "name": "Candy Whıte",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LF9F": {
+      "slug": "laser-white",
+      "name": "Laser White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "LF9R": {
+      "slug": "magic-black",
+      "name": "Magic Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "LF9X": {
+      "slug": "crystal-black",
+      "name": "Crystal Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "LG5W": {
+      "slug": "titan-bluesi",
+      "name": "Titan Bluesi",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LG6Y": {
+      "slug": "emerald-green",
+      "name": "Emerald Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "LQ5X": {
+      "slug": "denim-blue",
+      "name": "Denim Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LS9R": {
+      "slug": "moon-pearl-white",
+      "name": "Moon Pearl White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "LV5F": {
+      "slug": "enerji-blue",
+      "name": "Enerji Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LW5Q": {
+      "slug": "lava-blau",
+      "name": "Lava Blau",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LG6E": {
+      "slug": "mamba-green",
+      "name": "Mamba green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "M2M2": {
+      "slug": "tangerine-orange-exclus-ve",
+      "name": "Tangerine Orange Exclusıve",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "LF1Y": {
+      "slug": "dragonskin-gold",
+      "name": "Dragonskin Gold",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LV5Q": {
+      "slug": "lava-blau-2",
+      "name": "Lava Blau",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LR1B": {
+      "slug": "ice-tea-yellow",
+      "name": "Ice Tea Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "LB5K": {
+      "slug": "reef-blue",
+      "name": "Reef Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LS3M": {
+      "slug": "carmine-red",
+      "name": "Carmine Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "LM7P": {
+      "slug": "pebble-silver",
+      "name": "Pebble Silver",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "LC9A": {
+      "slug": "pure-white",
+      "name": "Pure White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "LY9T": {
+      "slug": "ebony-black",
+      "name": "Ebony Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "LF8P": {
+      "slug": "bronx-gold",
+      "name": "Bronx Gold",
+      "hex": "#6F7377",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "fabia",
+      "display_name": "Fabia",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Fabia"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "L8Z8",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LA2Z",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF3K",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF3P",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF6Z",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7C",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8H",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8Z",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9E",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LG5W",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LQ5X",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2024
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kamiq",
+      "display_name": "Kamiq",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Kamiq"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "LA2Z",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF3K",
+              "from": 2022,
+              "to": 2022
+            },
+            {
+              "code": "LF3P",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF6Z",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7A",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7C",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8Z",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LG5W",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "karoq",
+      "display_name": "Karoq",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Karoq"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "LA2Z",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF3P",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7A",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7C",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LF7M",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8V",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LG6Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kodiaq",
+      "display_name": "Kodiaq",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Kodiaq"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF3P",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7A",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7C",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7M",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8P",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "LF8V",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF9X",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LG6Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LV5Q",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "octavia",
+      "display_name": "Octavia",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Octavia"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "LA2Z",
+              "from": 2022,
+              "to": 2024
+            },
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF3K",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF3P",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7A",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7C",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9E",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LG5W",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LG6E",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LV5Q",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scala",
+      "display_name": "Scala",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Scala"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF3P",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF6Z",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7A",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7C",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8Z",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LG5W",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2024
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "superb",
+      "display_name": "Superb",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Superb"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "L8Z8",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "LA7W",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LB5K",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "LC9A",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "LF1Y",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "LF3P",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF5W",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7A",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "LF7C",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "LF7M",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF7Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF8V",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LF9R",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "LF9X",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LG6Y",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LM7P",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "LR1B",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "LS3M",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "LS9R",
+              "from": 2022,
+              "to": 2024
+            },
+            {
+              "code": "LV5F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LW5Q",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "LY9T",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "M2M2",
+              "from": 2023,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

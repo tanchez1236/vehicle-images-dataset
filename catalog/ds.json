@@ -1,0 +1,226 @@
+{
+  "make": "ds",
+  "colors": {
+    "KWE": {
+      "slug": "pearl-white",
+      "name": "Pearl White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "EPH": {
+      "slug": "crystal-gray",
+      "name": "Crystal Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "ESC": {
+      "slug": "pastel-gray",
+      "name": "Pastel Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "EVL": {
+      "slug": "platinum-gray",
+      "name": "Platinum Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "KTV": {
+      "slug": "pearl-black-black",
+      "name": "Pearl Black Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "EPQ": {
+      "slug": "velvet-red",
+      "name": "Velvet Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "KQL": {
+      "slug": "safir-blue",
+      "name": "Safir Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "EAP": {
+      "slug": "gece-bluesi",
+      "name": "Gece Bluesi",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "KCA": {
+      "slug": "tekno-gray",
+      "name": "Tekno Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "ds-4",
+      "display_name": "DS 4",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "DS 4"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "EPH",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "EPQ",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "ESC",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "EVL",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KCA",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "KQL",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "KTV",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KWE",
+              "from": 2023,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ds-7",
+      "display_name": "DS 7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "DS 7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "EPH",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "EPQ",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "ESC",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "EVL",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KCA",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "KQL",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KTV",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KWE",
+              "from": 2023,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ds-9",
+      "display_name": "DS 9",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "DS 9"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "EAP",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "EPH",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "EVL",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KTV",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KWE",
+              "from": 2023,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
