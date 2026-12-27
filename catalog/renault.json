@@ -2112,6 +2112,12 @@
       "name": "Ultraviolet Met.",
       "hex": "#6F7377",
       "aliases": []
+    },
+    "RNQ": {
+      "slug": "bleu-volga-2",
+      "name": "Bleu Volga",
+      "hex": "#6F7377",
+      "aliases": []
     }
   },
   "models": [
@@ -2978,7 +2984,7 @@
           "name": "1g",
           "years": {
             "from": 2010,
-            "to": 2017
+            "to": 2024
           },
           "colors": [
             {
@@ -3012,14 +3018,6 @@
               "to": 2013
             }
           ]
-        },
-        {
-          "name": "2g",
-          "years": {
-            "from": 2017,
-            "to": 2024
-          },
-          "colors": []
         }
       ]
     },
@@ -3776,7 +3774,7 @@
           "name": "1g",
           "years": {
             "from": 2004,
-            "to": 2012
+            "to": 2026
           },
           "colors": [
             {
@@ -3820,22 +3818,6 @@
               "to": 2010
             }
           ]
-        },
-        {
-          "name": "2g",
-          "years": {
-            "from": 2012,
-            "to": 2020
-          },
-          "colors": []
-        },
-        {
-          "name": "3g",
-          "years": {
-            "from": 2020,
-            "to": 2026
-          },
-          "colors": []
         }
       ]
     },
@@ -3852,7 +3834,7 @@
           "name": "1g",
           "years": {
             "from": 2008,
-            "to": 2012
+            "to": 2026
           },
           "colors": [
             {
@@ -3876,22 +3858,6 @@
               "to": 2009
             }
           ]
-        },
-        {
-          "name": "2g",
-          "years": {
-            "from": 2012,
-            "to": 2020
-          },
-          "colors": []
-        },
-        {
-          "name": "3g",
-          "years": {
-            "from": 2020,
-            "to": 2026
-          },
-          "colors": []
         }
       ]
     },
@@ -5185,7 +5151,63 @@
             "from": 2010,
             "to": 2024
           },
-          "colors": []
+          "colors": [
+            {
+              "code": "071",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "379",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "396",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "423",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "489",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "719",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "J47",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "KNH",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "QNG",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "RNQ",
+              "from": 2010,
+              "to": 2024
+            },
+            {
+              "code": "Z20",
+              "from": 2010,
+              "to": 2024
+            }
+          ]
         }
       ]
     },
@@ -7240,66 +7262,6 @@
             {
               "code": "676",
               "from": 1988,
-              "to": 1994
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "r21slashnevada",
-      "display_name": "R21Slashnevada",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "R21Slashnevada"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1989,
-            "to": 1994
-          },
-          "colors": [
-            {
-              "code": "454",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "455",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "617",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "630",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "643",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "676",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "763",
-              "from": 1989,
-              "to": 1994
-            },
-            {
-              "code": "777",
-              "from": 1989,
               "to": 1994
             }
           ]

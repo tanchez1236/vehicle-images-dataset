@@ -1242,6 +1242,66 @@
       "name": "Azul Polaris Met.",
       "hex": "#6F7377",
       "aliases": []
+    },
+    "4K": {
+      "slug": "beige-sahara-met-2",
+      "name": "Beige Sahara Met",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "6X": {
+      "slug": "kirschrot-met",
+      "name": "Kirschrot Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "8E": {
+      "slug": "reflexsilber-met",
+      "name": "Reflexsilber Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "8X": {
+      "slug": "azul-race-met",
+      "name": "Azul Race Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9P": {
+      "slug": "candy-weiss-4",
+      "name": "Candy Weiss",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "F6": {
+      "slug": "rojo-volcan-met",
+      "name": "Rojo Volcan Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "G0": {
+      "slug": "modra-denim-blau-met",
+      "name": "Modra Denim Blau Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "F3L": {
+      "slug": "kirschrot-met-2",
+      "name": "Kirschrot Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "F5W": {
+      "slug": "azul-race-met-2",
+      "name": "Azul Race Met.",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "Q5X": {
+      "slug": "modra-denim-blau-met-2",
+      "name": "Modra Denim Blau Met.",
+      "hex": "#6F7377",
+      "aliases": []
     }
   },
   "models": [
@@ -3007,7 +3067,93 @@
             "from": 2012,
             "to": 2019
           },
-          "colors": []
+          "colors": [
+            {
+              "code": "1Z",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "4K",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "6X",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "8E",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "8X",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "9P",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F6",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "G0",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "A7W",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F3K",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F3L",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F5W",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F7Y",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F8H",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F9E",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "F9R",
+              "from": 2012,
+              "to": 2019
+            },
+            {
+              "code": "Q5X",
+              "from": 2012,
+              "to": 2019
+            }
+          ]
         }
       ]
     },
