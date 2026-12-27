@@ -186,6 +186,30 @@
       "name": "Crimson Red Pearl",
       "hex": "#B31F2B",
       "aliases": []
+    },
+    "29M": {
+      "slug": "frost-blue-metallic",
+      "name": "Frost Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "NEU-286E": {
+      "slug": "shield-black-matte",
+      "name": "Shield Black Matte",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "NEU251E": {
+      "slug": "carbon-black",
+      "name": "Carbon Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "NEU296E": {
+      "slug": "lunar-silver-metallic",
+      "name": "Lunar Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
     }
   },
   "models": [
@@ -271,8 +295,8 @@
         {
           "name": "1g",
           "years": {
-            "from": 2011,
-            "to": 2025
+            "from": 2017,
+            "to": 2023
           },
           "colors": [
             {
@@ -312,14 +336,23 @@
             },
             {
               "code": "PMMR",
-              "from": 2011,
+              "from": 2017,
               "to": 2018
             },
             {
               "code": "PPSR",
-              "from": 2011,
+              "from": 2017,
               "to": 2018
-            },
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
             {
               "code": "R-113E",
               "from": 2025,
@@ -341,8 +374,8 @@
         {
           "name": "1g",
           "years": {
-            "from": 2011,
-            "to": 2025
+            "from": 2012,
+            "to": 2020
           },
           "colors": [
             {
@@ -357,17 +390,12 @@
             },
             {
               "code": "E100E",
-              "from": 2011,
+              "from": 2012,
               "to": 2018
             },
             {
-              "code": "E211AU322T",
-              "from": 2011,
-              "to": 2011
-            },
-            {
               "code": "E211RU415T",
-              "from": 2011,
+              "from": 2012,
               "to": 2018
             },
             {
@@ -397,38 +425,47 @@
             },
             {
               "code": "PBCW",
-              "from": 2011,
+              "from": 2012,
               "to": 2018
             },
             {
               "code": "PMMR",
-              "from": 2011,
+              "from": 2012,
               "to": 2018
             },
             {
               "code": "PMSG",
-              "from": 2011,
+              "from": 2012,
               "to": 2018
             },
+            {
+              "code": "PPSR",
+              "from": 2012,
+              "to": 2018
+            },
+            {
+              "code": "R211BU223T",
+              "from": 2012,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
             {
               "code": "PN01",
               "from": 2025,
               "to": 2025
             },
             {
-              "code": "PPSR",
-              "from": 2011,
-              "to": 2018
-            },
-            {
               "code": "R-113E",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "R211BU223T",
-              "from": 2011,
-              "to": 2018
             }
           ]
         }
@@ -446,8 +483,8 @@
         {
           "name": "1g",
           "years": {
-            "from": 2011,
-            "to": 2025
+            "from": 2015,
+            "to": 2020
           },
           "colors": [
             {
@@ -462,7 +499,7 @@
             },
             {
               "code": "E100E",
-              "from": 2011,
+              "from": 2015,
               "to": 2018
             },
             {
@@ -497,38 +534,42 @@
             },
             {
               "code": "PBCW",
-              "from": 2011,
+              "from": 2015,
               "to": 2018
-            },
-            {
-              "code": "PMMB",
-              "from": 2011,
-              "to": 2011
             },
             {
               "code": "PMMR",
-              "from": 2011,
+              "from": 2015,
               "to": 2018
             },
+            {
+              "code": "PPSR",
+              "from": 2015,
+              "to": 2018
+            },
+            {
+              "code": "R211BU223T",
+              "from": 2018,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
             {
               "code": "PN01",
               "from": 2025,
               "to": 2025
             },
             {
-              "code": "PPSR",
-              "from": 2011,
-              "to": 2018
-            },
-            {
               "code": "R-113E",
               "from": 2025,
               "to": 2025
-            },
-            {
-              "code": "R211BU223T",
-              "from": 2018,
-              "to": 2018
             }
           ]
         }
@@ -546,33 +587,33 @@
         {
           "name": "1g",
           "years": {
-            "from": 2011,
+            "from": 2020,
             "to": 2024
           },
           "colors": [
             {
               "code": "B101E",
-              "from": 2018,
+              "from": 2020,
               "to": 2024
             },
             {
               "code": "MSS",
-              "from": 2018,
+              "from": 2020,
               "to": 2024
             },
             {
               "code": "NEU101E",
-              "from": 2018,
+              "from": 2020,
               "to": 2024
             },
             {
               "code": "NEU105E",
-              "from": 2018,
+              "from": 2020,
               "to": 2024
             },
             {
               "code": "NEU112E",
-              "from": 2018,
+              "from": 2020,
               "to": 2024
             },
             {
@@ -582,18 +623,57 @@
             },
             {
               "code": "PMMR",
-              "from": 2011,
+              "from": 2020,
               "to": 2024
             },
             {
               "code": "PPSR",
-              "from": 2011,
+              "from": 2020,
               "to": 2024
             },
             {
               "code": "PR00",
               "from": 2024,
               "to": 2024
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "29M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "NEU-286E",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "NEU251E",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "NEU296E",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "PN01",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "R-113E",
+              "from": 2025,
+              "to": 2026
             }
           ]
         }
