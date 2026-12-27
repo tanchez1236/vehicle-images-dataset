@@ -5267,46 +5267,6 @@
       ]
     },
     {
-      "name": "206theplus",
-      "display_name": "206Theplus",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "206Theplus"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2009,
-            "to": 2014
-          },
-          "colors": [
-            {
-              "code": "1N",
-              "from": 2009,
-              "to": 2014
-            },
-            {
-              "code": "9V",
-              "from": 2009,
-              "to": 2014
-            },
-            {
-              "code": "249",
-              "from": 2009,
-              "to": 2014
-            },
-            {
-              "code": "611A",
-              "from": 2009,
-              "to": 2014
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "207-cc",
       "display_name": "207 Cc",
       "aliases": [],
@@ -5444,7 +5404,7 @@
           "name": "1g",
           "years": {
             "from": 2013,
-            "to": 2018
+            "to": 2026
           },
           "colors": [
             {
@@ -5773,8 +5733,8 @@
         {
           "name": "1g",
           "years": {
-            "from": 2015,
-            "to": 2019
+            "from": 2013,
+            "to": 2026
           },
           "colors": [
             {
@@ -6262,8 +6222,8 @@
         {
           "name": "1g",
           "years": {
-            "from": 2021,
-            "to": 2023
+            "from": 2010,
+            "to": 2026
           },
           "colors": [
             {
@@ -6651,31 +6611,6 @@
       ]
     },
     {
-      "name": "itraitdunionon",
-      "display_name": "Itraitdunionon",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Itraitdunionon"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2011,
-            "to": 2018
-          },
-          "colors": [
-            {
-              "code": "KCZ",
-              "from": 2011,
-              "to": 2018
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "j5",
       "display_name": "J5",
       "aliases": [],
@@ -6740,86 +6675,6 @@
               "code": "1682",
               "from": 1990,
               "to": 1991
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "ranch",
-      "display_name": "Ranch",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Ranch"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2000,
-            "to": 2008
-          },
-          "colors": [
-            {
-              "code": "EKQ",
-              "from": 2000,
-              "to": 2008
-            },
-            {
-              "code": "EWP",
-              "from": 2000,
-              "to": 2008
-            },
-            {
-              "code": "EZR",
-              "from": 2000,
-              "to": 2008
-            },
-            {
-              "code": "KJF",
-              "from": 2000,
-              "to": 2008
-            },
-            {
-              "code": "KMH",
-              "from": 2000,
-              "to": 2008
-            },
-            {
-              "code": "KPV",
-              "from": 2000,
-              "to": 2008
-            },
-            {
-              "code": "KQV",
-              "from": 2000,
-              "to": 2008
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "wagon",
-      "display_name": "Wagon",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Wagon"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1976,
-            "to": 1979
-          },
-          "colors": [
-            {
-              "code": "206",
-              "from": 1976,
-              "to": 1979
             }
           ]
         }

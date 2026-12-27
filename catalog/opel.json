@@ -3916,8 +3916,22 @@
         {
           "name": "1g",
           "years": {
-            "from": 1990,
-            "to": 2017
+            "from": 2001,
+            "to": 2005
+          },
+          "colors": [
+            {
+              "code": "547",
+              "from": 2001,
+              "to": 2005
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2013,
+            "to": 2019
           },
           "colors": [
             {
@@ -3937,13 +3951,8 @@
             },
             {
               "code": "547",
-              "from": 1990,
+              "from": 2013,
               "to": 2017
-            },
-            {
-              "code": "GQY",
-              "from": 1990,
-              "to": 1998
             }
           ]
         }
@@ -5298,14 +5307,14 @@
         {
           "name": "1g",
           "years": {
-            "from": 2012,
-            "to": 2017
+            "from": 2007,
+            "to": 2026
           },
           "colors": [
             {
               "code": "01Q",
               "from": 2012,
-              "to": 2017
+              "to": 2014
             },
             {
               "code": "10L",
@@ -5316,11 +5325,6 @@
               "code": "11S",
               "from": 2012,
               "to": 2014
-            },
-            {
-              "code": "169V",
-              "from": 2017,
-              "to": 2017
             },
             {
               "code": "190",
@@ -5335,17 +5339,17 @@
             {
               "code": "40Q",
               "from": 2012,
-              "to": 2017
+              "to": 2014
             },
             {
               "code": "50M",
               "from": 2014,
-              "to": 2017
+              "to": 2014
             },
             {
               "code": "547",
               "from": 2012,
-              "to": 2017
+              "to": 2014
             },
             {
               "code": "GAR",
@@ -5356,106 +5360,31 @@
               "code": "GQY",
               "from": 2012,
               "to": 2012
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "corsatraitdunione",
-      "display_name": "Corsatraitdunione",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Corsatraitdunione"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2019,
-            "to": 2023
-          },
-          "colors": [
-            {
-              "code": "EAV",
-              "from": 2023,
-              "to": 2023
             },
             {
-              "code": "EPQ",
-              "from": 2023,
-              "to": 2023
+              "code": "01Q",
+              "from": 2015,
+              "to": 2017
             },
             {
-              "code": "EWP",
-              "from": 2023,
-              "to": 2023
+              "code": "169V",
+              "from": 2017,
+              "to": 2017
             },
             {
-              "code": "EZR",
-              "from": 2023,
-              "to": 2023
+              "code": "40Q",
+              "from": 2015,
+              "to": 2017
             },
             {
-              "code": "G1R",
-              "from": 2019,
-              "to": 2021
+              "code": "50M",
+              "from": 2015,
+              "to": 2017
             },
             {
-              "code": "G20",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "G40",
-              "from": 2019,
-              "to": 2019
-            },
-            {
-              "code": "G4B",
-              "from": 2019,
-              "to": 2021
-            },
-            {
-              "code": "G4I",
-              "from": 2019,
-              "to": 2021
-            },
-            {
-              "code": "G6L",
-              "from": 2019,
-              "to": 2021
-            },
-            {
-              "code": "G70",
-              "from": 2019,
-              "to": 2021
-            },
-            {
-              "code": "GAZ",
-              "from": 2019,
-              "to": 2019
-            },
-            {
-              "code": "GPQ",
-              "from": 2019,
-              "to": 2021
-            },
-            {
-              "code": "KCA",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "KTV",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "OOS",
-              "from": 2023,
-              "to": 2023
+              "code": "547",
+              "from": 2015,
+              "to": 2017
             }
           ]
         }
@@ -7426,226 +7355,6 @@
               "code": "GZM",
               "from": 2019,
               "to": 2019
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "mokkatraitdunione",
-      "display_name": "Mokkatraitdunione",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Mokkatraitdunione"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2021,
-            "to": 2023
-          },
-          "colors": [
-            {
-              "code": "EAV",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "EHU",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "EPY",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "EWP",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "G20",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "G4I",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "G6L",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "G70",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "GD6",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "GGI",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "KCA",
-              "from": 2023,
-              "to": 2023
-            },
-            {
-              "code": "KTV",
-              "from": 2023,
-              "to": 2023
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "montereyslashisuzu",
-      "display_name": "Montereyslashisuzu",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Montereyslashisuzu"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 1993,
-            "to": 1999
-          },
-          "colors": [
-            {
-              "code": "125",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "280",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "567",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "752",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "753",
-              "from": 1993,
-              "to": 1999
-            },
-            {
-              "code": "755",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "756",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "757",
-              "from": 1993,
-              "to": 1999
-            },
-            {
-              "code": "758",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "759",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "760",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "826",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "849",
-              "from": 1996,
-              "to": 1999
-            },
-            {
-              "code": "858",
-              "from": 1999,
-              "to": 1999
-            },
-            {
-              "code": "871",
-              "from": 1996,
-              "to": 1999
-            },
-            {
-              "code": "872",
-              "from": 1996,
-              "to": 1999
-            },
-            {
-              "code": "880",
-              "from": 1999,
-              "to": 1999
-            },
-            {
-              "code": "951",
-              "from": 1999,
-              "to": 1999
-            },
-            {
-              "code": "J3A",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "J3D",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "J3E",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "J3G",
-              "from": 1993,
-              "to": 1996
-            },
-            {
-              "code": "J3M",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "J4F",
-              "from": 1996,
-              "to": 1996
             }
           ]
         }

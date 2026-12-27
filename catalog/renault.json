@@ -2614,34 +2614,14 @@
         {
           "name": "1g",
           "years": {
-            "from": 2006,
-            "to": 2021
+            "from": 2001,
+            "to": 2019
           },
           "colors": [
-            {
-              "code": "205339",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "CNM",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "D69",
-              "from": 2021,
-              "to": 2021
-            },
             {
               "code": "DNR",
               "from": 2012,
               "to": 2012
-            },
-            {
-              "code": "EQB",
-              "from": 2021,
-              "to": 2021
             },
             {
               "code": "F60",
@@ -2652,11 +2632,6 @@
               "code": "GNA",
               "from": 2006,
               "to": 2012
-            },
-            {
-              "code": "GNE",
-              "from": 2021,
-              "to": 2021
             },
             {
               "code": "J37",
@@ -2679,34 +2654,14 @@
               "to": 2012
             },
             {
-              "code": "KPN",
-              "from": 2021,
-              "to": 2021
-            },
-            {
-              "code": "KPW",
-              "from": 2021,
-              "to": 2021
-            },
-            {
               "code": "NNF",
               "from": 2006,
               "to": 2012
             },
             {
-              "code": "NNP",
-              "from": 2021,
-              "to": 2021
-            },
-            {
               "code": "NNQ",
               "from": 2012,
               "to": 2012
-            },
-            {
-              "code": "QNC",
-              "from": 2021,
-              "to": 2021
             },
             {
               "code": "QND",
@@ -2724,14 +2679,14 @@
               "to": 2012
             },
             {
-              "code": "RQH",
-              "from": 2021,
-              "to": 2021
+              "code": "D69",
+              "from": 2013,
+              "to": 2019
             },
             {
-              "code": "RQT",
-              "from": 2021,
-              "to": 2021
+              "code": "KNG",
+              "from": 2013,
+              "to": 2019
             }
           ]
         }
@@ -6484,31 +6439,6 @@
       ]
     },
     {
-      "name": "le-car",
-      "display_name": "Le Car",
-      "aliases": [],
-      "alias_status": {},
-      "market_names": {
-        "GT": "Le Car"
-      },
-      "generations": [
-        {
-          "name": "1g",
-          "years": {
-            "from": 2003,
-            "to": 2003
-          },
-          "colors": [
-            {
-              "code": "396",
-              "from": 2003,
-              "to": 2003
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "lutecia",
       "display_name": "Lutecia",
       "aliases": [],
@@ -6770,58 +6700,176 @@
         {
           "name": "1g",
           "years": {
-            "from": 2007,
-            "to": 2021
+            "from": 2003,
+            "to": 2009
           },
           "colors": [
             {
               "code": "ENV",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "EQC",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "GNE",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "KPN",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "KQA",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "NNP",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "QNC",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "RQH",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "20523",
               "from": 2007,
-              "to": 2021
+              "to": 2009
             },
             {
               "code": "205339",
               "from": 2007,
+              "to": 2009
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2009,
+            "to": 2016
+          },
+          "colors": [
+            {
+              "code": "ENV",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "EQC",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "GNE",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "KPN",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "KQA",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "NNP",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "QNC",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "RQH",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "20523",
+              "from": 2009,
+              "to": 2016
+            },
+            {
+              "code": "205339",
+              "from": 2009,
+              "to": 2016
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 2017,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "ENV",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "EQC",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "GNE",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "KPN",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "KQA",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "NNP",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "QNC",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "RQH",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "20523",
+              "from": 2017,
+              "to": 2021
+            },
+            {
+              "code": "205339",
+              "from": 2017,
               "to": 2021
             }
           ]
