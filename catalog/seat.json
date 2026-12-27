@@ -1002,6 +1002,168 @@
       "name": "Firmamentblau Metallic",
       "hex": "#6F7377",
       "aliases": []
+    },
+    "S1K": {
+      "slug": "amariloo-yo-yo",
+      "name": "Amariloo Yo-Yo",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S5L": {
+      "slug": "azul-canica",
+      "name": "Azul Canica",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S6G": {
+      "slug": "verde-ball",
+      "name": "Verde Ball",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "1Z": {
+      "slug": "black-magic-metallic-2",
+      "name": "Black Magic Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "5X": {
+      "slug": "graphite-grey-metallic-2",
+      "name": "Graphite Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "27A": {
+      "slug": "cup-copper-matt-metallic-rims-bumper",
+      "name": "Cup Copper Matt Metallic (Rims & Bumper)",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "A7C": {
+      "slug": "mondsteingrau",
+      "name": "Mondsteingrau",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S6C": {
+      "slug": "root-green-dark-forest-pearl",
+      "name": "Root Green/Dark Forest Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "Z7C": {
+      "slug": "tamboragrau-pearl",
+      "name": "Tamboragrau Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9DG": {
+      "slug": "dark-aluminium-pearl-specchio-bumper",
+      "name": "Dark Aluminium Pearl (Specchio-Bumper)",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "N7H": {
+      "slug": "magnetic-tech-matt-metallic",
+      "name": "Magnetic Tech Matt Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S4A": {
+      "slug": "dark-void-pearl",
+      "name": "Dark Void Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S6D": {
+      "slug": "rio-green-manganese-matt-pearl",
+      "name": "Rio Green/Manganese Matt Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "S7E": {
+      "slug": "enceladus-grey-matt-pearl",
+      "name": "Enceladus Grey Matt Pearl",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "S8A": {
+      "slug": "century-bronze-matt-pearl",
+      "name": "Century Bronze Matt Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "X7L": {
+      "slug": "manhattangrau-pearl-roof-2",
+      "name": "Manhattangrau Pearl (Roof)",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S4B": {
+      "slug": "plasma-iridescent-pearl",
+      "name": "Plasma Iridescent Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "1B": {
+      "slug": "mojawebeige-atacama-desert-metallic",
+      "name": "Mojawebeige/Atacama Desert Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "5K": {
+      "slug": "urano-grey-2",
+      "name": "Urano Grey",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "D9": {
+      "slug": "tavascan-blue-pearl",
+      "name": "Tavascan Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "L3": {
+      "slug": "century-bronze-matt-pearl-2",
+      "name": "Century Bronze Matt Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "Q5": {
+      "slug": "dark-void-pearl-2",
+      "name": "Dark Void Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "X5H": {
+      "slug": "cosmos-blue-metallic",
+      "name": "Cosmos Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "J1B": {
+      "slug": "rapsgelb-transp",
+      "name": "Rapsgelb (Transp.)",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S3P": {
+      "slug": "rojo-volcan-metallic",
+      "name": "Rojo Volcan Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S7A": {
+      "slug": "taiga-grey-metallic",
+      "name": "Taiga Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "Q5C": {
+      "slug": "blue-petrol-matt-pearl",
+      "name": "Blue Petrol Matt Pearl",
+      "hex": "#234073",
+      "aliases": []
     }
   },
   "models": [
@@ -2710,6 +2872,1136 @@
               "code": "Z7G",
               "from": 2018,
               "to": 2021
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "altea-freetrack",
+      "display_name": "Altea Freetrack",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Altea Freetrack"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2007,
+            "to": 2014
+          },
+          "colors": [
+            {
+              "code": "0C",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "9M",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "B4",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "I4",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "L8",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "B9A",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "X7R",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "X7W",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "Z9Y",
+              "from": 2007,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "altea-xl",
+      "display_name": "Altea Xl",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Altea Xl"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2007,
+            "to": 2014
+          },
+          "colors": [
+            {
+              "code": "9M",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "B4",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "I4",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "L7",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "B9A",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "S7K",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "X7W",
+              "from": 2007,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "arosa",
+      "display_name": "Arosa",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Arosa"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1997,
+            "to": 2005
+          },
+          "colors": [
+            {
+              "code": "041",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "B9A",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "C9Z",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "P3G",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S1H",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S1K",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S5L",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S5M",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S6G",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S7N",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "S7U",
+              "from": 1997,
+              "to": 2005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ateca-cupra",
+      "display_name": "Ateca Cupra",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Ateca Cupra"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2020,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "1Z",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "5X",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "1XZ",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "27A",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "8Z8",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "F9E",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "S9R",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "X6T",
+              "from": 2020,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cordoba-vario",
+      "display_name": "Cordoba Vario",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cordoba Vario"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1998,
+            "to": 2003
+          },
+          "colors": [
+            {
+              "code": "B4",
+              "from": 1998,
+              "to": 2003
+            },
+            {
+              "code": "B9A",
+              "from": 1998,
+              "to": 2003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cupra-born",
+      "display_name": "Cupra Born",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cupra Born"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "27A",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "3FZ",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "A7C",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "S6C",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "W5Q",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "Z7C",
+              "from": 2021,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cupra-formentor",
+      "display_name": "Cupra Formentor",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cupra Formentor"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2020,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1XZ",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "27A",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "9DG",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "N7H",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "Q5H",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "S4A",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "S6D",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "S7E",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "S7G",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "S8A",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "X7L",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2020,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cupra-raval",
+      "display_name": "Cupra Raval",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cupra Raval"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2026,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1XZ",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "27A",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "Q5H",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "S4B",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "S6D",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "S7H",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "S8A",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2026,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cupra-tavascan",
+      "display_name": "Cupra Tavascan",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cupra Tavascan"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "0E",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "1B",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "5K",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "D9",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "L3",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "Q5",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "27A",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "C7Q",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "V7W",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cupra-terramar",
+      "display_name": "Cupra Terramar",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cupra Terramar"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1XZ",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "27A",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "Q5H",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "S4A",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "S6D",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "S7E",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "S8A",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "X5H",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "Z7C",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "exeo-st",
+      "display_name": "Exeo St",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Exeo St"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2009,
+            "to": 2014
+          },
+          "colors": [
+            {
+              "code": "9M",
+              "from": 2009,
+              "to": 2014
+            },
+            {
+              "code": "B4",
+              "from": 2009,
+              "to": 2014
+            },
+            {
+              "code": "I4",
+              "from": 2009,
+              "to": 2014
+            },
+            {
+              "code": "B9A",
+              "from": 2009,
+              "to": 2014
+            },
+            {
+              "code": "X7W",
+              "from": 2009,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ibiza-st",
+      "display_name": "Ibiza St",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Ibiza St"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2010,
+            "to": 2019
+          },
+          "colors": [
+            {
+              "code": "0X1",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "B9A",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "S3H",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "S7H",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "S9R",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "W2Y",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "W5L",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "Y9T",
+              "from": 2010,
+              "to": 2019
+            },
+            {
+              "code": "Z7G",
+              "from": 2010,
+              "to": 2019
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "inca",
+      "display_name": "Inca",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Inca"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1996,
+            "to": 2004
+          },
+          "colors": [
+            {
+              "code": "B9A",
+              "from": 1996,
+              "to": 2004
+            },
+            {
+              "code": "J1B",
+              "from": 1996,
+              "to": 2004
+            },
+            {
+              "code": "P3G",
+              "from": 1996,
+              "to": 2004
+            },
+            {
+              "code": "S3P",
+              "from": 1996,
+              "to": 2004
+            },
+            {
+              "code": "S5X",
+              "from": 1996,
+              "to": 2004
+            },
+            {
+              "code": "S6G",
+              "from": 1996,
+              "to": 2004
+            },
+            {
+              "code": "S7N",
+              "from": 1996,
+              "to": 2004
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "leon-cupra",
+      "display_name": "Leon Cupra",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Leon Cupra"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "27A",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "N7H",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "Q5H",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S4A",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S6D",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S7A",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S7E",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S7G",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S8A",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "X7L",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2011,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "leon-cupra-sportstourer",
+      "display_name": "Leon Cupra Sportstourer",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Leon Cupra Sportstourer"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "27A",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "8Z8",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "N7H",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "Q5H",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S4A",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S6D",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S7A",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S7E",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S7G",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S8A",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "X7L",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2022,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "leon-cupra-st",
+      "display_name": "Leon Cupra St",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Leon Cupra St"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2020,
+            "to": 2021
+          },
+          "colors": [
+            {
+              "code": "0X1",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "27A",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "B9A",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "N7H",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "Q5C",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "S7G",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "S7H",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "S9R",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "X5B",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "Y9T",
+              "from": 2020,
+              "to": 2021
+            },
+            {
+              "code": "Z7G",
+              "from": 2020,
+              "to": 2021
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "leon-sportstourer",
+      "display_name": "Leon Sportstourer",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Leon Sportstourer"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "0X1",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "3EO",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "67E",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "Q5H",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S7G",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S7H",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "S9R",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "Y9T",
+              "from": 2022,
+              "to": 2026
             }
           ]
         }
