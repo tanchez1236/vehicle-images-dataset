@@ -1969,6 +1969,18 @@
       "slug": "sunrise-orange-metallic",
       "name": "Sunrise Orange Metallic",
       "hex": "#D4581F"
+    },
+    "ZWZ": {
+      "slug": "brave-khaki-metallic-2",
+      "name": "Brave Khaki Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "ZYA": {
+      "slug": "oxford-blue-metallic",
+      "name": "Oxford Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
     }
   },
   "models": [
@@ -2434,7 +2446,58 @@
             "from": 2018,
             "to": 2026
           },
-          "colors": []
+          "colors": [
+            {
+              "code": "11U",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "Z7Q",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZAM",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZBD",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZHJ",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZKB",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZQZ",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZTN",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZWZ",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "ZYA",
+              "from": 2018,
+              "to": 2026
+            }
+          ]
         }
       ],
       "display_name": "Ertiga",

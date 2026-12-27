@@ -1,0 +1,2445 @@
+{
+  "make": "fiat",
+  "colors": {
+    "149": {
+      "slug": "verde-alpi-matte",
+      "name": "Verde Alpi Matte",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "196": {
+      "slug": "verde-rugiada-metallic",
+      "name": "Verde Rugiada Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "205C": {
+      "slug": "mineral-grey-metallic",
+      "name": "Mineral Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "230B": {
+      "slug": "peacock-blue-metallic",
+      "name": "Peacock Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "231B": {
+      "slug": "mocha-latte",
+      "name": "Mocha Latte",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "237": {
+      "slug": "rose-gold-metallic",
+      "name": "Rose Gold Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "268A": {
+      "slug": "bianco-gelato",
+      "name": "Bianco Gelato",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "278": {
+      "slug": "celestial-blue-pearl",
+      "name": "Celestial Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "296": {
+      "slug": "bianci-divino",
+      "name": "Bianci Divino",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "348": {
+      "slug": "grigio-audi-metallic",
+      "name": "Grigio Audi Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "414": {
+      "slug": "hypnotique-red",
+      "name": "Hypnotique Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "562": {
+      "slug": "orange",
+      "name": "Orange",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "5CK": {
+      "slug": "arancio-sicilia",
+      "name": "Arancio Sicilia",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "5CL": {
+      "slug": "rosso-passionale",
+      "name": "Rosso Passionale",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "612": {
+      "slug": "minimal-gray-metallic",
+      "name": "Minimal Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "687B": {
+      "slug": "blu-dipinto-di-blu-pearl",
+      "name": "Blu Dipinto Di Blu Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "695": {
+      "slug": "grigio-pompei-metallic",
+      "name": "Grigio Pompei Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "735A": {
+      "slug": "grigio-imprevedibile",
+      "name": "Grigio Imprevedibile",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "753": {
+      "slug": "preto-etna",
+      "name": "Preto Etna",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "876": {
+      "slug": "nero-scorpione-metallic",
+      "name": "Nero Scorpione Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "877": {
+      "slug": "light-blue",
+      "name": "Light Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "878": {
+      "slug": "acid-green",
+      "name": "Acid Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "888": {
+      "slug": "blu-venezia-pearl",
+      "name": "Blu Venezia Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "AY111JSC": {
+      "slug": "billet-silver-metallic",
+      "name": "Billet Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "KAJ": {
+      "slug": "grigio-quarzo-metallic",
+      "name": "Grigio Quarzo Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "KR1": {
+      "slug": "rosso-garanza",
+      "name": "Rosso Garanza",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PAU": {
+      "slug": "granite-crystal-metallic",
+      "name": "Granite Crystal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PSA": {
+      "slug": "grigio-affascinante-metallic",
+      "name": "Grigio Affascinante Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "RCE": {
+      "slug": "blue-jeans-metallic",
+      "name": "Blue Jeans Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "018C": {
+      "slug": "blue-italia-pearl",
+      "name": "Blue Italia Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "019B": {
+      "slug": "verde-tecno-metallic",
+      "name": "Verde Tecno Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "020B": {
+      "slug": "bianco-avorio-pearl",
+      "name": "Bianco Avorio Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "185C": {
+      "slug": "grigio-moda-matte-metallic",
+      "name": "Grigio Moda Matte Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "289": {
+      "slug": "rosso-alfa",
+      "name": "Rosso Alfa",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "785": {
+      "slug": "grigio-cemento",
+      "name": "Grigio Cemento",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "942": {
+      "slug": "lipstick-red-pearl",
+      "name": "Lipstick Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "994A": {
+      "slug": "blu-jeans-metallic-matte",
+      "name": "Blu Jeans Metallic Matte",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "372A": {
+      "slug": "grigio-colosseo-metallic",
+      "name": "Grigio Colosseo Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "390": {
+      "slug": "toscana-green-metallic",
+      "name": "Toscana Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "530A": {
+      "slug": "blue-tornado-pearl",
+      "name": "Blue Tornado Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "603S": {
+      "slug": "warm-gray-metallic-matte-low-gloss",
+      "name": "Warm Gray Metallic Matte - Low Gloss",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "609": {
+      "slug": "grigio-moda-metallic",
+      "name": "Grigio Moda Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "638B": {
+      "slug": "bronzo-donatello-opaco-metallic",
+      "name": "Bronzo Donatello Opaco Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "639B": {
+      "slug": "bronzo-donatello-metallic",
+      "name": "Bronzo Donatello Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "712": {
+      "slug": "giallo-sole",
+      "name": "Giallo Sole",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "DX9": {
+      "slug": "black",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "PBN": {
+      "slug": "hip-hop-yellow",
+      "name": "Hip Hop Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "PVA": {
+      "slug": "orange-2",
+      "name": "Orange",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "SBD": {
+      "slug": "blue-denim",
+      "name": "Blue Denim",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "078A": {
+      "slug": "rosso-amore",
+      "name": "Rosso Amore",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "313": {
+      "slug": "grigio-sfrenato-matte-metallic",
+      "name": "Grigio Sfrenato Matte Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "332A": {
+      "slug": "blu-ceramica",
+      "name": "Blu Ceramica",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "338": {
+      "slug": "verde-rugiada-pearl",
+      "name": "Verde Rugiada Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "374C": {
+      "slug": "verde-sorpresa-metallic",
+      "name": "Verde Sorpresa Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "468C": {
+      "slug": "foresta-gruen-metallic",
+      "name": "Foresta Gruen Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "516": {
+      "slug": "arancio-solare",
+      "name": "Arancio Solare",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "565": {
+      "slug": "grigio-allegro-metallic",
+      "name": "Grigio Allegro Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "567": {
+      "slug": "blu-diponti-di-blu-pearl",
+      "name": "Blu Diponti Di Blu Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "581B": {
+      "slug": "grigio-maestro-metallic",
+      "name": "Grigio Maestro Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "586": {
+      "slug": "caffe-opaco-metallic-matte",
+      "name": "Caffe Opaco Metallic Matte",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "5DP": {
+      "slug": "black-metallic",
+      "name": "Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "756A": {
+      "slug": "arienzo-blue-pearl",
+      "name": "Arienzo Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "789": {
+      "slug": "blu-giotto",
+      "name": "Blu Giotto",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "793": {
+      "slug": "street-gray",
+      "name": "Street Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "VR585B": {
+      "slug": "caffe-lucido-pearl",
+      "name": "Caffe Lucido Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "168": {
+      "slug": "rosso-speed",
+      "name": "Rosso Speed",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "249": {
+      "slug": "branco-banchisa",
+      "name": "Branco Banchisa",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "405C": {
+      "slug": "blu-ocean-metallic",
+      "name": "Blu Ocean Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "417": {
+      "slug": "paprika-orange-pearl-metallic",
+      "name": "Paprika Orange Pearl Metallic",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "444": {
+      "slug": "bronzo-magnetico-pearl",
+      "name": "Bronzo Magnetico Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "448": {
+      "slug": "azzurro-canal-grande-metallic",
+      "name": "Azzurro Canal Grande Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "515B": {
+      "slug": "blu-notturno-mica",
+      "name": "Blu Notturno Mica",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "651": {
+      "slug": "verde-toscana-metallic",
+      "name": "Verde Toscana Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "717": {
+      "slug": "blu-mediterraneo-pearl",
+      "name": "Blu Mediterraneo Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "718B": {
+      "slug": "nero-cinema-metallic",
+      "name": "Nero Cinema Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "722": {
+      "slug": "grigio-perla-pearl",
+      "name": "Grigio Perla Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "132A": {
+      "slug": "rosso-bright-metallic",
+      "name": "Rosso Bright Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "163": {
+      "slug": "rosso-guttuso-metallic",
+      "name": "Rosso Guttuso Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "178A": {
+      "slug": "rosso-alpino",
+      "name": "Rosso Alpino",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "199A": {
+      "slug": "rosso-tiziano",
+      "name": "Rosso Tiziano",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "2704": {
+      "slug": "giallo-ginestra",
+      "name": "Giallo Ginestra",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "285A": {
+      "slug": "rosso-schumacher",
+      "name": "Rosso Schumacher",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "291A": {
+      "slug": "turchese-colpo-di-fulmine-metallic",
+      "name": "Turchese Colpo Di Fulmine Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "475": {
+      "slug": "blue-suggestivo",
+      "name": "Blue Suggestivo",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "488": {
+      "slug": "amarelo-interlagos",
+      "name": "Amarelo Interlagos",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "5JQ": {
+      "slug": "grigio-campovolo",
+      "name": "Grigio Campovolo",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "619": {
+      "slug": "prata-bari-metallic",
+      "name": "Prata Bari Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "620B": {
+      "slug": "grigio-argentovivo-metallic",
+      "name": "Grigio Argentovivo Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "666A": {
+      "slug": "cinza-cromo-metallic",
+      "name": "Cinza Cromo Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "692A": {
+      "slug": "cinza-scandium-metallic",
+      "name": "Cinza Scandium Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "707B": {
+      "slug": "branco-kalahari",
+      "name": "Branco Kalahari",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "806A": {
+      "slug": "preto-vulcano",
+      "name": "Preto Vulcano",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "807A": {
+      "slug": "nero-vesuvio-metallic",
+      "name": "Nero Vesuvio Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "866B": {
+      "slug": "rosso-rubino-metallic",
+      "name": "Rosso Rubino Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "301B": {
+      "slug": "cinza-tellurium-metallic",
+      "name": "Cinza Tellurium Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "534A": {
+      "slug": "branco-alaska-pearl",
+      "name": "Branco Alaska Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "460B": {
+      "slug": "azul-trinidad-perol",
+      "name": "Azul Trinidad Perol",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "113": {
+      "slug": "grigio-artense-metallic",
+      "name": "Grigio Artense Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "293": {
+      "slug": "rosso-esuberante-mica",
+      "name": "Rosso Esuberante Mica",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "471": {
+      "slug": "mediterraneo-blu-metallic",
+      "name": "Mediterraneo Blu Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "479A": {
+      "slug": "blu-line",
+      "name": "Blu Line",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "551A": {
+      "slug": "arancio-spassoso",
+      "name": "Arancio Spassoso",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "691": {
+      "slug": "grigio-fer-metallic",
+      "name": "Grigio Fer Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "6FW": {
+      "slug": "grigio-platine-metallic",
+      "name": "Grigio Platine Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "ERP": {
+      "slug": "copper-gold-pearl-metallic",
+      "name": "Copper Gold Pearl Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "5DL": {
+      "slug": "schnee-weiss",
+      "name": "Schnee Weiss",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "106B": {
+      "slug": "rosso-maranello-mica",
+      "name": "Rosso Maranello Mica",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "284": {
+      "slug": "grigio-bel-tenebroso-metallic",
+      "name": "Grigio Bel Tenebroso Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "318B": {
+      "slug": "grigio-distinto-metallic",
+      "name": "Grigio Distinto Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "805": {
+      "slug": "nero-etna-pearl",
+      "name": "Nero Etna Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "899B": {
+      "slug": "blu-maserati-mica",
+      "name": "Blu Maserati Mica",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "978A": {
+      "slug": "vermelho-montecarlo",
+      "name": "Vermelho Montecarlo",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "979": {
+      "slug": "cinza-silverstone-metallic",
+      "name": "Cinza Silverstone Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "540": {
+      "slug": "gris-strato",
+      "name": "Gris Strato",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PXW": {
+      "slug": "preto-carbon-metallic",
+      "name": "Preto Carbon Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "AY112JRM": {
+      "slug": "redline-pearl",
+      "name": "Redline Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "AY126KWH": {
+      "slug": "arctic-pearl",
+      "name": "Arctic Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "KFP": {
+      "slug": "olive-green-metallic",
+      "name": "Olive Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "PBA": {
+      "slug": "winter-chill-pearl",
+      "name": "Winter Chill Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PF3": {
+      "slug": "electric-orange-pearl",
+      "name": "Electric Orange Pearl",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "PPS": {
+      "slug": "blu-dipinto-di-blu-pearl-2",
+      "name": "Blu Dipinto Di Blu Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PRA": {
+      "slug": "rosso-don-giovanni-pearl",
+      "name": "Rosso Don Giovanni Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "PYT": {
+      "slug": "modena-yellow-pearl",
+      "name": "Modena Yellow Pearl",
+      "hex": "#E0C23A",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "500",
+      "display_name": "500",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "500"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2007,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "149",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "196",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "205C",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "230B",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "231B",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "237",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "268A",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "278",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "296",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "348",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "414",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "562",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "5CK",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "5CL",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "612",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "687B",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "695",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "735A",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "753",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "876",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "877",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "878",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "888",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "AY111JSC",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "KAJ",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "KR1",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "PAU",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "PSA",
+              "from": 2007,
+              "to": 2026
+            },
+            {
+              "code": "RCE",
+              "from": 2007,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500x",
+      "display_name": "500X",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "500X"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2014,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "018C",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "019B",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "020B",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "149",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "185C",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "231B",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "289",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "296",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "348",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "414",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "562",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "5CL",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "753",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "785",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "888",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "942",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "994A",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "PSA",
+              "from": 2014,
+              "to": 2023
+            },
+            {
+              "code": "RCE",
+              "from": 2014,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "500l",
+      "display_name": "500L",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "500L"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2012,
+            "to": 2020
+          },
+          "colors": [
+            {
+              "code": "231B",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "268A",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "372A",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "390",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "530A",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "603S",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "609",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "612",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "638B",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "639B",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "712",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "753",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "DX9",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "KR1",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "PBN",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "PVA",
+              "from": 2012,
+              "to": 2020
+            },
+            {
+              "code": "SBD",
+              "from": 2012,
+              "to": 2020
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "panda",
+      "display_name": "Panda",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Panda"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2003,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "078A",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "268A",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "289",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "296",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "313",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "332A",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "338",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "374C",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "414",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "468C",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "516",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "565",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "567",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "581B",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "586",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "5CK",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "5DP",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "612",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "753",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "756A",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "785",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "789",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "793",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "876",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "KAJ",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "KR1",
+              "from": 2003,
+              "to": 2026
+            },
+            {
+              "code": "VR585B",
+              "from": 2003,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tipo",
+      "display_name": "Tipo",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Tipo"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2015,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "018C",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "168",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "249",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "405C",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "414",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "417",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "444",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "448",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "468C",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "515B",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "612",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "651",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "695",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "717",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "718B",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "722",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "793",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "KAJ",
+              "from": 2015,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "punto",
+      "display_name": "Punto",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Punto"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1993,
+            "to": 2018
+          },
+          "colors": [
+            {
+              "code": "132A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "163",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "178A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "199A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "249",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "268A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "2704",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "285A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "291A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "296",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "348",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "475",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "488",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "562",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "5CL",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "5DP",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "5JQ",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "612",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "619",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "620B",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "666A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "692A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "707B",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "735A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "753",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "806A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "807A",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "866B",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "876",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "KR1",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "PSA",
+              "from": 1993,
+              "to": 2018
+            },
+            {
+              "code": "RCE",
+              "from": 1993,
+              "to": 2018
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "uno",
+      "display_name": "UNO",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "UNO"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1983,
+            "to": 2021
+          },
+          "colors": [
+            {
+              "code": "178A",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "249",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "285A",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "301B",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "534A",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "619",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "666A",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "692A",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "806A",
+              "from": 1983,
+              "to": 2021
+            },
+            {
+              "code": "807A",
+              "from": 1983,
+              "to": 2021
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "palio",
+      "display_name": "Palio",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Palio"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1996,
+            "to": 2017
+          },
+          "colors": [
+            {
+              "code": "249",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "460B",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "5DP",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "753",
+              "from": 1996,
+              "to": 2017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "siena",
+      "display_name": "Siena",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Siena"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1996,
+            "to": 2017
+          },
+          "colors": [
+            {
+              "code": "178A",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "249",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "301B",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "460B",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "619",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "666A",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "692A",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "717",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "806A",
+              "from": 1996,
+              "to": 2017
+            },
+            {
+              "code": "807A",
+              "from": 1996,
+              "to": 2017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "doblo",
+      "display_name": "Doblo",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Doblo"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2000,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "113",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "168",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "199A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "249",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "268A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "293",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "348",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "444",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "448",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "471",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "479A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "515B",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "551A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "5DP",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "612",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "619",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "666A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "691",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "6FW",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "717",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "722",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "735A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "806A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "807A",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "ERP",
+              "from": 2000,
+              "to": 2023
+            },
+            {
+              "code": "KAJ",
+              "from": 2000,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ducato",
+      "display_name": "Ducato",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Ducato"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2006,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "479A",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "551A",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "5DL",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "5DP",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "619",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "691",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "753",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "806A",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "PAU",
+              "from": 2006,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bravo",
+      "display_name": "Bravo",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Bravo"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2007,
+            "to": 2014
+          },
+          "colors": [
+            {
+              "code": "106B",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "249",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "2704",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "284",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "289",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "293",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "296",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "301B",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "318B",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "475",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "488",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "515B",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "612",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "620B",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "666A",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "753",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "805",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "807A",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "876",
+              "from": 2007,
+              "to": 2014
+            },
+            {
+              "code": "899B",
+              "from": 2007,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "strada",
+      "display_name": "Strada",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Strada"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1998,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "249",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "5DP",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "619",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "666A",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "753",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "806A",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "978A",
+              "from": 1998,
+              "to": 2026
+            },
+            {
+              "code": "979",
+              "from": 1998,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "argo",
+      "display_name": "Argo",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Argo"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2017,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "249",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "534A",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "619",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "806A",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "978A",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "979",
+              "from": 2017,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cronos",
+      "display_name": "Cronos",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Cronos"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2018,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "249",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "534A",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "540",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "619",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "806A",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "978A",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "979",
+              "from": 2018,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mobi",
+      "display_name": "Mobi",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Mobi"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2016,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "249",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "534A",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "619",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "806A",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "978A",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "979",
+              "from": 2016,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "toro",
+      "display_name": "Toro",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Toro"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2016,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "296",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "5CL",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "978A",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "AY111JSC",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "PAU",
+              "from": 2016,
+              "to": 2026
+            },
+            {
+              "code": "PXW",
+              "from": 2016,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "freemont",
+      "display_name": "Freemont",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Freemont"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2016
+          },
+          "colors": [
+            {
+              "code": "268A",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "753",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "AY111JSC",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "AY112JRM",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "AY126KWH",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "KAJ",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "KFP",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "KR1",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "PAU",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "PBA",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "PF3",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "PPS",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "PRA",
+              "from": 2011,
+              "to": 2016
+            },
+            {
+              "code": "PYT",
+              "from": 2011,
+              "to": 2016
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

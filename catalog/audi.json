@@ -1790,6 +1790,366 @@
           ]
         }
       ]
+    },
+    {
+      "name": "q5",
+      "display_name": "Q5",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Q5"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2008,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "03",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "5J",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "6Y",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "9004",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "H1PA",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "L5PW",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "LG5C",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "LS9R",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "LZ7W",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "M1M1",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "M4M4",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "N6",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "S5S5",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "T7PA",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "T9PD",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "X5H",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "Y1PA",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "Y9L",
+              "from": 2008,
+              "to": 2026
+            },
+            {
+              "code": "Z7",
+              "from": 2008,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "q7",
+      "display_name": "Q7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Q7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2006,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "03",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "0Q",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "2Z2Z",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "6Y",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "9004",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "D8S",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "J5L",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "L5PW",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "LL1X",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "LM7Q",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "LS9R",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "LX5F",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "LY8S",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "M7P",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "N6",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "R1R1",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "S3M",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "T3PA",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "T7PA",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "T9PD",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "X5H",
+              "from": 2006,
+              "to": 2026
+            },
+            {
+              "code": "Y1PA",
+              "from": 2006,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "e-tron",
+      "display_name": "E Tron",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "E Tron"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "03",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "2L",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "3D3D",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "6Y",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "7M7M",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "9004",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "9E9E",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "H1PA",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "L5PW",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "LD7A",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "LS9R",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "LX5F",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "LX6C",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "LX7F",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "M1M1",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "T9PD",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "X5H",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "Y1PA",
+              "from": 2019,
+              "to": 2026
+            },
+            {
+              "code": "Z7",
+              "from": 2019,
+              "to": 2026
+            }
+          ]
+        }
+      ]
     }
   ]
 }

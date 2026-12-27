@@ -1,0 +1,1436 @@
+{
+  "make": "land-rover",
+  "colors": {
+    "1BN": {
+      "slug": "silicon-silver-metallic",
+      "name": "Silicon Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "1DF": {
+      "slug": "eiger-gray-metallic",
+      "name": "Eiger Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "1DN": {
+      "slug": "charente-gray-pearl-metallic",
+      "name": "Charente Gray Pearl Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "1ED": {
+      "slug": "sedona-red-metallic",
+      "name": "Sedona Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "820": {
+      "slug": "santorini-black-metallic",
+      "name": "Santorini Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "921": {
+      "slug": "narvik-black",
+      "name": "Narvik Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "BAQ": {
+      "slug": "gondwana-stone-metallic",
+      "name": "Gondwana Stone Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "BCE": {
+      "slug": "lantau-bronze-pearl-metallic",
+      "name": "Lantau Bronze Pearl Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "CAH": {
+      "slug": "firenze-red-pearl",
+      "name": "Firenze Red Pearl",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "HIH": {
+      "slug": "pangea-green-metallic",
+      "name": "Pangea Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "JLRC2410": {
+      "slug": "portofino-blue-metallic",
+      "name": "Portofino Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "JLRC2447": {
+      "slug": "tasman-blue-metallic",
+      "name": "Tasman Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LKT": {
+      "slug": "carpathian-grey-metallic",
+      "name": "Carpathian Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "LRC867": {
+      "slug": "fuji-white",
+      "name": "Fuji White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "MGH": {
+      "slug": "hakuba-silver-pearl-metallic",
+      "name": "Hakuba Silver Pearl Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "2454": {
+      "slug": "ostuni-pearl-white-pearl",
+      "name": "Ostuni Pearl White Pearl",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "2495": {
+      "slug": "varesine-blue-metallic",
+      "name": "Varesine Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "1EX": {
+      "slug": "flux-gray-metallic-matte",
+      "name": "Flux Gray Metallic Matte",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "1FK": {
+      "slug": "ionian-silver-matte-metallic",
+      "name": "Ionian Silver Matte Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "1FP": {
+      "slug": "petrolix-blue-metallic",
+      "name": "Petrolix Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "1FT": {
+      "slug": "sanguinello-orange-metallic",
+      "name": "Sanguinello Orange Metallic",
+      "hex": "#C4622D",
+      "aliases": []
+    },
+    "1FV": {
+      "slug": "tribeca-blue-metallic",
+      "name": "Tribeca Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "1GA": {
+      "slug": "sunrise-copper-metallic",
+      "name": "Sunrise Copper Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "1GB": {
+      "slug": "sunrise-copper-satin-metallic",
+      "name": "Sunrise Copper Satin Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "2235": {
+      "slug": "ligurian-black-pearl",
+      "name": "Ligurian Black Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "2241": {
+      "slug": "british-racing-green-5-metallic",
+      "name": "British Racing Green 5 Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "2374": {
+      "slug": "flux-silver-metallic",
+      "name": "Flux Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "2413": {
+      "slug": "constellation-blue-black-pearl",
+      "name": "Constellation Blue Black Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "2464": {
+      "slug": "velocity-blue-metallic-matte",
+      "name": "Velocity Blue Metallic Matte",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "2477": {
+      "slug": "sunset-gold-satin-metallic",
+      "name": "Sunset Gold Satin Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "2485": {
+      "slug": "ionian-silver-metallic",
+      "name": "Ionian Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "2489": {
+      "slug": "tourmaline-brown-metallic",
+      "name": "Tourmaline Brown Metallic",
+      "hex": "#5C4738",
+      "aliases": []
+    },
+    "ALG": {
+      "slug": "tourmaline-brown-metallic-satin",
+      "name": "Tourmaline Brown Metallic Satin",
+      "hex": "#5C4738",
+      "aliases": []
+    },
+    "BCF": {
+      "slug": "corinthian-bronze-metallic",
+      "name": "Corinthian Bronze Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GCE": {
+      "slug": "batumi-gold-metallic",
+      "name": "Batumi Gold Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "HIF": {
+      "slug": "british-racing-green-5-metallic-matte",
+      "name": "British Racing Green 5 Metallic Matte",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "JLR2358": {
+      "slug": "ligurian-black-pearl-2",
+      "name": "Ligurian Black Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "JLRC2463": {
+      "slug": "velocity-blue-pearl-metallic",
+      "name": "Velocity Blue Pearl Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "JLRC2467": {
+      "slug": "belgravia-green-metallic",
+      "name": "Belgravia Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "JLRC2487": {
+      "slug": "icy-white-pearl",
+      "name": "Icy White Pearl",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "JLRC2516": {
+      "slug": "arroios-grey-metallic",
+      "name": "Arroios Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "KAB": {
+      "slug": "amethyst-grey-purple-metallic",
+      "name": "Amethyst Grey Purple Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "LRC2273": {
+      "slug": "borasco-grey-metallic",
+      "name": "Borasco Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "MGF": {
+      "slug": "sunset-gold-metallic",
+      "name": "Sunset Gold Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "MWS": {
+      "slug": "ethereal-frost-metallic",
+      "name": "Ethereal Frost Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "2416": {
+      "slug": "obsidian-metallic",
+      "name": "Obsidian Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "2468": {
+      "slug": "eiger-grey-metallic",
+      "name": "Eiger Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "JLRC2507": {
+      "slug": "giola-green-metallic",
+      "name": "Giola Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "JLRC2457": {
+      "slug": "zadar-gray-metallic",
+      "name": "Zadar Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "2344": {
+      "slug": "nolita-grey-metallic",
+      "name": "Nolita Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "JLRC2340": {
+      "slug": "seoul-pearl-silver",
+      "name": "Seoul Pearl Silver",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "1BH": {
+      "slug": "zanzibar-metallic",
+      "name": "Zanzibar Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "2401": {
+      "slug": "indus-silver-metallic",
+      "name": "Indus Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "798": {
+      "slug": "zermatt-silver-metallic",
+      "name": "Zermatt Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "949": {
+      "slug": "orkney-grey-metallic",
+      "name": "Orkney Grey Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "AAN": {
+      "slug": "havana-metallic",
+      "name": "Havana Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "GAQ": {
+      "slug": "ipanema-sand-metallic",
+      "name": "Ipanema Sand Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "JBM": {
+      "slug": "loire-blue-pearl",
+      "name": "Loire Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "JEB": {
+      "slug": "baltic-blue-pearl",
+      "name": "Baltic Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "JYB": {
+      "slug": "mauritius-blue-metallic",
+      "name": "Mauritius Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "LRC825": {
+      "slug": "nara-bronze-metallic",
+      "name": "Nara Bronze Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "LRC866": {
+      "slug": "aintree-green-metallic",
+      "name": "Aintree Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "MVC": {
+      "slug": "zambezi-silver-metallic",
+      "name": "Zambezi Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "PEH": {
+      "slug": "barolo-black-metallic",
+      "name": "Barolo Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    }
+  },
+  "models": [
+    {
+      "name": "defender",
+      "display_name": "Defender",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Defender"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "1DN",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "1ED",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "BAQ",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "HIH",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2447",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 1990,
+              "to": 2026
+            },
+            {
+              "code": "MGH",
+              "from": 1990,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discovery",
+      "display_name": "Discovery",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Discovery"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1989,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "1DN",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "2454",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "2495",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 1989,
+              "to": 2026
+            },
+            {
+              "code": "MGH",
+              "from": 1989,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discovery-sport",
+      "display_name": "Discovery Sport",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Discovery Sport"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2015,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "2454",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "2495",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "MGH",
+              "from": 2015,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "range-rover",
+      "display_name": "Range Rover",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Range Rover"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1970,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1DN",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1EX",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1FK",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1FP",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1FT",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1FV",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1GA",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "1GB",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2235",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2241",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2374",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2413",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2454",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2464",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2477",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2485",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2489",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "2495",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "ALG",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "BCF",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "GCE",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "HIF",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "JLR2358",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2463",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2467",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2487",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2516",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "KAB",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "LRC2273",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "MGF",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "MGH",
+              "from": 1970,
+              "to": 2026
+            },
+            {
+              "code": "MWS",
+              "from": 1970,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "range-rover-sport",
+      "display_name": "Range Rover Sport",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Range Rover Sport"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2005,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "1DN",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "1EX",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "1FP",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "1FT",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "1GA",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2235",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2241",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2374",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2413",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2416",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2454",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2468",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2485",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2489",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "2495",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "ALG",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "HIF",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "JLR2358",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2463",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2487",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2507",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "KAB",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "LRC2273",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "MGF",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "MGH",
+              "from": 2005,
+              "to": 2026
+            },
+            {
+              "code": "MWS",
+              "from": 2005,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "range-rover-velar",
+      "display_name": "Range Rover Velar",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Range Rover Velar"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2017,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "1DN",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "1EX",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "1FP",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "1FT",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2235",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2241",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2374",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2413",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2454",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2485",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2489",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "2495",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2457",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2463",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2487",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2516",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "KAB",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "MGF",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "MGH",
+              "from": 2017,
+              "to": 2026
+            },
+            {
+              "code": "MWS",
+              "from": 2017,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "range-rover-evoque",
+      "display_name": "Range Rover Evoque",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Range Rover Evoque"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2011,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1BN",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "1DF",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "1FV",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "2344",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "2454",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "2495",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "820",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "921",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "BCE",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "BCF",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "CAH",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2340",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2410",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "JLRC2516",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "LKT",
+              "from": 2011,
+              "to": 2026
+            },
+            {
+              "code": "LRC867",
+              "from": 2011,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "freelander",
+      "display_name": "Freelander",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Freelander"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1997,
+            "to": 2014
+          },
+          "colors": [
+            {
+              "code": "1BH",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "2401",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "798",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "820",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "949",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "AAN",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "CAH",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "GAQ",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "JBM",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "JEB",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "JYB",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "LRC825",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "LRC866",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "LRC867",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "MVC",
+              "from": 1997,
+              "to": 2014
+            },
+            {
+              "code": "PEH",
+              "from": 1997,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
