@@ -1465,6 +1465,24 @@
       "slug": "medium-blue-metallic",
       "name": "Medium Blue Metallic",
       "hex": "#234073"
+    },
+    "2B": {
+      "slug": "jet-black-mica",
+      "name": "Jet Black Mica",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "CST10064": {
+      "slug": "deep-blue-pearl",
+      "name": "Deep Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "WQ": {
+      "slug": "marble-white",
+      "name": "Marble White",
+      "hex": "#F2F2EE",
+      "aliases": []
     }
   },
   "models": [
@@ -1776,14 +1794,14 @@
         {
           "name": "1g",
           "years": {
-            "from": 2011,
-            "to": 2026
+            "from": 2010,
+            "to": 2019
           },
           "colors": [
             {
               "code": "X42",
               "from": 2011,
-              "to": 2026
+              "to": 2019
             },
             {
               "code": "C06",
@@ -1791,24 +1809,9 @@
               "to": 2019
             },
             {
-              "code": "C22",
-              "from": 2020,
-              "to": 2026
-            },
-            {
-              "code": "M11",
-              "from": 2020,
-              "to": 2026
-            },
-            {
               "code": "P26",
               "from": 2011,
               "to": 2019
-            },
-            {
-              "code": "P62",
-              "from": 2020,
-              "to": 2026
             },
             {
               "code": "D17",
@@ -1823,6 +1826,40 @@
             {
               "code": "D06",
               "from": 2015,
+              "to": 2019
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2020,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "X42",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "C22",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "M11",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "P62",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "D06",
+              "from": 2020,
               "to": 2026
             },
             {
@@ -2250,59 +2287,93 @@
         {
           "name": "1g",
           "years": {
-            "from": 1997,
-            "to": 2004
+            "from": 2008,
+            "to": 2015
           },
           "colors": [
             {
-              "code": "X08",
-              "from": 1997,
-              "to": 2004
+              "code": "2B",
+              "from": 2008,
+              "to": 2015
             },
             {
-              "code": "S74",
-              "from": 1997,
-              "to": 2004
+              "code": "CST10064",
+              "from": 2008,
+              "to": 2015
             },
             {
-              "code": "P85",
-              "from": 1997,
-              "to": 1998
-            },
-            {
-              "code": "P78",
-              "from": 1999,
-              "to": 2004
-            },
-            {
-              "code": "G99",
-              "from": 1997,
-              "to": 1998
-            },
-            {
-              "code": "L79",
-              "from": 1997,
-              "to": 1998
-            },
-            {
-              "code": "G13",
-              "from": 1999,
-              "to": 2002
-            },
-            {
-              "code": "G70",
-              "from": 2003,
-              "to": 2004
-            },
-            {
-              "code": "T38",
-              "from": 1999,
-              "to": 1999
+              "code": "P17",
+              "from": 2008,
+              "to": 2015
             },
             {
               "code": "W19",
-              "from": 2000,
-              "to": 2001
+              "from": 2008,
+              "to": 2015
+            },
+            {
+              "code": "WQ",
+              "from": 2008,
+              "to": 2015
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2015,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "2B",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "C17",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "CST10064",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "D23",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "P17",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "U25",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "U28",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "W19",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "W85",
+              "from": 2015,
+              "to": 2026
+            },
+            {
+              "code": "WQ",
+              "from": 2015,
+              "to": 2026
             }
           ]
         }

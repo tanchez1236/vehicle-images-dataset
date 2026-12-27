@@ -2928,6 +2928,48 @@
       "name": "Dark Gray Metallic Matte - Low Gloss",
       "hex": "#5E6264",
       "aliases": []
+    },
+    "GF": {
+      "slug": "dark-gray-2",
+      "name": "Dark Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "P4U": {
+      "slug": "cobalt-eclipse-pearl",
+      "name": "Cobalt Eclipse Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "S9T": {
+      "slug": "ice-storm-metallic",
+      "name": "Ice Storm Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "T5R": {
+      "slug": "shooting-star-metallic-matte",
+      "name": "Shooting Star Metallic Matte",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "TUY": {
+      "slug": "thunderbolt",
+      "name": "Thunderbolt",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "U3U": {
+      "slug": "aqua-breeze-pearl-metallic",
+      "name": "Aqua Breeze Pearl Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "W4G": {
+      "slug": "space-gray",
+      "name": "Space Gray",
+      "hex": "#5E6264",
+      "aliases": []
     }
   },
   "models": [
@@ -6819,7 +6861,7 @@
         {
           "name": "1g",
           "years": {
-            "from": 2012,
+            "from": 2011,
             "to": 2017
           },
           "colors": [
@@ -6892,6 +6934,135 @@
               "code": "RG2",
               "from": 2013,
               "to": 2014
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2018,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "GF",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "MFR",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "MZH",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "N9S",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "P4U",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "P6W",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "PGU",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "RHM",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "S2G",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "S3B",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "S9T",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "SFB",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "SS7",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "SU2",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "SYY",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "T5R",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "TA9",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "TUY",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "U3U",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "UU9",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "VE9",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "W4G",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "YG7",
+              "from": 2018,
+              "to": 2022
+            },
+            {
+              "code": "ZD6",
+              "from": 2018,
+              "to": 2022
             }
           ]
         }
@@ -8550,6 +8721,45 @@
             {
               "code": "V3G",
               "from": 2018,
+              "to": 2019
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "W3U",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "X9N",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PSW",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "P9R",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "U2U",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "V3G",
+              "from": 2019,
               "to": 2019
             }
           ]
