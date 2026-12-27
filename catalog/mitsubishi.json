@@ -1,6 +1,16 @@
 {
   "make": "mitsubishi",
   "colors": {
+    "10513": {
+      "slug": "kalapana-black",
+      "name": "Kalapana Black",
+      "hex": "#0C0D0E"
+    },
+    "10812": {
+      "slug": "northstar-white-mit-w12-6775",
+      "name": "Northstar White (Mit W12 6775)",
+      "hex": "#F2F2EE"
+    },
     "W13": {
       "slug": "diamond-white-pearl",
       "name": "Diamond White Pearl",
@@ -407,7 +417,7 @@
       "hex": "#8E8B85"
     },
     "X13": {
-      "slug": "kalapana-black",
+      "slug": "kalapana-black-x13",
       "name": "Kalapana Black",
       "hex": "#0B0C10"
     },
@@ -1411,11 +1421,6 @@
       "name": "Cobalt Blue Pearl",
       "hex": "#1E4E8C"
     },
-    "10812": {
-      "slug": "northstar-white-mit-w12-6775",
-      "name": "Northstar White (Mit W12 6775)",
-      "hex": "#F2F2EE"
-    },
     "B90": {
       "slug": "dark-blue",
       "name": "Dark Blue",
@@ -1435,11 +1440,6 @@
       "slug": "lightsierra-grey-metallic",
       "name": "LightSierra Grey Metallic",
       "hex": "#5E6264"
-    },
-    "10513": {
-      "slug": "kalapana-black-10513",
-      "name": "Kalapana Black",
-      "hex": "#0C0D0E"
     },
     "F06": {
       "slug": "turquoise-pearl",
@@ -1828,11 +1828,6 @@
           },
           "colors": [
             {
-              "code": "X42",
-              "from": 2020,
-              "to": 2026
-            },
-            {
               "code": "C22",
               "from": 2020,
               "to": 2026
@@ -1848,11 +1843,6 @@
               "to": 2026
             },
             {
-              "code": "D06",
-              "from": 2020,
-              "to": 2026
-            },
-            {
               "code": "W85",
               "from": 2023,
               "to": 2026
@@ -1860,6 +1850,16 @@
             {
               "code": "U17",
               "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "X42",
+              "from": 2020,
+              "to": 2026
+            },
+            {
+              "code": "D06",
+              "from": 2020,
               "to": 2026
             }
           ]
@@ -2305,6 +2305,31 @@
               "code": "WQ",
               "from": 2008,
               "to": 2015
+            },
+            {
+              "code": "C17",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "D23",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "U25",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "U28",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "W85",
+              "from": 2015,
+              "to": 2015
             }
           ]
         },
@@ -2318,52 +2343,52 @@
             {
               "code": "2B",
               "from": 2015,
-              "to": 2026
-            },
-            {
-              "code": "C17",
-              "from": 2015,
-              "to": 2026
+              "to": 2015
             },
             {
               "code": "CST10064",
               "from": 2015,
-              "to": 2026
-            },
-            {
-              "code": "D23",
-              "from": 2015,
-              "to": 2026
+              "to": 2015
             },
             {
               "code": "P17",
               "from": 2015,
-              "to": 2026
-            },
-            {
-              "code": "U25",
-              "from": 2015,
-              "to": 2026
-            },
-            {
-              "code": "U28",
-              "from": 2015,
-              "to": 2026
+              "to": 2015
             },
             {
               "code": "W19",
               "from": 2015,
-              "to": 2026
-            },
-            {
-              "code": "W85",
-              "from": 2015,
-              "to": 2026
+              "to": 2015
             },
             {
               "code": "WQ",
               "from": 2015,
-              "to": 2026
+              "to": 2015
+            },
+            {
+              "code": "C17",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "D23",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "U25",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "U28",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "W85",
+              "from": 2015,
+              "to": 2015
             }
           ]
         }
@@ -4290,6 +4315,11 @@
               "code": "B34",
               "from": 1993,
               "to": 1996
+            },
+            {
+              "code": "B60",
+              "from": 1996,
+              "to": 1996
             }
           ]
         },
@@ -4301,9 +4331,44 @@
           },
           "colors": [
             {
+              "code": "W32",
+              "from": 1996,
+              "to": 1996
+            },
+            {
               "code": "A26",
               "from": 1996,
-              "to": 2000
+              "to": 1996
+            },
+            {
+              "code": "A75",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "X94",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "R82",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "G84",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "B34",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "B60",
+              "from": 1996,
+              "to": 1996
             },
             {
               "code": "A71",
@@ -4316,32 +4381,7 @@
               "to": 1999
             },
             {
-              "code": "A75",
-              "from": 1996,
-              "to": 1997
-            },
-            {
-              "code": "B60",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "G84",
-              "from": 1997,
-              "to": 2001
-            },
-            {
               "code": "H54",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "B34",
-              "from": 1997,
-              "to": 1997
-            },
-            {
-              "code": "R82",
               "from": 1996,
               "to": 1996
             },
@@ -4359,16 +4399,6 @@
               "code": "S74",
               "from": 1997,
               "to": 2002
-            },
-            {
-              "code": "W32",
-              "from": 1996,
-              "to": 1996
-            },
-            {
-              "code": "X94",
-              "from": 1996,
-              "to": 1996
             },
             {
               "code": "X08",

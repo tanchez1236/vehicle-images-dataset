@@ -73,8 +73,23 @@ function findOrCreateModel(catalog, modelName) {
   );
 
   if (!model) {
+    const target = modelName.trim().toLowerCase();
+    model = catalog.models.find(m =>
+      (m.aliases || []).some(a => String(a).toLowerCase() === target)
+    );
+  }
+
+  if (!model) {
+    const displayName = modelName
+      .split('-')
+      .map(w => w.charAt(0).toUpperCase() + w.slice(1))
+      .join(' ');
     model = {
       name: modelName,
+      display_name: displayName,
+      aliases: [],
+      alias_status: {},
+      market_names: { GT: displayName },
       generations: []
     };
 
@@ -231,7 +246,7 @@ function generateIndex() {
 
   const makes = files
     .filter(file => file.endsWith('.json'))
-    .filter(file => file !== 'index.json')
+    .filter(file => !['index.json', 'alias-audit.json', 'brand-groups.json'].includes(file))
     .map(file => path.basename(file, '.json'))
     .sort();
 

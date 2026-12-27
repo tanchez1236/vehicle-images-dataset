@@ -46,6 +46,12 @@
       "name": "Light Cobalt Beige Metallic",
       "hex": "#C6B08A"
     },
+    "732": {
+      "slug": "black-pearl",
+      "name": "Black Pearl",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
     "HAF": {
       "slug": "beige",
       "name": "Beige",
@@ -1451,12 +1457,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "732": {
-      "slug": "black-pearl",
-      "name": "Black Pearl",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
     "A31": {
       "slug": "new-roma-red-metallic",
       "name": "New Roma Red Metallic",
@@ -2141,6 +2141,16 @@
           },
           "colors": [
             {
+              "code": "2Y9",
+              "from": 2008,
+              "to": 2009
+            },
+            {
+              "code": "11J",
+              "from": 2008,
+              "to": 2009
+            },
+            {
               "code": "AG2",
               "from": 2005,
               "to": 2005
@@ -2224,11 +2234,6 @@
               "code": "326",
               "from": 2005,
               "to": 2013
-            },
-            {
-              "code": "2Y9",
-              "from": 2006,
-              "to": 2006
             },
             {
               "code": "BY5",
@@ -2349,11 +2354,6 @@
               "code": "QAB",
               "from": 2020,
               "to": 2020
-            },
-            {
-              "code": "11J",
-              "from": 2008,
-              "to": 2009
             },
             {
               "code": "A20",

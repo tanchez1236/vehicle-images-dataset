@@ -26,20 +26,90 @@
       "name": "Red Metallic",
       "hex": "#A51C26"
     },
+    "249": {
+      "slug": "liquid-silver-metallic",
+      "name": "Liquid Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
     "262": {
       "slug": "quick-silver-metallic",
       "name": "Quick Silver Metallic",
       "hex": "#C2C3C3"
+    },
+    "265": {
+      "slug": "claret-metallic",
+      "name": "Claret Metallic",
+      "hex": "#6F7377",
+      "aliases": []
     },
     "307": {
       "slug": "hunter-green-metallic",
       "name": "Hunter Green Metallic",
       "hex": "#15332A"
     },
+    "309": {
+      "slug": "crimson-pearl",
+      "name": "Crimson Pearl",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "331": {
+      "slug": "cobalt-blue-metallic",
+      "name": "Cobalt Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "340": {
+      "slug": "aegean-blue-metallic",
+      "name": "Aegean Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "368": {
+      "slug": "lavender-mist-metallic",
+      "name": "Lavender Mist Metallic",
+      "hex": "#6F7377"
+    },
+    "371": {
+      "slug": "green",
+      "name": "Green",
+      "hex": "#28503A"
+    },
+    "372": {
+      "slug": "barcelona-red",
+      "name": "Barcelona Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "384": {
+      "slug": "black-metallic",
+      "name": "Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "389": {
+      "slug": "laguna-blue-pearl",
+      "name": "Laguna Blue Pearl",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "394": {
+      "slug": "lalique-green",
+      "name": "Lalique Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
     "406": {
       "slug": "lightsilver-metallic",
       "name": "Lightsilver Metallic",
       "hex": "#B7BBBF"
+    },
+    "410": {
+      "slug": "splender-red",
+      "name": "Splender Red",
+      "hex": "#B31F2B",
+      "aliases": []
     },
     "416": {
       "slug": "deep-navy-pearl",
@@ -61,6 +131,12 @@
       "name": "Gray Metallic",
       "hex": "#5E6264"
     },
+    "443": {
+      "slug": "dark-green-pearl",
+      "name": "Dark Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
     "444": {
       "slug": "wintergreen-metallic",
       "name": "Wintergreen Metallic",
@@ -76,10 +152,31 @@
       "name": "Crimson Mica Metallic",
       "hex": "#A51C26"
     },
+    "517": {
+      "slug": "polo-green-pearl",
+      "name": "Polo Green Pearl",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "535": {
+      "slug": "herb-green-metallic",
+      "name": "Herb Green Metallic",
+      "hex": "#28503A"
+    },
     "559": {
       "slug": "brilliant-red",
       "name": "Brilliant Red",
       "hex": "#9F0E05"
+    },
+    "726": {
+      "slug": "splendor-red",
+      "name": "Splendor Red",
+      "hex": "#B31F2B"
+    },
+    "758": {
+      "slug": "jade-green-metallic",
+      "name": "Jade Green Metallic",
+      "hex": "#28503A"
     },
     "792": {
       "slug": "royal-silver-metallic",
@@ -91,10 +188,37 @@
       "name": "Blaze Yellow",
       "hex": "#DDDF3E"
     },
+    "813": {
+      "slug": "classic-grey-metallic",
+      "name": "Classic Grey Metallic",
+      "hex": "#5E6264"
+    },
+    "828": {
+      "slug": "crystal-white",
+      "name": "Crystal White",
+      "hex": "#F2F2EE"
+    },
     "916": {
       "slug": "charcoal-gray-metallic",
       "name": "Charcoal Gray Metallic",
       "hex": "#5E6264"
+    },
+    "936": {
+      "slug": "flamy-red",
+      "name": "Flamy Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "943": {
+      "slug": "slate-metallic",
+      "name": "Slate Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "944": {
+      "slug": "pewter-silver-metallic",
+      "name": "Pewter Silver Metallic",
+      "hex": "#C2C3C3"
     },
     "946": {
       "slug": "rio-red",
@@ -105,6 +229,11 @@
       "slug": "mica-ruby-pearl",
       "name": "Mica Ruby Pearl",
       "hex": "#462119"
+    },
+    "982": {
+      "slug": "artic-white",
+      "name": "Artic White",
+      "hex": "#F2F2EE"
     },
     "AY1": {
       "slug": "abyss-blue-pearl-metallic",
@@ -577,7 +706,7 @@
       "hex": "#898B75"
     },
     "49B": {
-      "slug": "slate-metallic",
+      "slug": "slate-metallic-49b",
       "name": "Slate Metallic",
       "hex": "#3D414D"
     },
@@ -881,55 +1010,10 @@
       "name": "Cast Gray Metallic",
       "hex": "#5E6264"
     },
-    "535": {
-      "slug": "herb-green-metallic",
-      "name": "Herb Green Metallic",
-      "hex": "#28503A"
-    },
-    "726": {
-      "slug": "splendor-red",
-      "name": "Splendor Red",
-      "hex": "#B31F2B"
-    },
-    "758": {
-      "slug": "jade-green-metallic",
-      "name": "Jade Green Metallic",
-      "hex": "#28503A"
-    },
-    "813": {
-      "slug": "classic-grey-metallic",
-      "name": "Classic Grey Metallic",
-      "hex": "#5E6264"
-    },
-    "828": {
-      "slug": "crystal-white",
-      "name": "Crystal White",
-      "hex": "#F2F2EE"
-    },
-    "982": {
-      "slug": "artic-white",
-      "name": "Artic White",
-      "hex": "#F2F2EE"
-    },
     "057": {
       "slug": "ceramic-white-057",
       "name": "Ceramic White",
       "hex": "#F2F2EE"
-    },
-    "944": {
-      "slug": "pewter-silver-metallic",
-      "name": "Pewter Silver Metallic",
-      "hex": "#C2C3C3"
-    },
-    "368": {
-      "slug": "lavender-mist-metallic",
-      "name": "Lavender Mist Metallic",
-      "hex": "#6F7377"
-    },
-    "371": {
-      "slug": "green",
-      "name": "Green",
-      "hex": "#28503A"
     },
     "2Q": {
       "slug": "venetian-red-metallic",
@@ -970,64 +1054,10 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "943": {
-      "slug": "slate-metallic-943",
-      "name": "Slate Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "002": {
       "slug": "polka-red",
       "name": "Polka Red",
       "hex": "#B31F2B",
-      "aliases": []
-    },
-    "249": {
-      "slug": "liquid-silver-metallic",
-      "name": "Liquid Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "265": {
-      "slug": "claret-metallic",
-      "name": "Claret Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "309": {
-      "slug": "crimson-pearl",
-      "name": "Crimson Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "331": {
-      "slug": "cobalt-blue-metallic",
-      "name": "Cobalt Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "340": {
-      "slug": "aegean-blue-metallic",
-      "name": "Aegean Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "372": {
-      "slug": "barcelona-red",
-      "name": "Barcelona Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "384": {
-      "slug": "black-metallic",
-      "name": "Black Metallic",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "389": {
-      "slug": "laguna-blue-pearl",
-      "name": "Laguna Blue Pearl",
-      "hex": "#234073",
       "aliases": []
     },
     "38U": {
@@ -1036,27 +1066,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "394": {
-      "slug": "lalique-green",
-      "name": "Lalique Green",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "410": {
-      "slug": "splender-red",
-      "name": "Splender Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
     "43B": {
       "slug": "caribbean-green-metallic",
       "name": "Caribbean Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "443": {
-      "slug": "dark-green-pearl",
-      "name": "Dark Green Pearl",
       "hex": "#28503A",
       "aliases": []
     },
@@ -1070,12 +1082,6 @@
       "slug": "blue-iris-metallic",
       "name": "Blue Iris Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "517": {
-      "slug": "polo-green-pearl",
-      "name": "Polo Green Pearl",
-      "hex": "#28503A",
       "aliases": []
     },
     "51D": {
@@ -1105,12 +1111,6 @@
     "65C": {
       "slug": "reddish-blue-metallic",
       "name": "Reddish Blue Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "936": {
-      "slug": "flamy-red",
-      "name": "Flamy Red",
       "hex": "#B31F2B",
       "aliases": []
     },
