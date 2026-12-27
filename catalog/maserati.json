@@ -19,21 +19,9 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "106": {
-      "slug": "giallo-sprint",
-      "name": "Giallo Sprint",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "106C": {
       "slug": "bronzo-opaco-metallic-matte",
       "name": "Bronzo Opaco Metallic Matte",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "161265": {
-      "slug": "quarzo-fuso-metallic",
-      "name": "Quarzo Fuso Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -67,24 +55,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "224548": {
-      "slug": "sparkling-black-metallic",
-      "name": "Sparkling Black Metallic",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "224643": {
-      "slug": "rifle-gray-metallic",
-      "name": "Rifle Gray Metallic",
-      "hex": "#5E6264",
-      "aliases": []
-    },
-    "226631": {
-      "slug": "silver-met",
-      "name": "Silver Met.",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
     "226964": {
       "slug": "blue-oceano-metallic",
       "name": "Blue Oceano Metallic",
@@ -100,18 +70,6 @@
     "229214": {
       "slug": "giallo-granturismo",
       "name": "Giallo Granturismo",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "231047": {
-      "slug": "bianco-birdcage",
-      "name": "Bianco Birdcage",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "231536": {
-      "slug": "nero",
-      "name": "Nero",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -157,12 +115,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "303": {
-      "slug": "rosso-maserati",
-      "name": "Rosso Maserati",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "406C": {
       "slug": "blu-emozione-metallic",
       "name": "Blu Emozione Metallic",
@@ -178,12 +130,6 @@
     "486": {
       "slug": "blu-intenso-pearl",
       "name": "Blu Intenso Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "510": {
-      "slug": "blu-night-pearl",
-      "name": "Blu Night Pearl",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -217,21 +163,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "603": {
-      "slug": "verde-tundra-pearl",
-      "name": "Verde Tundra Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "65453400": {
-      "slug": "grigio-touring-metallic-2",
+      "slug": "grigio-touring-metallic-65453400",
       "name": "Grigio Touring Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "68171500": {
-      "slug": "nero-carbonio-metallic-2",
-      "name": "Nero Carbonio Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -245,12 +179,6 @@
       "slug": "grigio-granito-pearl",
       "name": "Grigio Granito Pearl",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "69982500": {
-      "slug": "blue-oceano-metallic-2",
-      "name": "Blue Oceano Metallic",
-      "hex": "#234073",
       "aliases": []
     },
     "753A": {
@@ -296,7 +224,7 @@
       "aliases": []
     },
     "229506": {
-      "slug": "nero-2",
+      "slug": "nero-229506",
       "name": "Nero",
       "hex": "#6F7377",
       "aliases": []
@@ -314,7 +242,7 @@
       "aliases": []
     },
     "160233": {
-      "slug": "grigio-lava-metallic-2",
+      "slug": "grigio-lava-metallic-160233",
       "name": "Grigio Lava Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -362,7 +290,7 @@
       "aliases": []
     },
     "820": {
-      "slug": "nero-3",
+      "slug": "nero-820",
       "name": "Nero",
       "hex": "#6F7377",
       "aliases": []
@@ -374,13 +302,13 @@
       "aliases": []
     },
     "216": {
-      "slug": "bianco-alpi-pearl-2",
+      "slug": "bianco-alpi-pearl-216",
       "name": "Bianco Alpi Pearl",
       "hex": "#6F7377",
       "aliases": []
     },
     "229089": {
-      "slug": "bianco-2",
+      "slug": "bianco-229089",
       "name": "Bianco",
       "hex": "#6F7377",
       "aliases": []

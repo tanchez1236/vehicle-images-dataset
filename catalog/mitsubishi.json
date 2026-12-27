@@ -37,7 +37,7 @@
       "hex": "#B3282D"
     },
     "P23": {
-      "slug": "phoenix-red-re",
+      "slug": "phoenix-red-p23",
       "name": "Phoenix Red",
       "hex": "#B3282D"
     },
@@ -207,7 +207,7 @@
       "hex": "#E8C93C"
     },
     "Y12": {
-      "slug": "lightning-yellow-re",
+      "slug": "lightning-yellow-y12",
       "name": "Lightning Yellow",
       "hex": "#E8C93C"
     },
@@ -266,11 +266,6 @@
       "name": "Cambridge Red Pearl",
       "hex": "#8B1E24"
     },
-    "G99": {
-      "slug": "ozark-green-metallic",
-      "name": "Ozark Green Metallic",
-      "hex": "#3D4A34"
-    },
     "L79": {
       "slug": "belgium-green-pearl",
       "name": "Belgium Green Pearl",
@@ -281,13 +276,8 @@
       "name": "New Zealand Green Pearl",
       "hex": "#3E5C42"
     },
-    "G70": {
-      "slug": "amazon-green-pearl",
-      "name": "Amazon Green Pearl",
-      "hex": "#33513A"
-    },
     "W19": {
-      "slug": "alpine-white",
+      "slug": "alpine-white-w19",
       "name": "Alpine White",
       "hex": "#F4F4F0"
     },
@@ -487,7 +477,7 @@
       "hex": "#F1F0EC"
     },
     "W55": {
-      "slug": "white-pearl",
+      "slug": "white-pearl-w55",
       "name": "White Pearl",
       "hex": "#F4F4F0"
     },
@@ -607,7 +597,7 @@
       "hex": "#274268"
     },
     "B47": {
-      "slug": "laguna-blue-metallic",
+      "slug": "laguna-blue-metallic-b47",
       "name": "Laguna Blue Metallic",
       "hex": "#2A4E7C"
     },
@@ -1142,7 +1132,7 @@
       "hex": "#B7B9BB"
     },
     "G60": {
-      "slug": "green-metallic-g60",
+      "slug": "green-metallic",
       "name": "Green Metallic",
       "hex": "#33513A"
     },
@@ -1167,7 +1157,7 @@
       "hex": "#1E3A5F"
     },
     "A70": {
-      "slug": "ocean-silver-metallic",
+      "slug": "ocean-greenish-silver-metallic",
       "name": "Ocean/Greenish Silver Metallic",
       "hex": "#B7BDBC"
     },
@@ -1197,7 +1187,7 @@
       "hex": "#4A2E5C"
     },
     "CA": {
-      "slug": "medium-silver-metallic",
+      "slug": "medium-silver-metallic-ca",
       "name": "Medium Silver Metallic",
       "hex": "#B7B9BB"
     },
@@ -1227,7 +1217,7 @@
       "hex": "#1E7A8C"
     },
     "W5H": {
-      "slug": "summit-white-on-nairobi-beige",
+      "slug": "summit-white-on-nairobi-beige-w5h",
       "name": "Summit White on Nairobi Beige",
       "hex": "#F2F0EA"
     },
@@ -1302,7 +1292,7 @@
       "hex": "#1F4E79"
     },
     "R9S": {
-      "slug": "concord-berry-on-toluca-beige",
+      "slug": "concord-berry-on-toluca-beige-r9s",
       "name": "Concord Berry on Toluca Beige",
       "hex": "#7E1B3A"
     },
@@ -1372,7 +1362,7 @@
       "hex": "#F1F0EA"
     },
     "PSB": {
-      "slug": "alloy-silver-metallic",
+      "slug": "alloy-silver-metallic-psb",
       "name": "Alloy Silver Metallic",
       "hex": "#C7C9CC"
     },
@@ -1407,12 +1397,12 @@
       "hex": "#A31E2A"
     },
     "PBJ": {
-      "slug": "steel-blue-pearl",
+      "slug": "steel-blue-pearl-pbj",
       "name": "Steel Blue Pearl",
       "hex": "#3C5A72"
     },
     "PB5": {
-      "slug": "electric-blue-pearl",
+      "slug": "electric-blue-pearl-pb5",
       "name": "Electric Blue Pearl",
       "hex": "#1E5C9E"
     },
@@ -1447,7 +1437,7 @@
       "hex": "#5E6264"
     },
     "10513": {
-      "slug": "kalapana-black-2",
+      "slug": "kalapana-black-10513",
       "name": "Kalapana Black",
       "hex": "#0C0D0E"
     },

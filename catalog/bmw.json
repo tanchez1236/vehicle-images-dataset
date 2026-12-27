@@ -1,154 +1,10 @@
 {
   "make": "bmw",
   "colors": {
-    "016": {
-      "slug": "iberischrot",
-      "name": "Iberischrot",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "018": {
-      "slug": "rubinrot-metallic",
-      "name": "Rubinrot Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "019": {
-      "slug": "orange-2",
-      "name": "Orange 2",
-      "hex": "#C4622D",
-      "aliases": []
-    },
-    "037": {
-      "slug": "fjord-metallic",
-      "name": "Fjord Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "045": {
-      "slug": "arctic-blue-metallic",
-      "name": "Arctic Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "052": {
-      "slug": "hennarot",
-      "name": "Hennarot",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "054": {
-      "slug": "ocean-blue",
-      "name": "Ocean Blue",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "060": {
-      "slug": "polaris-neu-metallic",
-      "name": "Polaris Neu Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "075": {
-      "slug": "resedagruen-metallic",
-      "name": "Resedagruen Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "083": {
-      "slug": "polizeiweiss",
-      "name": "Polizeiweiss",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "085": {
-      "slug": "chamonix",
-      "name": "Chamonix",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "087": {
-      "slug": "graphite-metallic",
-      "name": "Graphite Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "104": {
-      "slug": "manila",
-      "name": "Manila",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "118": {
-      "slug": "dunkelblau-ii-metallic",
-      "name": "Dunkelblau II Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "128": {
-      "slug": "gazelle-beige",
-      "name": "Gazelle Beige",
-      "hex": "#C6B08A",
-      "aliases": []
-    },
-    "143": {
-      "slug": "kaschmir-metallic",
-      "name": "Kaschmir Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "144": {
-      "slug": "felgensilber-metallic",
-      "name": "Felgensilber Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "146": {
       "slug": "alpine-white",
       "name": "Alpine White",
       "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "149": {
-      "slug": "saphirblau-metallic",
-      "name": "Saphirblau Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "151": {
-      "slug": "ascot-gray-metallic",
-      "name": "Ascot Gray Metallic",
-      "hex": "#5E6264",
-      "aliases": []
-    },
-    "152": {
-      "slug": "cypress-green-metallic",
-      "name": "Cypress Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "154": {
-      "slug": "brazil-metallic",
-      "name": "Brazil Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "156": {
-      "slug": "elfenbein",
-      "name": "Elfenbein",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "157": {
-      "slug": "chestnut-red-metallic",
-      "name": "Chestnut Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "230": {
-      "slug": "ginstergelb",
-      "name": "Ginstergelb",
-      "hex": "#6F7377",
       "aliases": []
     },
     "263": {
@@ -161,12 +17,6 @@
       "slug": "avus-blue-metallic",
       "name": "Avus Blue Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "278": {
-      "slug": "traumschwarz-pearl-metallic",
-      "name": "Traumschwarz Pearl Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "297": {
@@ -191,12 +41,6 @@
       "slug": "cosmos-black-metallic",
       "name": "Cosmos Black Metallic",
       "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "306": {
-      "slug": "atlanta-blue-metallic",
-      "name": "Atlanta Blue Metallic",
-      "hex": "#234073",
       "aliases": []
     },
     "309": {
@@ -253,12 +97,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "351": {
-      "slug": "kyalami",
-      "name": "Kyalami",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "354": {
       "slug": "titanium-silver-metallic",
       "name": "Titanium Silver Metallic",
@@ -301,12 +139,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "376": {
-      "slug": "lichtgelb-metallic",
-      "name": "Lichtgelb Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "379": {
       "slug": "velvet-blue-metallic",
       "name": "Velvet Blue Metallic",
@@ -319,22 +151,10 @@
       "hex": "#234073",
       "aliases": []
     },
-    "386": {
-      "slug": "farngruen-metallic",
-      "name": "Farngruen Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "390": {
       "slug": "royal-red-metallic",
       "name": "Royal Red Metallic",
       "hex": "#B31F2B",
-      "aliases": []
-    },
-    "393": {
-      "slug": "meergruen-metallic",
-      "name": "Meergruen Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "397": {
@@ -367,12 +187,6 @@
       "hex": "#C6B08A",
       "aliases": []
     },
-    "414": {
-      "slug": "mandarin",
-      "name": "Mandarin",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "415": {
       "slug": "hellrot-ii",
       "name": "Hellrot II",
@@ -397,12 +211,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "423": {
-      "slug": "lahargrau-metallic",
-      "name": "Lahargrau Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "425": {
       "slug": "silverstone-metallic",
       "name": "Silverstone Metallic",
@@ -410,7 +218,7 @@
       "aliases": []
     },
     "430": {
-      "slug": "oxford-green-metallic-2",
+      "slug": "oxford-green-metallic-430",
       "name": "Oxford Green Metallic",
       "hex": "#28503A",
       "aliases": []
@@ -419,12 +227,6 @@
       "slug": "mahogany-brown-metallic",
       "name": "Mahogany Brown Metallic",
       "hex": "#5C4738",
-      "aliases": []
-    },
-    "439": {
-      "slug": "eisblau-metallic",
-      "name": "Eisblau Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "440": {
@@ -463,12 +265,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "462": {
-      "slug": "graphite-2-metallic",
-      "name": "Graphite 2 Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "468": {
       "slug": "pistaziengruen-metallic",
       "name": "Pistaziengruen Metallic",
@@ -487,12 +283,6 @@
       "hex": "#B31F2B",
       "aliases": []
     },
-    "471": {
-      "slug": "capriblau-metallic",
-      "name": "Capriblau Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "472": {
       "slug": "sterling-gray-metallic",
       "name": "Sterling Gray Metallic",
@@ -509,12 +299,6 @@
       "slug": "satinbeige-metallic",
       "name": "Satinbeige Metallic",
       "hex": "#C6B08A",
-      "aliases": []
-    },
-    "480": {
-      "slug": "peach-ii-metallic",
-      "name": "Peach II Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "481": {
@@ -565,58 +349,10 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "635": {
-      "slug": "policia-blau",
-      "name": "Policia Blau",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "668": {
       "slug": "jet-black",
       "name": "Jet Black",
       "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "7058": {
-      "slug": "new-polaris-metallic",
-      "name": "New Polaris Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "79": {
-      "slug": "mintgruen",
-      "name": "Mintgruen",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "833": {
-      "slug": "titansilber-2-metallic",
-      "name": "Titansilber 2 Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "835": {
-      "slug": "citrus-metallic",
-      "name": "Citrus Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "842": {
-      "slug": "sonnengelb",
-      "name": "Sonnengelb",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "850": {
-      "slug": "pepper-white",
-      "name": "Pepper White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "871": {
-      "slug": "dark-silver-metallic",
-      "name": "Dark Silver Metallic",
-      "hex": "#C2C3C3",
       "aliases": []
     },
     "891": {
@@ -643,12 +379,6 @@
       "hex": "#B31F2B",
       "aliases": []
     },
-    "895": {
-      "slug": "british-racing-green-metallic",
-      "name": "British Racing Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
     "897": {
       "slug": "turmalin-violet-metallic",
       "name": "Turmalin Violet Metallic",
@@ -665,18 +395,6 @@
       "slug": "pure-silver-metallic",
       "name": "Pure Silver Metallic",
       "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "907": {
-      "slug": "perlsilber-2-metallic",
-      "name": "Perlsilber 2 Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "944": {
-      "slug": "dark-ferro-metallic",
-      "name": "Dark Ferro Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "A02": {
@@ -748,24 +466,6 @@
     "A23": {
       "slug": "sonora-metallic",
       "name": "Sonora Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "A26": {
-      "slug": "hot-orange-metallic",
-      "name": "Hot Orange Metallic",
-      "hex": "#C4622D",
-      "aliases": []
-    },
-    "A27": {
-      "slug": "cool-blue-metallic",
-      "name": "Cool Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "A41": {
-      "slug": "barrige-rot-metallic",
-      "name": "Barrige Rot Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -877,12 +577,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "C6T": {
-      "slug": "indigo-sunset-blue-roof-xir-metallic",
-      "name": "Indigo Sunset Blue Roof Xir Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
     "C7Y": {
       "slug": "frozen-tanzanite-blue-metallic",
       "name": "Frozen Tanzanite Blue Metallic",
@@ -895,75 +589,9 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "F01": {
-      "slug": "schwarz-matte",
-      "name": "Schwarz Matte",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F02": {
-      "slug": "japanrot",
-      "name": "Japanrot",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F08": {
-      "slug": "silbergrau",
-      "name": "Silbergrau",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F10": {
-      "slug": "turmalinviolett",
-      "name": "Turmalinviolett",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F13": {
-      "slug": "ambra",
-      "name": "Ambra",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F14": {
-      "slug": "arktissilber",
-      "name": "Arktissilber",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "F17": {
       "slug": "stratus",
       "name": "Stratus",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F18": {
-      "slug": "kalaharibeige",
-      "name": "Kalaharibeige",
-      "hex": "#C6B08A",
-      "aliases": []
-    },
-    "F20": {
-      "slug": "olivin",
-      "name": "Olivin",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F24": {
-      "slug": "mineralsilber",
-      "name": "Mineralsilber",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "F40": {
-      "slug": "estorilblau-matt",
-      "name": "Estorilblau Matt",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "FE60-51G6": {
-      "slug": "blau-ii-aplina-metallic",
-      "name": "Blau II Aplina Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -1009,12 +637,6 @@
       "hex": "#28503A",
       "aliases": []
     },
-    "P9F": {
-      "slug": "frozen-pure-red-metallic-matte",
-      "name": "Frozen Pure Red Metallic Matte",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
     "R41785": {
       "slug": "scarabaeusgruen-metallic",
       "name": "Scarabaeusgruen Metallic",
@@ -1034,7 +656,7 @@
       "aliases": []
     },
     "S03": {
-      "slug": "rubinrot-metallic-2",
+      "slug": "rubinrot-metallic-s03",
       "name": "Rubinrot Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1085,12 +707,6 @@
       "slug": "laguna-seca-blue",
       "name": "Laguna Seca Blue",
       "hex": "#234073",
-      "aliases": []
-    },
-    "WA36": {
-      "slug": "titangrau-ii-metallic",
-      "name": "Titangrau II Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "WA46": {
@@ -1165,22 +781,10 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "WC72": {
-      "slug": "rebel-red-metallic",
-      "name": "Rebel Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
     "WC7A": {
       "slug": "dune-grey-metallic",
       "name": "Dune Grey Metallic",
       "hex": "#5E6264",
-      "aliases": []
-    },
-    "WP9G": {
-      "slug": "frozen-aquamarine-metallic-matte",
-      "name": "Frozen Aquamarine Metallic Matte",
-      "hex": "#6F7377",
       "aliases": []
     },
     "WP9M": {
@@ -1225,56 +829,14 @@
       "hex": "#28503A",
       "aliases": []
     },
-    "YF03": {
-      "slug": "titansilber",
-      "name": "Titansilber",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YF05": {
-      "slug": "toledoblau",
-      "name": "Toledoblau",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YF09": {
-      "slug": "stahlblau",
-      "name": "Stahlblau",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YF19": {
-      "slug": "amethystgrau",
-      "name": "Amethystgrau",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YF22": {
-      "slug": "sterlinggrau",
-      "name": "Sterlinggrau",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YF25": {
-      "slug": "bluewater",
-      "name": "Bluewater",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "YF28": {
-      "slug": "biarritzblau-matte",
-      "name": "Biarritzblau Matte",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "445": {
-      "slug": "phoenix-metallic-2",
+      "slug": "phoenix-metallic-445",
       "name": "Phoenix Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "621": {
-      "slug": "messing-metallic-2",
+      "slug": "messing-metallic-621",
       "name": "Messing Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1376,7 +938,7 @@
       "aliases": []
     },
     "314": {
-      "slug": "bright-red-2",
+      "slug": "bright-red-314",
       "name": "Bright Red",
       "hex": "#B31F2B",
       "aliases": []
@@ -1388,21 +950,9 @@
       "aliases": []
     },
     "WA32": {
-      "slug": "sepang-bronze-metallic-2",
+      "slug": "sepang-bronze-metallic-wa32",
       "name": "Sepang Bronze Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "405": {
-      "slug": "imola-red-2",
-      "name": "Imola Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "A38": {
-      "slug": "michigan-blue-metallic",
-      "name": "Michigan Blue Metallic",
-      "hex": "#234073",
       "aliases": []
     },
     "181": {
@@ -1411,46 +961,10 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "438": {
-      "slug": "electric-red-2",
-      "name": "Electric Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "A22": {
-      "slug": "sparkling-graphite-metallic-2",
-      "name": "Sparkling Graphite Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "A35": {
-      "slug": "monaco-blue-metallic-2",
-      "name": "Monaco Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
     "218": {
       "slug": "alpine-white-ii",
       "name": "Alpine White II",
       "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "451": {
-      "slug": "aqua-metallic",
-      "name": "Aqua Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "WA31": {
-      "slug": "indianapolis-red-metallic",
-      "name": "Indianapolis Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "250": {
-      "slug": "makablau-metallic",
-      "name": "Makablau Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "490": {
@@ -1459,70 +973,16 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "A81": {
-      "slug": "tasman-green-metallic",
-      "name": "Tasman Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "A82": {
-      "slug": "vermillion-red-metallic",
-      "name": "Vermillion Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "A92": {
-      "slug": "orion-silver-metallic",
-      "name": "Orion Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
     "WA52": {
       "slug": "space-gray-metallic",
       "name": "Space Gray Metallic",
       "hex": "#5E6264",
       "aliases": []
     },
-    "WA53": {
-      "slug": "platinum-bronze-metallic",
-      "name": "Platinum Bronze Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "WA72": {
       "slug": "cashmere-silver-metallic",
       "name": "Cashmere Silver Metallic",
       "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "WA75": {
-      "slug": "melbourne-red-metallic",
-      "name": "Melbourne Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "WA76": {
-      "slug": "deep-sea-blue-metallic",
-      "name": "Deep Sea Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "WX04": {
-      "slug": "mondstein-metallic",
-      "name": "Mondstein Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "X01": {
-      "slug": "pearl-silver-metallic",
-      "name": "Pearl Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "YA61": {
-      "slug": "crimson-red",
-      "name": "Crimson Red",
-      "hex": "#B31F2B",
       "aliases": []
     },
     "WA30": {
@@ -1535,24 +995,6 @@
       "slug": "canyon-red-metallic",
       "name": "Canyon Red Metallic",
       "hex": "#B31F2B",
-      "aliases": []
-    },
-    "A53": {
-      "slug": "platinum-bronze-metallic-2",
-      "name": "Platinum Bronze Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "M4T": {
-      "slug": "singapurgrau-metallic-matte",
-      "name": "Singapurgrau Metallic Matte",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "M4Z": {
-      "slug": "blue-planet-metallic",
-      "name": "Blue Planet Metallic",
-      "hex": "#234073",
       "aliases": []
     },
     "086": {
@@ -1784,7 +1226,7 @@
       "aliases": []
     },
     "560": {
-      "slug": "orinocco-metallic-2",
+      "slug": "orinocco-metallic-560",
       "name": "Orinocco Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1814,7 +1256,7 @@
       "aliases": []
     },
     "312": {
-      "slug": "british-racing-green-2",
+      "slug": "british-racing-green-312",
       "name": "British Racing Green",
       "hex": "#28503A",
       "aliases": []
@@ -1844,7 +1286,7 @@
       "aliases": []
     },
     "366": {
-      "slug": "imola-red-3",
+      "slug": "imola-red-366",
       "name": "Imola Red",
       "hex": "#B31F2B",
       "aliases": []

@@ -260,7 +260,7 @@
       "aliases": []
     },
     "P41": {
-      "slug": "black-2",
+      "slug": "black-p41",
       "name": "Black",
       "hex": "#0C0D0E",
       "aliases": []
@@ -269,18 +269,6 @@
       "slug": "alabaster",
       "name": "Alabaster",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "AJC": {
-      "slug": "light-khaki-metallic",
-      "name": "Light Khaki Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "CGV": {
-      "slug": "deep-beryl-green-pearl",
-      "name": "Deep Beryl Green Pearl",
-      "hex": "#28503A",
       "aliases": []
     },
     "PBT": {
@@ -326,7 +314,7 @@
       "aliases": []
     },
     "AY111ABE": {
-      "slug": "butane-blue-pearl-2",
+      "slug": "butane-blue-pearl-ay111abe",
       "name": "Butane Blue Pearl",
       "hex": "#234073",
       "aliases": []
@@ -374,13 +362,13 @@
       "aliases": []
     },
     "WB7": {
-      "slug": "patriot-blue-pearl-2",
+      "slug": "patriot-blue-pearl-wb7",
       "name": "Patriot Blue Pearl",
       "hex": "#234073",
       "aliases": []
     },
     "WSA": {
-      "slug": "bright-silver-metallic-2",
+      "slug": "bright-silver-metallic-wsa",
       "name": "Bright Silver Metallic",
       "hex": "#C2C3C3",
       "aliases": []
@@ -416,7 +404,7 @@
       "aliases": []
     },
     "PP6": {
-      "slug": "bright-seamist-green-metallic-2",
+      "slug": "bright-seamist-green-metallic-pp6",
       "name": "Bright Seamist Green Metallic",
       "hex": "#28503A",
       "aliases": []
@@ -428,7 +416,7 @@
       "aliases": []
     },
     "AC20157": {
-      "slug": "black-3",
+      "slug": "black-ac20157",
       "name": "Black",
       "hex": "#0C0D0E",
       "aliases": []
@@ -470,7 +458,7 @@
       "aliases": []
     },
     "SX9": {
-      "slug": "black-4",
+      "slug": "black-sx9",
       "name": "Black",
       "hex": "#0C0D0E",
       "aliases": []
@@ -488,21 +476,15 @@
       "aliases": []
     },
     "WSB": {
-      "slug": "bright-silver-metallic-3",
+      "slug": "bright-silver-metallic-wsb",
       "name": "Bright Silver Metallic",
       "hex": "#C2C3C3",
       "aliases": []
     },
     "A68": {
-      "slug": "ice-silver-metallic-2",
+      "slug": "ice-silver-metallic-a68",
       "name": "Ice Silver Metallic",
       "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "QJT": {
-      "slug": "dark-khaki-metallic",
-      "name": "Dark Khaki Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "AY95VY3": {
@@ -530,7 +512,7 @@
       "aliases": []
     },
     "PH7": {
-      "slug": "prowler-purple-metallic-2",
+      "slug": "prowler-purple-metallic-ph7",
       "name": "Prowler Purple Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -554,7 +536,7 @@
       "aliases": []
     },
     "PY3": {
-      "slug": "prowler-yellow-2",
+      "slug": "prowler-yellow-py3",
       "name": "Prowler Yellow",
       "hex": "#E0C23A",
       "aliases": []
@@ -569,12 +551,6 @@
       "slug": "prowler-red",
       "name": "Prowler Red",
       "hex": "#B31F2B",
-      "aliases": []
-    },
-    "WG2": {
-      "slug": "light-cypress-green-metallic",
-      "name": "Light Cypress Green Metallic",
-      "hex": "#28503A",
       "aliases": []
     }
   },

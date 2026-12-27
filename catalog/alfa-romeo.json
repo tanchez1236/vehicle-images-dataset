@@ -1,39 +1,9 @@
 {
   "make": "alfa-romeo",
   "colors": {
-    "015": {
-      "slug": "bianco-capodimonte",
-      "name": "Bianco Capodimonte",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "103": {
-      "slug": "ivory",
-      "name": "Ivory",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "117B": {
       "slug": "rosso-brunello-metallic",
       "name": "Rosso Brunello Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "132A": {
-      "slug": "rosso-bright-metallic",
-      "name": "Rosso Bright Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "167A": {
-      "slug": "rosso-miro-pearl",
-      "name": "Rosso Miro Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "175A": {
-      "slug": "bordeaux-tintoretto-mts",
-      "name": "Bordeaux Tintoretto Mts",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -67,18 +37,6 @@
       "hex": "#F2F2EE",
       "aliases": []
     },
-    "241": {
-      "slug": "china-white",
-      "name": "China White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "242": {
-      "slug": "green-aqua-metallic",
-      "name": "Green Aqua Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
     "243A": {
       "slug": "verde-montreaux-metallic",
       "name": "Verde Montreaux Metallic",
@@ -109,33 +67,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "262A": {
-      "slug": "verde-giannutri-pearl",
-      "name": "Verde Giannutri Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "263A": {
       "slug": "rosso-radicofani-metallic",
       "name": "Rosso Radicofani Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "302": {
-      "slug": "verde-metallic",
-      "name": "Verde Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "304": {
-      "slug": "rosso-italia",
-      "name": "Rosso Italia",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "343": {
-      "slug": "blu-olandese",
-      "name": "Blu Olandese",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -143,12 +77,6 @@
       "slug": "graphite-gray-metallic",
       "name": "Graphite Gray Metallic",
       "hex": "#5E6264",
-      "aliases": []
-    },
-    "359": {
-      "slug": "celeste-blue-metallic",
-      "name": "Celeste Blue Metallic",
-      "hex": "#234073",
       "aliases": []
     },
     "361A": {
@@ -166,12 +94,6 @@
     "373A": {
       "slug": "verde-argo-metallic",
       "name": "Verde Argo Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "377A": {
-      "slug": "verde-acero-metallic",
-      "name": "Verde Acero Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -239,30 +161,6 @@
       "slug": "blue-odissea-metallic",
       "name": "Blue Odissea Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "514": {
-      "slug": "signal-red",
-      "name": "Signal Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "521": {
-      "slug": "rosso-cina",
-      "name": "Rosso Cina",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "555": {
-      "slug": "rosso-alfa-2",
-      "name": "Rosso Alfa",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "558A": {
-      "slug": "arancio-pergusa-metallic",
-      "name": "Arancio Pergusa Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "58B": {
@@ -349,12 +247,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "689A": {
-      "slug": "grigio-platino-metallic-2",
-      "name": "Grigio Platino Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "693": {
       "slug": "azzurro-gabbiano-metallic",
       "name": "Azzurro Gabbiano Metallic",
@@ -379,12 +271,6 @@
       "hex": "#234073",
       "aliases": []
     },
-    "732A": {
-      "slug": "verde-donizetti-pearl",
-      "name": "Verde Donizetti Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "739": {
       "slug": "grigio-spoleto-metallic",
       "name": "Grigio Spoleto Metallic",
@@ -397,45 +283,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "743": {
-      "slug": "blue-inca-metallic",
-      "name": "Blue Inca Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "751": {
-      "slug": "silver-metallic",
-      "name": "Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "754": {
-      "slug": "silver-metallic-2",
-      "name": "Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "755": {
-      "slug": "gray-metallic",
-      "name": "Gray Metallic",
-      "hex": "#5E6264",
-      "aliases": []
-    },
     "756A": {
       "slug": "blu-misano-pearl",
       "name": "Blu Misano Pearl",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "759": {
-      "slug": "dark-silver-metallic",
-      "name": "Dark Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "773": {
-      "slug": "verde-mirto-metallic",
-      "name": "Verde Mirto Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -451,39 +301,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "895A": {
-      "slug": "blue-casual-metallic",
-      "name": "Blue Casual Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "901": {
-      "slug": "nero-2",
-      "name": "Nero",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "905": {
-      "slug": "nero-3",
-      "name": "Nero",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "917A": {
-      "slug": "azzurro-polizia",
-      "name": "Azzurro Polizia",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "PA5": {
-      "slug": "grigio-metallic-2",
+      "slug": "grigio-metallic-pa5",
       "name": "Grigio Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "VV410": {
-      "slug": "blu-metallic",
-      "name": "Blu Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -548,7 +368,7 @@
       "aliases": []
     },
     "210F": {
-      "slug": "bianco-freddo-2",
+      "slug": "bianco-freddo-210f",
       "name": "Bianco Freddo",
       "hex": "#B31F2B",
       "aliases": []
@@ -560,7 +380,7 @@
       "aliases": []
     },
     "289": {
-      "slug": "rosso-alfa-3",
+      "slug": "rosso-alfa-289",
       "name": "Rosso Alfa",
       "hex": "#6F7377",
       "aliases": []
@@ -734,7 +554,7 @@
       "aliases": []
     },
     "NAD": {
-      "slug": "argento-alfa-metallic-2",
+      "slug": "argento-alfa-metallic-nad",
       "name": "Argento Alfa Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -761,12 +581,6 @@
       "slug": "anthracite-grey-metallic",
       "name": "Anthracite Grey Metallic",
       "hex": "#5E6264",
-      "aliases": []
-    },
-    "315A": {
-      "slug": "verde-minerva-metallic",
-      "name": "Verde Minerva Metallic",
-      "hex": "#6F7377",
       "aliases": []
     }
   },

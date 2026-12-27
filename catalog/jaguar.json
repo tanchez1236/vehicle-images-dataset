@@ -85,18 +85,6 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "1EQ": {
-      "slug": "sargasso-blue-metallic",
-      "name": "Sargasso Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "1KM": {
-      "slug": "petra-copper-pearl-metallic",
-      "name": "Petra Copper Pearl Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "2002": {
       "slug": "winter-gold-metallic",
       "name": "Winter Gold Metallic",
@@ -127,60 +115,6 @@
       "hex": "#C2C3C3",
       "aliases": []
     },
-    "341": {
-      "slug": "sovereign-gold-metallic",
-      "name": "Sovereign Gold Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "701": {
-      "slug": "jaguar-racing-green",
-      "name": "Jaguar Racing Green",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "709": {
-      "slug": "alpine-green-metallic",
-      "name": "Alpine Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "716": {
-      "slug": "silver-birch-metallic",
-      "name": "Silver Birch Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "717": {
-      "slug": "moorland-green-metallic",
-      "name": "Moorland Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "AGA": {
-      "slug": "satin-beige-metallic",
-      "name": "Satin Beige Metallic",
-      "hex": "#C6B08A",
-      "aliases": []
-    },
-    "CEH": {
-      "slug": "grenadier-red",
-      "name": "Grenadier Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "CEK": {
-      "slug": "bordeaux-red-metallic",
-      "name": "Bordeaux Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "CEV": {
-      "slug": "crimson-metallic",
-      "name": "Crimson Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "CFC": {
       "slug": "signal-red",
       "name": "Signal Red",
@@ -193,21 +127,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "EDG": {
-      "slug": "ember-metallic",
-      "name": "Ember Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "HGZ": {
       "slug": "jag-racing-green-metallic",
       "name": "Jag Racing Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "HYH": {
-      "slug": "woolstone-green-metallic",
-      "name": "Woolstone Green Metallic",
       "hex": "#28503A",
       "aliases": []
     },
@@ -215,24 +137,6 @@
       "slug": "topaz-metallic",
       "name": "Topaz Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "JEW": {
-      "slug": "solent-blue-metallic",
-      "name": "Solent Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "JEX": {
-      "slug": "tungsten-metallic",
-      "name": "Tungsten Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "JFE": {
-      "slug": "arctic-blue-metallic",
-      "name": "Arctic Blue Metallic",
-      "hex": "#234073",
       "aliases": []
     },
     "JHV": {
@@ -259,14 +163,8 @@
       "hex": "#234073",
       "aliases": []
     },
-    "JLRC2557": {
-      "slug": "faroe-green-pearl-metallic",
-      "name": "Faroe Green Pearl Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
     "JUC61": {
-      "slug": "salsa-red-2",
+      "slug": "salsa-red-juc61",
       "name": "Salsa Red",
       "hex": "#B31F2B",
       "aliases": []
@@ -295,12 +193,6 @@
       "hex": "#234073",
       "aliases": []
     },
-    "LDP": {
-      "slug": "dorchester-gray-metallic",
-      "name": "Dorchester Gray Metallic",
-      "hex": "#5E6264",
-      "aliases": []
-    },
     "LHL": {
       "slug": "slate-mica",
       "name": "Slate Mica",
@@ -313,33 +205,9 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "MDF": {
-      "slug": "talisman-silver-metallic",
-      "name": "Talisman Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "NDJ": {
-      "slug": "nimbus-white",
-      "name": "Nimbus White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "NDK": {
-      "slug": "glacier-white",
-      "name": "Glacier White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
     "NEG": {
       "slug": "white-onyx",
       "name": "White Onyx",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "NEH": {
-      "slug": "white",
-      "name": "White",
       "hex": "#F2F2EE",
       "aliases": []
     },
@@ -367,14 +235,8 @@
       "hex": "#F2F2EE",
       "aliases": []
     },
-    "PDH": {
-      "slug": "jet-black",
-      "name": "Jet Black",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
     "PEH": {
-      "slug": "black-cherry-metallic-2",
+      "slug": "black-cherry-metallic-peh",
       "name": "Black Cherry Metallic",
       "hex": "#0C0D0E",
       "aliases": []
@@ -452,7 +314,7 @@
       "aliases": []
     },
     "NDP": {
-      "slug": "glacier-white-2",
+      "slug": "glacier-white-ndp",
       "name": "Glacier White",
       "hex": "#F2F2EE",
       "aliases": []
@@ -464,7 +326,7 @@
       "aliases": []
     },
     "753": {
-      "slug": "british-racing-green-2",
+      "slug": "british-racing-green-753",
       "name": "British Racing Green",
       "hex": "#28503A",
       "aliases": []
@@ -491,12 +353,6 @@
       "slug": "indus-silver-metallic",
       "name": "Indus Silver Metallic",
       "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "838": {
-      "slug": "white-gold-metallic",
-      "name": "White Gold Metallic",
-      "hex": "#F2F2EE",
       "aliases": []
     },
     "CHN": {
@@ -578,7 +434,7 @@
       "aliases": []
     },
     "NEE": {
-      "slug": "spindrift-white-2",
+      "slug": "spindrift-white-nee",
       "name": "Spindrift White",
       "hex": "#F2F2EE",
       "aliases": []
@@ -617,12 +473,6 @@
       "slug": "osmium-silver-metallic",
       "name": "Osmium Silver Metallic",
       "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "JLR2356": {
-      "slug": "meribel-white-pearl-matte",
-      "name": "Meribel White Pearl Matte",
-      "hex": "#F2F2EE",
       "aliases": []
     },
     "1806": {

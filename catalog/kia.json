@@ -2,7 +2,7 @@
   "make": "kia",
   "colors": {
     "EB": {
-      "slug": "ebony-black-2",
+      "slug": "ebony-black",
       "name": "Ebony Black",
       "hex": "#0A0A0B"
     },
@@ -22,7 +22,7 @@
       "hex": "#111113"
     },
     "RHM": {
-      "slug": "sleek-silver-metallic-2",
+      "slug": "sleek-silver-metallic",
       "name": "Sleek Silver Metallic",
       "hex": "#B7BBBF"
     },
@@ -72,7 +72,7 @@
       "hex": "#6F7377"
     },
     "S7": {
-      "slug": "sleek-silver-metallic",
+      "slug": "sleek-silver-metallic-s7",
       "name": "Sleek Silver Metallic",
       "hex": "#B7BBBF"
     },
@@ -97,7 +97,7 @@
       "hex": "#B7BBBF"
     },
     "SWA": {
-      "slug": "snow-white-metallic",
+      "slug": "snow-white-metallic-swa",
       "name": "Snow White Metallic",
       "hex": "#F2F1EC"
     },
@@ -347,7 +347,7 @@
       "hex": "#111113"
     },
     "1D": {
-      "slug": "clear-white-2",
+      "slug": "clear-white-1d",
       "name": "Clear White",
       "hex": "#F2F1EC"
     },
@@ -427,7 +427,7 @@
       "hex": "#F2F1EC"
     },
     "EBA": {
-      "slug": "ebony-black",
+      "slug": "ebony-black-eba",
       "name": "Ebony Black",
       "hex": "#111113"
     },
@@ -447,7 +447,7 @@
       "hex": "#C6B08A"
     },
     "AA3": {
-      "slug": "sirius-beige-metallic",
+      "slug": "sirius-beige-metallic-aa3",
       "name": "Sirius / Beige Metallic",
       "hex": "#C6B08A"
     },
@@ -547,7 +547,7 @@
       "hex": "#23406B"
     },
     "8Y": {
-      "slug": "stone-beige-metallic",
+      "slug": "stone-beige-metallic-8y",
       "name": "Stone Beige Metallic",
       "hex": "#6F7377"
     },
@@ -757,7 +757,7 @@
       "hex": "#23406B"
     },
     "EMG": {
-      "slug": "emerald-green-metallic",
+      "slug": "emerald-green-metallic-emg",
       "name": "Emerald Green Metallic",
       "hex": "#395A46"
     },
@@ -777,7 +777,7 @@
       "hex": "#23406B"
     },
     "BF1": {
-      "slug": "sapphire-blue-metallic",
+      "slug": "sapphire-blue-metallic-bf1",
       "name": "Sapphire Blue Metallic",
       "hex": "#23406B"
     },
@@ -902,7 +902,7 @@
       "hex": "#6F7377"
     },
     "U3": {
-      "slug": "pearl-white-metallic",
+      "slug": "pearl-white-metallic-u3",
       "name": "Pearl White Metallic",
       "hex": "#F2F1EC"
     },
@@ -982,12 +982,12 @@
       "hex": "#23406B"
     },
     "3C": {
-      "slug": "silver-metallic",
+      "slug": "silver-metallic-3c",
       "name": "Silver Metallic",
       "hex": "#B7BBBF"
     },
     "C9": {
-      "slug": "silver-metallic-2",
+      "slug": "silver-metallic-c9",
       "name": "Silver Metallic",
       "hex": "#B7BBBF"
     },
@@ -1187,7 +1187,7 @@
       "hex": "#23406B"
     },
     "AJT": {
-      "slug": "inferno-red-pearl-2",
+      "slug": "inferno-red-pearl-ajt",
       "name": "Inferno Red Pearl",
       "hex": "#A51C26"
     },
@@ -1372,7 +1372,7 @@
       "hex": "#6F7377"
     },
     "3H": {
-      "slug": "volcanic-red-metallic",
+      "slug": "volcanic-red-metallic-3h",
       "name": "Volcanic Red Metallic",
       "hex": "#A51C26"
     },

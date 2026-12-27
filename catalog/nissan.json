@@ -417,12 +417,12 @@
       "hex": "#28503A"
     },
     "CR0": {
-      "slug": "beige",
+      "slug": "beige-cr0",
       "name": "Beige",
       "hex": "#BFAF97"
     },
     "KAY": {
-      "slug": "silver-metallic",
+      "slug": "silver-metallic-kay",
       "name": "Silver Metallic",
       "hex": "#C2C3C3"
     },
@@ -432,7 +432,7 @@
       "hex": "#416641"
     },
     "DR2": {
-      "slug": "green-metallic",
+      "slug": "green-metallic-dr2",
       "name": "Green Metallic",
       "hex": "#28503A"
     },
@@ -482,7 +482,7 @@
       "hex": "#234073"
     },
     "KL0": {
-      "slug": "platinum-metallic",
+      "slug": "platinum-metallic-kl0",
       "name": "Platinum Metallic",
       "hex": "#C5C3BB"
     },
@@ -497,7 +497,7 @@
       "hex": "#28354E"
     },
     "D23": {
-      "slug": "green-metallic",
+      "slug": "green-metallic-d23",
       "name": "Green Metallic",
       "hex": "#28503A"
     },
@@ -642,12 +642,12 @@
       "hex": "#13233F"
     },
     "RAW": {
-      "slug": "blue-metallic",
+      "slug": "blue-metallic-raw",
       "name": "Blue Metallic",
       "hex": "#234073"
     },
     "KBD": {
-      "slug": "dark-gray-metallic",
+      "slug": "dark-gray-metallic-kbd",
       "name": "Dark Gray Metallic",
       "hex": "#333537"
     },
@@ -667,7 +667,7 @@
       "hex": "#BFAF97"
     },
     "J31": {
-      "slug": "green-metallic-2",
+      "slug": "green-metallic-j31",
       "name": "Green Metallic",
       "hex": "#395A46"
     },
@@ -682,7 +682,7 @@
       "hex": "#111113"
     },
     "Z11": {
-      "slug": "black-metallic",
+      "slug": "black-metallic-z11",
       "name": "Black Metallic",
       "hex": "#111113"
     },
@@ -697,7 +697,7 @@
       "hex": "#B7BBBF"
     },
     "K53": {
-      "slug": "silver-metallic-3",
+      "slug": "silver-metallic-k53",
       "name": "Silver Metallic",
       "hex": "#B7BBBF"
     },
@@ -747,7 +747,7 @@
       "hex": "#6F7377"
     },
     "BG42": {
-      "slug": "black-metallic-2",
+      "slug": "black-metallic-bg42",
       "name": "Black Metallic",
       "hex": "#111113"
     },
@@ -777,7 +777,7 @@
       "hex": "#111113"
     },
     "DW0": {
-      "slug": "green-metallic",
+      "slug": "green-metallic-dw0",
       "name": "Green Metallic",
       "hex": "#395A46"
     },
@@ -817,7 +817,7 @@
       "hex": "#111113"
     },
     "GN0": {
-      "slug": "cosmic-black-metallic-2",
+      "slug": "cosmic-black-metallic-gn0",
       "name": "Cosmic Black Metallic",
       "hex": "#111113"
     },
@@ -837,12 +837,12 @@
       "hex": "#23406B"
     },
     "K21": {
-      "slug": "gray-metallic",
+      "slug": "gray-metallic-k21",
       "name": "Gray Metallic",
       "hex": "#6F7377"
     },
     "EAU": {
-      "slug": "orange-metallic",
+      "slug": "orange-metallic-eau",
       "name": "Orange Metallic",
       "hex": "#C4622D"
     },
@@ -852,7 +852,7 @@
       "hex": "#6F7377"
     },
     "031": {
-      "slug": "beige",
+      "slug": "beige-031",
       "name": "Beige",
       "hex": "#C6B08A"
     },
@@ -872,7 +872,7 @@
       "hex": "#6F7377"
     },
     "DH6": {
-      "slug": "green-metallic",
+      "slug": "green-metallic-dh6",
       "name": "Green Metallic",
       "hex": "#395A46"
     },
@@ -882,7 +882,7 @@
       "hex": "#111113"
     },
     "002": {
-      "slug": "white-pag-811-maz-3",
+      "slug": "white-pag-811-maz-3-002",
       "name": "White (Pag.811/Maz.3)",
       "hex": "#F2F1EC"
     },
@@ -902,7 +902,7 @@
       "hex": "#C6B08A"
     },
     "AJ4": {
-      "slug": "red-2",
+      "slug": "red",
       "name": "Red",
       "hex": "#A51C26"
     },
@@ -942,12 +942,12 @@
       "hex": "#6B563F"
     },
     "BN6": {
-      "slug": "darkbluee-pearl-metallic-2",
+      "slug": "darkbluee-pearl-metallic-bn6",
       "name": "Darkbluee Pearl Metallic",
       "hex": "#23406B"
     },
     "BG2": {
-      "slug": "turquoise-metallic",
+      "slug": "turquoise-metallic-bg2",
       "name": "Turquoise Metallic",
       "hex": "#6F7377"
     },
@@ -977,7 +977,7 @@
       "hex": "#23406B"
     },
     "EV5": {
-      "slug": "beige-metallic",
+      "slug": "beige-metallic-ev5",
       "name": "Beige Metallic",
       "hex": "#C6B08A"
     },
@@ -1017,7 +1017,7 @@
       "hex": "#A51C26"
     },
     "KR2": {
-      "slug": "gray-metallic",
+      "slug": "gray-metallic-kr2",
       "name": "Gray Metallic",
       "hex": "#6F7377"
     },
@@ -1032,7 +1032,7 @@
       "hex": "#6F7377"
     },
     "WV2": {
-      "slug": "silver-metallic-2",
+      "slug": "silver-metallic-wv2",
       "name": "Silver Metallic",
       "hex": "#B7BBBF"
     },
@@ -1077,7 +1077,7 @@
       "hex": "#6F7377"
     },
     "B31": {
-      "slug": "dark-bluee-metallic-2",
+      "slug": "dark-bluee-metallic",
       "name": "Dark Bluee Metallic",
       "hex": "#23406B"
     },
@@ -1112,7 +1112,7 @@
       "hex": "#C6B08A"
     },
     "BZ11": {
-      "slug": "black-metallic",
+      "slug": "black-metallic-bz11",
       "name": "Black Metallic",
       "hex": "#111113"
     },
@@ -1152,7 +1152,7 @@
       "hex": "#A51C26"
     },
     "B46": {
-      "slug": "bluee-metallic",
+      "slug": "bluee-metallic-b46",
       "name": "Bluee Metallic",
       "hex": "#23406B"
     },
@@ -1162,7 +1162,7 @@
       "hex": "#6F7377"
     },
     "CAP": {
-      "slug": "bronze-metallic",
+      "slug": "bronze-metallic-cap",
       "name": "Bronze Metallic",
       "hex": "#6B563F"
     },
@@ -1172,7 +1172,7 @@
       "hex": "#23406B"
     },
     "RAX": {
-      "slug": "bluee-metallic-2",
+      "slug": "bluee-metallic-rax",
       "name": "Bluee Metallic",
       "hex": "#23406B"
     },
@@ -1192,7 +1192,7 @@
       "hex": "#23406B"
     },
     "NBQ": {
-      "slug": "dark-red-metallic",
+      "slug": "dark-red-metallic-nbq",
       "name": "Dark Red Metallic",
       "hex": "#A51C26"
     },
@@ -1232,7 +1232,7 @@
       "hex": "#B7BBBF"
     },
     "KX4": {
-      "slug": "silver-metallic",
+      "slug": "silver-metallic-kx4",
       "name": "Silver Metallic",
       "hex": "#B7BBBF"
     },
@@ -1242,7 +1242,7 @@
       "hex": "#395A46"
     },
     "FX0": {
-      "slug": "green-metallic-2",
+      "slug": "green-metallic-fx0",
       "name": "Green Metallic",
       "hex": "#395A46"
     },
@@ -1272,7 +1272,7 @@
       "hex": "#6F7377"
     },
     "EAR": {
-      "slug": "orange-metallic",
+      "slug": "orange-metallic-ear",
       "name": "Orange Metallic",
       "hex": "#C4622D"
     },
@@ -1287,7 +1287,7 @@
       "hex": "#C4622D"
     },
     "NBF": {
-      "slug": "red-pearl",
+      "slug": "red-pearl-nbf",
       "name": "Red Pearl",
       "hex": "#A51C26"
     },
@@ -1332,7 +1332,7 @@
       "hex": "#F2F1EC"
     },
     "B41": {
-      "slug": "blue-2",
+      "slug": "blue-b41",
       "name": "Blue",
       "hex": "#234073",
       "aliases": []
@@ -1344,7 +1344,7 @@
       "aliases": []
     },
     "C42": {
-      "slug": "beige-metallic-2",
+      "slug": "beige-metallic-c42",
       "name": "Beige Metallic",
       "hex": "#C6B08A",
       "aliases": []
@@ -1422,13 +1422,13 @@
       "aliases": []
     },
     "Q32": {
-      "slug": "white-2",
+      "slug": "white-q32",
       "name": "White",
       "hex": "#F2F2EE",
       "aliases": []
     },
     "RBS": {
-      "slug": "light-blue-metallic-2",
+      "slug": "light-blue-metallic-rbs",
       "name": "Light Blue Metallic",
       "hex": "#234073",
       "aliases": []
@@ -1482,7 +1482,7 @@
       "aliases": []
     },
     "Q10": {
-      "slug": "nordic-white-2",
+      "slug": "nordic-white-q10",
       "name": "Nordic White",
       "hex": "#F2F2EE",
       "aliases": []
@@ -1506,7 +1506,7 @@
       "aliases": []
     },
     "KNH": {
-      "slug": "gray-metallic-2",
+      "slug": "gray-metallic-knh",
       "name": "Gray Metallic",
       "hex": "#5E6264",
       "aliases": []

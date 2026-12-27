@@ -32,7 +32,7 @@
       "aliases": []
     },
     "19N": {
-      "slug": "black-2",
+      "slug": "black-19n",
       "name": "Black",
       "hex": "#0C0D0E",
       "aliases": []
@@ -74,7 +74,7 @@
       "aliases": []
     },
     "76": {
-      "slug": "dark-bronzemist-metallic-2",
+      "slug": "dark-bronzemist-metallic-76",
       "name": "Dark Bronzemist Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -254,7 +254,7 @@
       "aliases": []
     },
     "GFM-294F": {
-      "slug": "cinnabar-metallic-2",
+      "slug": "cinnabar-metallic-gfm-294f",
       "name": "Cinnabar Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -307,22 +307,10 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "654G": {
-      "slug": "cypress-metallic-2",
-      "name": "Cypress Metallic 2",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "9260": {
       "slug": "victory-red",
       "name": "Victory Red",
       "hex": "#B31F2B",
-      "aliases": []
-    },
-    "GZK-183H": {
-      "slug": "zephyr-metallic-2",
-      "name": "Zephyr Metallic 2",
-      "hex": "#6F7377",
       "aliases": []
     },
     "WA207D": {
@@ -338,7 +326,7 @@
       "aliases": []
     },
     "529F": {
-      "slug": "dark-bronzemist-metallic-3",
+      "slug": "dark-bronzemist-metallic-529f",
       "name": "Dark Bronzemist Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -395,12 +383,6 @@
       "slug": "silver-steel-gray-metallic",
       "name": "Silver Steel Gray Metallic",
       "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "961L": {
-      "slug": "white-gold-pearl",
-      "name": "White Gold Pearl",
-      "hex": "#F2F2EE",
       "aliases": []
     },
     "WA183E": {
@@ -475,39 +457,15 @@
       "hex": "#234073",
       "aliases": []
     },
-    "WA305D": {
-      "slug": "opal-blue-metallic",
-      "name": "Opal Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
     "43": {
       "slug": "emerald-green-metallic",
       "name": "Emerald Green Metallic",
       "hex": "#28503A",
       "aliases": []
     },
-    "246K": {
-      "slug": "hysteria-metallic-2",
-      "name": "Hysteria Metallic 2",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "GKM-248K": {
-      "slug": "drift-metallic-2",
-      "name": "Drift Metallic 2",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "WA249K": {
       "slug": "reef-metallic",
       "name": "Reef Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "WA299F": {
-      "slug": "flare-metallic-2",
-      "name": "Flare Metallic 2",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -524,15 +482,9 @@
       "aliases": []
     },
     "GK7": {
-      "slug": "ocean-blue-metallic-2",
+      "slug": "ocean-blue-metallic-gk7",
       "name": "Ocean Blue Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "L50S": {
-      "slug": "pull-me-over-red-4",
-      "name": "Pull Me Over Red 4",
-      "hex": "#B31F2B",
       "aliases": []
     }
   },

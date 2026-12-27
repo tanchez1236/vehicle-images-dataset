@@ -169,12 +169,6 @@
       "hex": "#C4622D",
       "aliases": []
     },
-    "KPK": {
-      "slug": "bleu-mauritius-nacre-metallic",
-      "name": "Bleu Mauritius Nacre Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "KQL": {
       "slug": "vert-grand-chelem-metallic-ac-kql",
       "name": "Vert Grand Chelem Metallic (Ac-Kql)",
@@ -260,7 +254,7 @@
       "aliases": []
     },
     "KBL": {
-      "slug": "jaune-citrus-2",
+      "slug": "jaune-citrus-kbl",
       "name": "Jaune Citrus",
       "hex": "#6F7377",
       "aliases": []
@@ -284,19 +278,19 @@
       "aliases": []
     },
     "KPH": {
-      "slug": "plum-viola-metallic-2",
+      "slug": "plum-viola-metallic-kph",
       "name": "Plum (Viola) Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "KTA": {
-      "slug": "gris-carlinite-metallic-2",
+      "slug": "gris-carlinite-metallic-kta",
       "name": "Gris Carlinite Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "KTB": {
-      "slug": "gris-gallium-metallic-2",
+      "slug": "gris-gallium-metallic-ktb",
       "name": "Gris Gallium Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -338,13 +332,13 @@
       "aliases": []
     },
     "P8": {
-      "slug": "blanc-lipizan-2",
+      "slug": "blanc-lipizan-p8",
       "name": "Blanc Lipizan",
       "hex": "#6F7377",
       "aliases": []
     },
     "XZ": {
-      "slug": "noir-caldera-metallic-2",
+      "slug": "noir-caldera-metallic-xz",
       "name": "Noir Caldera Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -356,7 +350,7 @@
       "aliases": []
     },
     "249": {
-      "slug": "blanc-banquise-2",
+      "slug": "blanc-banquise-249",
       "name": "Blanc Banquise",
       "hex": "#6F7377",
       "aliases": []
@@ -416,7 +410,7 @@
       "aliases": []
     },
     "KKN": {
-      "slug": "rouge-aden-2",
+      "slug": "rouge-aden-kkn",
       "name": "Rouge Aden",
       "hex": "#6F7377",
       "aliases": []
@@ -470,7 +464,7 @@
       "aliases": []
     },
     "10754": {
-      "slug": "rouge-lucifer-nacre-metallic-2",
+      "slug": "rouge-lucifer-nacre-metallic-10754",
       "name": "Rouge Lucifer Nacre Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -482,7 +476,7 @@
       "aliases": []
     },
     "3F": {
-      "slug": "bleu-recife-metallic-2",
+      "slug": "bleu-recife-metallic-3f",
       "name": "Bleu Recife Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -500,13 +494,13 @@
       "aliases": []
     },
     "611A": {
-      "slug": "gris-aluminium-metallic-2",
+      "slug": "gris-aluminium-metallic-611a",
       "name": "Gris Aluminium Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "661A": {
-      "slug": "gris-quarz-metallic-2",
+      "slug": "gris-quarz-metallic-661a",
       "name": "Gris Quarz Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -530,13 +524,13 @@
       "aliases": []
     },
     "EGE": {
-      "slug": "bleu-de-chine-metallic-2",
+      "slug": "bleu-de-chine-metallic-ege",
       "name": "Bleu De Chine Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "EXL": {
-      "slug": "noir-obsidien-nacre-2",
+      "slug": "noir-obsidien-nacre-exl",
       "name": "Noir Obsidien Nacre",
       "hex": "#6F7377",
       "aliases": []
@@ -590,13 +584,13 @@
       "aliases": []
     },
     "KTP": {
-      "slug": "gris-shark-metallic-2",
+      "slug": "gris-shark-metallic-ktp",
       "name": "Gris Shark Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "9G": {
-      "slug": "gris-hurricane-2",
+      "slug": "gris-hurricane-9g",
       "name": "Gris Hurricane",
       "hex": "#6F7377",
       "aliases": []
@@ -656,7 +650,7 @@
       "aliases": []
     },
     "KCA": {
-      "slug": "gris-artense-metallic-2",
+      "slug": "gris-artense-metallic-kca",
       "name": "Gris Artense Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -710,7 +704,7 @@
       "aliases": []
     },
     "N9": {
-      "slug": "blanc-nacre-pearl-2",
+      "slug": "blanc-nacre-pearl-n9",
       "name": "Blanc Nacre Pearl",
       "hex": "#6F7377",
       "aliases": []
@@ -722,13 +716,13 @@
       "aliases": []
     },
     "5L": {
-      "slug": "bleu-montebello-metallic-2",
+      "slug": "bleu-montebello-metallic-5l",
       "name": "Bleu Montebello Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "9H": {
-      "slug": "gris-thorium-metallic-2",
+      "slug": "gris-thorium-metallic-9h",
       "name": "Gris Thorium Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -818,7 +812,7 @@
       "aliases": []
     },
     "KTT": {
-      "slug": "gris-garrigue-metallic-2",
+      "slug": "gris-garrigue-metallic-ktt",
       "name": "Gris Garrigue Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -830,7 +824,7 @@
       "aliases": []
     },
     "KWJ": {
-      "slug": "blanc-metallic-2",
+      "slug": "blanc-metallic-kwj",
       "name": "Blanc Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -884,7 +878,7 @@
       "aliases": []
     },
     "KTQ": {
-      "slug": "moondust-grey-metallic-2",
+      "slug": "moondust-grey-metallic-ktq",
       "name": "Moondust/Grey Metallic",
       "hex": "#5E6264",
       "aliases": []
@@ -895,14 +889,8 @@
       "hex": "#C6B08A",
       "aliases": []
     },
-    "KCH": {
-      "slug": "mativoire-beige-metallic-2",
-      "name": "Mativoire/Beige Metallic",
-      "hex": "#C6B08A",
-      "aliases": []
-    },
     "5S": {
-      "slug": "bleu-abysse-metallic-2",
+      "slug": "bleu-abysse-metallic-5s",
       "name": "Bleu Abysse Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1016,7 +1004,7 @@
       "aliases": []
     },
     "KDD": {
-      "slug": "sable-bivouac-metallic-2",
+      "slug": "sable-bivouac-metallic-kdd",
       "name": "Sable Bivouac Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1046,19 +1034,19 @@
       "aliases": []
     },
     "9K": {
-      "slug": "gris-aluminium-metallic-3",
+      "slug": "gris-aluminium-metallic-9k",
       "name": "Gris Aluminium Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "KKS": {
-      "slug": "moka-grey-metallic-2",
+      "slug": "moka-grey-metallic-kks",
       "name": "Moka Grey Metallic",
       "hex": "#5E6264",
       "aliases": []
     },
     "T6": {
-      "slug": "bleu-kyanos-metallic-2",
+      "slug": "bleu-kyanos-metallic-t6",
       "name": "Bleu Kyanos Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1094,7 +1082,7 @@
       "aliases": []
     },
     "KCM": {
-      "slug": "rich-oak-metallic-2",
+      "slug": "rich-oak-metallic-kcm",
       "name": "Rich Oak Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1112,7 +1100,7 @@
       "aliases": []
     },
     "KCY": {
-      "slug": "golden-white-beige-metallic-2",
+      "slug": "golden-white-beige-metallic-kcy",
       "name": "Golden White/Beige Metallic",
       "hex": "#F2F2EE",
       "aliases": []
@@ -1130,15 +1118,9 @@
       "aliases": []
     },
     "KNP": {
-      "slug": "bleu-imperial-2",
+      "slug": "bleu-imperial-knp",
       "name": "Bleu Imperial",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "216": {
-      "slug": "beige-tropic",
-      "name": "Beige Tropic",
-      "hex": "#C6B08A",
       "aliases": []
     },
     "228A": {
@@ -1147,75 +1129,9 @@
       "hex": "#C6B08A",
       "aliases": []
     },
-    "433": {
-      "slug": "blu-storm-metallic",
-      "name": "Blu Storm Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "436": {
-      "slug": "turchese-pag-106-vol-3",
-      "name": "Turchese (Pag.106/Vol.3)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "450": {
-      "slug": "bleu-sydney",
-      "name": "Bleu Sydney",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "620": {
-      "slug": "gris-metallic",
-      "name": "Gris Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "EKY": {
-      "slug": "rouge-brilliant-boxer-fiat-172",
-      "name": "Rouge Brilliant-Boxer (Fiat-172)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "ELK": {
-      "slug": "bleu-nuit",
-      "name": "Bleu Nuit",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "ESN": {
-      "slug": "vert-aquarius-p-1608",
-      "name": "Vert Aquarius (P-1608)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "ESW": {
       "slug": "vert-devon-boxer-fiat-332",
       "name": "Vert Devon - Boxer (Fiat-332)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "ESX": {
-      "slug": "bleu-turquoise-boxer-fiat-436-90",
-      "name": "Bleu Turquoise-Boxer (Fiat-436/90)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "EVS": {
-      "slug": "gris-metallic-boxer-fiat-620-85",
-      "name": "Gris Metallic-Boxer (Fiat-620/85)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "EWH": {
-      "slug": "blanc-boxer-fiat-210",
-      "name": "Blanc-Boxer (Fiat-210)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "EWK": {
-      "slug": "blanc-boxer-fiat-210-2",
-      "name": "Blanc-Boxer (Fiat-210)",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -1232,7 +1148,7 @@
       "aliases": []
     },
     "KKQ": {
-      "slug": "rouge-profondo-metallic-2",
+      "slug": "rouge-profondo-metallic-kkq",
       "name": "Rouge Profondo Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1243,12 +1159,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "KLK": {
-      "slug": "bleu-sydney-boxer-fiat-450",
-      "name": "Bleu Sydney-Boxer (Fiat-450)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "KMM": {
       "slug": "blu-storm-metallic-boxer-fiat-433-87",
       "name": "Blu Storm Metallic-Boxer (Fiat-433/87)",
@@ -1256,7 +1166,7 @@
       "aliases": []
     },
     "KPV": {
-      "slug": "blu-line-2",
+      "slug": "blu-line-kpv",
       "name": "Blu Line",
       "hex": "#6F7377",
       "aliases": []
@@ -1264,12 +1174,6 @@
     "KPX": {
       "slug": "blu-firenze",
       "name": "Blu Firenze",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "KQJ": {
-      "slug": "turquoise-emotin-ac-kqj",
-      "name": "Turquoise Emotin (Ac-Kqj)",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -1298,13 +1202,13 @@
       "aliases": []
     },
     "KAR": {
-      "slug": "jaune-lacerta-metallic-2",
+      "slug": "jaune-lacerta-metallic-kar",
       "name": "Jaune Lacerta Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "KMU": {
-      "slug": "bleu-neysha-metallic-2",
+      "slug": "bleu-neysha-metallic-kmu",
       "name": "Bleu Neysha Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1364,7 +1268,7 @@
       "aliases": []
     },
     "9N": {
-      "slug": "gris-ermitage-metallic-2",
+      "slug": "gris-ermitage-metallic-9n",
       "name": "Gris Ermitage Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1436,25 +1340,25 @@
       "aliases": []
     },
     "9S": {
-      "slug": "gris-cool-silver-metallic-2",
+      "slug": "gris-cool-silver-metallic-9s",
       "name": "Gris Cool Silver Metallic",
       "hex": "#C2C3C3",
       "aliases": []
     },
     "9Z": {
-      "slug": "noir-perle-metallic-2",
+      "slug": "noir-perle-metallic-9z",
       "name": "Noir Perle Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
     "H9": {
-      "slug": "blanc-antartique-2",
+      "slug": "blanc-antartique-h9",
       "name": "Blanc Antartique",
       "hex": "#6F7377",
       "aliases": []
     },
     "C06": {
-      "slug": "brun-mangano-metallic-2",
+      "slug": "brun-mangano-metallic-c06",
       "name": "Brun Mangano Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1466,7 +1370,7 @@
       "aliases": []
     },
     "3P": {
-      "slug": "bleu-de-sevres-rhoodes-nacre-metallic-2",
+      "slug": "bleu-de-sevres-rhoodes-nacre-metallic-3p",
       "name": "Bleu De Sevres/Rhoodes Nacre Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -1588,18 +1492,6 @@
     "1682": {
       "slug": "blanc-corfou-j5-ewb-ayl",
       "name": "Blanc Corfou J5 (Ewb-Ayl)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "KMH": {
-      "slug": "bleu-grand-pavois-metallic-ac-kmh",
-      "name": "Bleu Grand Pavois Metallic (Ac Kmh)",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "206": {
-      "slug": "jaune-taxi-grec",
-      "name": "Jaune Taxi Grec",
       "hex": "#6F7377",
       "aliases": []
     }

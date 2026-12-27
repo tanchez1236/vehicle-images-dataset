@@ -530,7 +530,7 @@
       "aliases": []
     },
     "XNN": {
-      "slug": "renault-d16-renault-gne-2",
+      "slug": "renault-d16-renault-gne-xnn",
       "name": "Renault D16 / Renault Gne",
       "hex": "#6F7377",
       "aliases": []
@@ -548,7 +548,7 @@
       "aliases": []
     },
     "XNR": {
-      "slug": "renault-d16-renault-enz-2",
+      "slug": "renault-d16-renault-enz-xnr",
       "name": "Renault D16 / Renault Enz",
       "hex": "#6F7377",
       "aliases": []
@@ -566,7 +566,7 @@
       "aliases": []
     },
     "XNU": {
-      "slug": "renault-gne-renault-enz-2",
+      "slug": "renault-gne-renault-enz-xnu",
       "name": "Renault Gne / Renault Enz",
       "hex": "#6F7377",
       "aliases": []
@@ -601,57 +601,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "YNU": {
-      "slug": "renault-qnc-renault-kqa",
-      "name": "Renault Qnc / Renault Kqa",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YNV": {
-      "slug": "renault-kng-renault-kqa",
-      "name": "Renault Kng / Renault Kqa",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YNW": {
-      "slug": "renault-gne-renault-kqa",
-      "name": "Renault Gne / Renault Kqa",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YPB": {
-      "slug": "renault-rqh-renault-kqa",
-      "name": "Renault Rqh / Renault Kqa",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "YWU": {
       "slug": "renault-kqj-renault-gne",
       "name": "Renault Kqj / Renault Gne",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YYK": {
-      "slug": "renault-kng-renault-kqk",
-      "name": "Renault Kng / Renault Kqk",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YYN": {
-      "slug": "renault-kqj-renault-kqk",
-      "name": "Renault Kqj / Renault Kqk",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YYP": {
-      "slug": "renault-qnc-renault-kqk",
-      "name": "Renault Qnc / Renault Kqk",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YYR": {
-      "slug": "renault-kqa-renault-kqj",
-      "name": "Renault Kqa / Renault Kqj",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -758,7 +710,7 @@
       "aliases": []
     },
     "BU0671": {
-      "slug": "noir-grand-brillant-bumper-2",
+      "slug": "noir-grand-brillant-bumper-bu0671",
       "name": "Noir Grand Brillant (Bumper)",
       "hex": "#6F7377",
       "aliases": []
@@ -812,7 +764,7 @@
       "aliases": []
     },
     "BPE": {
-      "slug": "blanc-metallic-2",
+      "slug": "blanc-metallic-bpe",
       "name": "Blanc Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -824,7 +776,7 @@
       "aliases": []
     },
     "EEC": {
-      "slug": "noir-d-ivoire-metallic-2",
+      "slug": "noir-d-ivoire-metallic-eec",
       "name": "Noir D'Ivoire Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -968,7 +920,7 @@
       "aliases": []
     },
     "XYV": {
-      "slug": "renault-nnp-renault-gne-2",
+      "slug": "renault-nnp-renault-gne-xyv",
       "name": "Renault Nnp / Renault Gne",
       "hex": "#6F7377",
       "aliases": []
@@ -1081,32 +1033,8 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "YVM": {
-      "slug": "renault-kql-renault-gne",
-      "name": "Renault Kql / Renault Gne",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "XUL": {
-      "slug": "renault-gne-renault-rpr",
-      "name": "Renault Gne / Renault Rpr",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "XUP": {
-      "slug": "renault-kng-renault-gne",
-      "name": "Renault Kng / Renault Gne",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "YUK": {
-      "slug": "renault-gne-renault-npn",
-      "name": "Renault Gne / Renault Npn",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "104": {
-      "slug": "ivoire-2",
+      "slug": "ivoire-104",
       "name": "Ivoire",
       "hex": "#6F7377",
       "aliases": []
@@ -1178,7 +1106,7 @@
       "aliases": []
     },
     "031": {
-      "slug": "orange-2",
+      "slug": "orange-031",
       "name": "Orange",
       "hex": "#C4622D",
       "aliases": []
@@ -1358,7 +1286,7 @@
       "aliases": []
     },
     "423": {
-      "slug": "bleu-bleu-saviem-pag-340-vol-3-2",
+      "slug": "bleu-bleu-saviem-pag-340-vol-3-423",
       "name": "Bleu/Bleu Saviem (Pag.340/Vol.3)",
       "hex": "#6F7377",
       "aliases": []
@@ -1378,12 +1306,6 @@
     "D92": {
       "slug": "vert-ocean-metallic",
       "name": "Vert Ocean Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "DQG": {
-      "slug": "vert-agave",
-      "name": "Vert Agave",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -1490,7 +1412,7 @@
       "aliases": []
     },
     "RPH": {
-      "slug": "bleu-azur-2",
+      "slug": "bleu-azur-rph",
       "name": "Bleu Azur",
       "hex": "#6F7377",
       "aliases": []
@@ -1592,7 +1514,7 @@
       "aliases": []
     },
     "D34": {
-      "slug": "blanc-2",
+      "slug": "blanc-d34",
       "name": "Blanc",
       "hex": "#6F7377",
       "aliases": []
@@ -1652,7 +1574,7 @@
       "aliases": []
     },
     "655": {
-      "slug": "noir-2",
+      "slug": "noir-655",
       "name": "Noir",
       "hex": "#6F7377",
       "aliases": []
@@ -1712,7 +1634,7 @@
       "aliases": []
     },
     "0PQ": {
-      "slug": "vert-mousse-pag-829-maz-3-2",
+      "slug": "vert-mousse-pag-829-maz-3-0pq",
       "name": "Vert Mousse (Pag.829/Maz.3)",
       "hex": "#6F7377",
       "aliases": []
@@ -1786,12 +1708,6 @@
     "777": {
       "slug": "rouge-persan-nacre-metallic",
       "name": "Rouge Persan Nacre Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "617": {
-      "slug": "gris-platine-metallic-2",
-      "name": "Gris Platine Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -1916,7 +1832,7 @@
       "aliases": []
     },
     "Z20": {
-      "slug": "noir-nacre-metallic-2",
+      "slug": "noir-nacre-metallic-z20",
       "name": "Noir Nacre Metallic",
       "hex": "#6F7377",
       "aliases": []
@@ -2024,7 +1940,7 @@
       "aliases": []
     },
     "379": {
-      "slug": "orange-3",
+      "slug": "orange-379",
       "name": "Orange",
       "hex": "#C4622D",
       "aliases": []
@@ -2114,7 +2030,7 @@
       "aliases": []
     },
     "RNQ": {
-      "slug": "bleu-volga-2",
+      "slug": "bleu-volga-rnq",
       "name": "Bleu Volga",
       "hex": "#6F7377",
       "aliases": []
