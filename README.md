@@ -30,7 +30,11 @@ El proyecto incluye:
 
 ## Imágenes
 
-- 🚧 En construcción
+- ✅ Pipeline `base.webp` + `dynamic.webp` con recoloreado OEM dinámico
+- ✅ Manifiesto de cobertura de las 2,314 generaciones del catálogo
+- 🚧 Cobertura de fuentes licenciadas en ampliación (33 generaciones Mitsubishi cubiertas)
+
+El contrato de rutas, la fórmula de recoloreado, la cobertura real y las limitaciones están documentados en [`docs/image-system.md`](docs/image-system.md).
 
 La cobertura actual puede verificarse mediante:
 

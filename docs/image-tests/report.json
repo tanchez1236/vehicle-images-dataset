@@ -1,0 +1,85 @@
+{
+  "generation": "mitsubishi/outlander/1g",
+  "base": "images/mitsubishi/outlander/1g/base.webp",
+  "dynamic": "images/mitsubishi/outlander/1g/dynamic.webp",
+  "recolor_formula": "shade = dynamic.R / 128; tint = hex * shade; highlight = clip((dynamic.R - 160)/80, 0, 1); tint = tint*(1-0.35*highlight) + 255*0.35*highlight; out_rgb = base_rgb*(1-alpha/255) + tint*(alpha/255). Alpha is 0 outside the paint mask, so non-paint pixels are byte-identical.",
+  "dimensions": [
+    536,
+    354
+  ],
+  "paint_mask": {
+    "pixels": 45494,
+    "ratio": 0.23977,
+    "dynamic_mode": "RGBA",
+    "rgb_is_grayscale": true,
+    "shade_median_inside_mask": 128.0,
+    "alpha_min": 0,
+    "alpha_max": 255
+  },
+  "tests": {
+    "phoenix-red": {
+      "hex": "#B3282D",
+      "output": "docs/image-tests/outlander-1g-phoenix-red.png",
+      "changed_pixels_total": 45494,
+      "changed_pixels_inside_paint_mask": 45494,
+      "pixels_outside_paint_mask": 144250,
+      "changed_pixels_outside_paint_mask": 0,
+      "max_abs_diff_outside_paint_mask": 0,
+      "mean_rgb_inside_paint_mask": [
+        163.49,
+        39.0,
+        43.52
+      ]
+    },
+    "dark-blue": {
+      "hex": "#234073",
+      "output": "docs/image-tests/outlander-1g-dark-blue.png",
+      "changed_pixels_total": 45494,
+      "changed_pixels_inside_paint_mask": 45494,
+      "pixels_outside_paint_mask": 144250,
+      "changed_pixels_outside_paint_mask": 0,
+      "max_abs_diff_outside_paint_mask": 0,
+      "mean_rgb_inside_paint_mask": [
+        34.43,
+        60.7,
+        106.28
+      ]
+    }
+  },
+  "cross_hex_check": {
+    "pixels_differing_outside_mask_between_hexes": 0,
+    "max_abs_diff_outside_mask_between_hexes": 0
+  },
+  "protected_regions": {
+    "description": "Raw non-paint class masks from YOLO26x-seg VehicleSeg10K + best_cps (wheels, windows, lights, mirrors, plate). The builder additionally dilates these masks by 5 px before subtraction as a safety buffer.",
+    "classes": [
+      "Back window",
+      "Front window",
+      "Left back window",
+      "Left front window",
+      "Plate",
+      "Right back window",
+      "Right front window",
+      "Wheel",
+      "back_glass",
+      "back_left_light",
+      "back_light",
+      "back_right_light",
+      "front_glass",
+      "front_left_light",
+      "front_light",
+      "front_right_light",
+      "left_mirror",
+      "right_mirror",
+      "wheel"
+    ],
+    "pixels": 30538,
+    "overlap_with_paint_mask_pixels": 0,
+    "changed_pixels_in_protected_classes": 0,
+    "max_abs_diff_in_protected_classes": 0
+  },
+  "known_limitations": [
+    "Light or body-colored roof rails/roof racks can be included in the body silhouette and receive tint. Dark end caps, glass, wheels, lights, mirrors, plate, grille and black plastic trims are preserved.",
+    "Only 33 of 2,314 catalog generations have a licensed source image archived in this repository; the remaining 2,281 are marked unavailable in images/manifest.json."
+  ]
+}
