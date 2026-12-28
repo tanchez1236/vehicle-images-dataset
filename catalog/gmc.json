@@ -1,6 +1,420 @@
 {
   "make": "gmc",
   "colors": {
+    "11": {
+      "slug": "pewter-metallic",
+      "name": "Pewter Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "12": {
+      "slug": "linen-white",
+      "name": "Linen White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "15": {
+      "slug": "cashmere-metallic",
+      "name": "Cashmere Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "16": {
+      "slug": "bright-white-16",
+      "name": "Bright White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "17": {
+      "slug": "light-slate-metallic",
+      "name": "Light Slate Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "19": {
+      "slug": "jet-black",
+      "name": "Jet Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "23": {
+      "slug": "cinza-virgo-metallic",
+      "name": "Cinza Virgo Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "25": {
+      "slug": "cadet-blue-metallic",
+      "name": "Cadet Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "26": {
+      "slug": "pastel-blue",
+      "name": "Pastel Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "28": {
+      "slug": "black-sapphire-metallic-28",
+      "name": "Black Sapphire Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "34": {
+      "slug": "azul-cephus-perol",
+      "name": "Azul Cephus Perol",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "36": {
+      "slug": "medium-dark-teal-metallic",
+      "name": "Medium Dark Teal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "37": {
+      "slug": "dark-tropic-teal-metallic",
+      "name": "Dark Tropic Teal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "38": {
+      "slug": "bright-teal-metallic",
+      "name": "Bright Teal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "42": {
+      "slug": "cottonwood-green-metallic",
+      "name": "Cottonwood Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "43": {
+      "slug": "emerald-green-metallic",
+      "name": "Emerald Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "46": {
+      "slug": "dark-woodland-green",
+      "name": "Dark Woodland Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "47": {
+      "slug": "dark-blue-metallic",
+      "name": "Dark Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "49": {
+      "slug": "light-sandrift-metallic",
+      "name": "Light Sandrift Metallic",
+      "hex": "#C6B08A",
+      "aliases": []
+    },
+    "51": {
+      "slug": "dark-toreador-red-metallic-51",
+      "name": "Dark Toreador Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "52": {
+      "slug": "khaki",
+      "name": "Khaki",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "57": {
+      "slug": "shale",
+      "name": "Shale",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "59": {
+      "slug": "silver-birch-metallic",
+      "name": "Silver Birch Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "61": {
+      "slug": "tan-61",
+      "name": "Tan",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "65": {
+      "slug": "smokey-carmel-metallic",
+      "name": "Smokey Carmel Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "69": {
+      "slug": "copper-metallic",
+      "name": "Copper Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "71": {
+      "slug": "red-orange",
+      "name": "Red-Orange",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "72": {
+      "slug": "bright-red-72",
+      "name": "Bright Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "76": {
+      "slug": "dark-garnet-red-metallic",
+      "name": "Dark Garnet Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "77": {
+      "slug": "dark-cherry-metallic",
+      "name": "Dark Cherry Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "79": {
+      "slug": "merlot-jewel-metallic",
+      "name": "Merlot Jewel Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "81": {
+      "slug": "bright-red",
+      "name": "Bright Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "88": {
+      "slug": "medium-spiral-gray-metallic",
+      "name": "Medium Spiral Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "90": {
+      "slug": "gray-metallic",
+      "name": "Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "93": {
+      "slug": "white-diamond-pearl",
+      "name": "White Diamond Pearl",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "94": {
+      "slug": "cherry-red-metallic",
+      "name": "Cherry Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "96": {
+      "slug": "elysian-green",
+      "name": "Elysian Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "98": {
+      "slug": "black-sapphire-metallic-98",
+      "name": "Black Sapphire Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "109": {
+      "slug": "verde-hades-perol",
+      "name": "Verde Hades Perol",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "171": {
+      "slug": "preto-onix",
+      "name": "Preto Onix",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "826": {
+      "slug": "black-826",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "836": {
+      "slug": "stealth-gray-metallic",
+      "name": "Stealth Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "918": {
+      "slug": "turquesa",
+      "name": "Turquesa",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "3970": {
+      "slug": "sherwoo",
+      "name": "Sherwoo",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "5118": {
+      "slug": "black-5118",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "5247": {
+      "slug": "wheatland-yellow-5247",
+      "name": "Wheatland Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "6237": {
+      "slug": "green",
+      "name": "Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "6272": {
+      "slug": "light-argent-metallic",
+      "name": "Light Argent Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "7154": {
+      "slug": "ocean-blue",
+      "name": "Ocean Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "7349": {
+      "slug": "dark-blue",
+      "name": "Dark Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "7927": {
+      "slug": "green-7927",
+      "name": "Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "7952": {
+      "slug": "yellow-7952",
+      "name": "Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "7964": {
+      "slug": "forest-green-metallic-7964",
+      "name": "Forest Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "8554": {
+      "slug": "white",
+      "name": "White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "8555": {
+      "slug": "black-8555",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "8624": {
+      "slug": "olympic-white",
+      "name": "Olympic White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "9014": {
+      "slug": "wheatland-yellow-9014",
+      "name": "Wheatland Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "9018": {
+      "slug": "radar-blue-metallic",
+      "name": "Radar Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "9095": {
+      "slug": "dark-blue-metallic-9095",
+      "name": "Dark Blue Metallic",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "9096": {
+      "slug": "dark-red",
+      "name": "Dark Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "9243": {
+      "slug": "gunmetal-metallic",
+      "name": "Gunmetal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9260": {
+      "slug": "victory-red",
+      "name": "Victory Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "9428": {
+      "slug": "spectre-gray-metallic",
+      "name": "Spectre Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "9529": {
+      "slug": "dark-polo-green-metallic",
+      "name": "Dark Polo Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "9536": {
+      "slug": "gunmetal-metallic-9536",
+      "name": "Gunmetal Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "9539": {
+      "slug": "medium-green-metallic",
+      "name": "Medium Green Metallic",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "9789": {
+      "slug": "light-gray-metallic",
+      "name": "Light Gray Metallic",
+      "hex": "#5E6264",
+      "aliases": []
+    },
+    "9916": {
+      "slug": "radisson-red-metallic",
+      "name": "Radisson Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "2812947": {
+      "slug": "mary-kay-pink",
+      "name": "Mary Kay Pink",
+      "hex": "#6F7377",
+      "aliases": []
+    },
     "01U": {
       "slug": "yellow",
       "name": "Yellow",
@@ -49,12 +463,6 @@
       "hex": "#0C0D0E",
       "aliases": []
     },
-    "59": {
-      "slug": "silver-birch-metallic",
-      "name": "Silver Birch Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
     "5IB": {
       "slug": "teal-blue-metallic",
       "name": "Teal Blue Metallic",
@@ -67,46 +475,10 @@
       "hex": "#E0C23A",
       "aliases": []
     },
-    "6237": {
-      "slug": "green",
-      "name": "Green",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "7154": {
-      "slug": "ocean-blue",
-      "name": "Ocean Blue",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "7927": {
-      "slug": "green-7927",
-      "name": "Green",
-      "hex": "#28503A",
-      "aliases": []
-    },
     "815K": {
       "slug": "arrival-blue-metallic",
       "name": "Arrival Blue Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "826": {
-      "slug": "black-826",
-      "name": "Black",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "8624": {
-      "slug": "olympic-white",
-      "name": "Olympic White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "9260": {
-      "slug": "victory-red",
-      "name": "Victory Red",
-      "hex": "#B31F2B",
       "aliases": []
     },
     "9W4": {
@@ -277,12 +649,6 @@
       "hex": "#E0C23A",
       "aliases": []
     },
-    "7952": {
-      "slug": "yellow-7952",
-      "name": "Yellow",
-      "hex": "#E0C23A",
-      "aliases": []
-    },
     "WA259L": {
       "slug": "yellow-wa259l",
       "name": "Yellow",
@@ -295,33 +661,9 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "11": {
-      "slug": "pewter-metallic",
-      "name": "Pewter Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "25": {
-      "slug": "cadet-blue-metallic",
-      "name": "Cadet Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
     "387E": {
       "slug": "forest-green-metallic",
       "name": "Forest Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "43": {
-      "slug": "emerald-green-metallic",
-      "name": "Emerald Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "46": {
-      "slug": "dark-woodland-green",
-      "name": "Dark Woodland Green",
       "hex": "#28503A",
       "aliases": []
     },
@@ -335,24 +677,6 @@
       "slug": "dark-bronzemist-metallic",
       "name": "Dark Bronzemist Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "6272": {
-      "slug": "light-argent-metallic",
-      "name": "Light Argent Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "8555": {
-      "slug": "black-8555",
-      "name": "Black",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "90": {
-      "slug": "gray-metallic",
-      "name": "Gray Metallic",
-      "hex": "#5E6264",
       "aliases": []
     },
     "GCD": {
@@ -391,12 +715,6 @@
       "hex": "#0C0D0E",
       "aliases": []
     },
-    "15": {
-      "slug": "cashmere-metallic",
-      "name": "Cashmere Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "379E": {
       "slug": "red-tint-coat-metallic",
       "name": "Red Tint Coat Metallic",
@@ -421,18 +739,6 @@
       "hex": "#C6B08A",
       "aliases": []
     },
-    "77": {
-      "slug": "dark-cherry-metallic",
-      "name": "Dark Cherry Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "81": {
-      "slug": "bright-red",
-      "name": "Bright Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
     "816K": {
       "slug": "silver-green-metallic",
       "name": "Silver Green Metallic",
@@ -443,36 +749,6 @@
       "slug": "sport-red-metallic",
       "name": "Sport Red Metallic",
       "hex": "#B31F2B",
-      "aliases": []
-    },
-    "9243": {
-      "slug": "gunmetal-metallic",
-      "name": "Gunmetal Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "94": {
-      "slug": "cherry-red-metallic",
-      "name": "Cherry Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "9428": {
-      "slug": "spectre-gray-metallic",
-      "name": "Spectre Gray Metallic",
-      "hex": "#5E6264",
-      "aliases": []
-    },
-    "9539": {
-      "slug": "medium-green-metallic",
-      "name": "Medium Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "9789": {
-      "slug": "light-gray-metallic",
-      "name": "Light Gray Metallic",
-      "hex": "#5E6264",
       "aliases": []
     },
     "WA7475": {
@@ -502,18 +778,6 @@
     "618J": {
       "slug": "cyber-gray-metallic",
       "name": "Cyber Gray Metallic",
-      "hex": "#5E6264",
-      "aliases": []
-    },
-    "72": {
-      "slug": "bright-red-72",
-      "name": "Bright Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "836": {
-      "slug": "stealth-gray-metallic",
-      "name": "Stealth Gray Metallic",
       "hex": "#5E6264",
       "aliases": []
     },
@@ -589,18 +853,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "65": {
-      "slug": "smokey-carmel-metallic",
-      "name": "Smokey Carmel Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "7349": {
-      "slug": "dark-blue",
-      "name": "Dark Blue",
-      "hex": "#234073",
-      "aliases": []
-    },
     "WA331D": {
       "slug": "silvermist-metallic",
       "name": "Silvermist Metallic",
@@ -625,42 +877,6 @@
       "hex": "#28503A",
       "aliases": []
     },
-    "17": {
-      "slug": "light-slate-metallic",
-      "name": "Light Slate Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "26": {
-      "slug": "pastel-blue",
-      "name": "Pastel Blue",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "47": {
-      "slug": "dark-blue-metallic",
-      "name": "Dark Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "5118": {
-      "slug": "black-5118",
-      "name": "Black",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "5247": {
-      "slug": "wheatland-yellow-5247",
-      "name": "Wheatland Yellow",
-      "hex": "#E0C23A",
-      "aliases": []
-    },
-    "9014": {
-      "slug": "wheatland-yellow-9014",
-      "name": "Wheatland Yellow",
-      "hex": "#E0C23A",
-      "aliases": []
-    },
     "WA9013": {
       "slug": "tangier-orange-wa9013",
       "name": "Tangier Orange",
@@ -671,36 +887,6 @@
       "slug": "medium-blue-metallic",
       "name": "Medium Blue Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "12": {
-      "slug": "linen-white",
-      "name": "Linen White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "52": {
-      "slug": "khaki",
-      "name": "Khaki",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "7964": {
-      "slug": "forest-green-metallic-7964",
-      "name": "Forest Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "9095": {
-      "slug": "dark-blue-metallic-9095",
-      "name": "Dark Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "9096": {
-      "slug": "dark-red",
-      "name": "Dark Red",
-      "hex": "#B31F2B",
       "aliases": []
     },
     "WA9017": {
@@ -751,12 +937,6 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "16": {
-      "slug": "bright-white-16",
-      "name": "Bright White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
     "18-683H": {
       "slug": "black-silver-pearl-metallic",
       "name": "Black Silver Pearl Metallic",
@@ -793,12 +973,6 @@
       "hex": "#0C0D0E",
       "aliases": []
     },
-    "2812947": {
-      "slug": "mary-kay-pink",
-      "name": "Mary Kay Pink",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "30-9907": {
       "slug": "medium-adriatic-blue-metallic",
       "name": "Medium Adriatic Blue Metallic",
@@ -817,33 +991,15 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "36": {
-      "slug": "medium-dark-teal-metallic",
-      "name": "Medium Dark Teal Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "36-9828": {
       "slug": "medium-dark-teal-metallic-36-9828",
       "name": "Medium Dark Teal Metallic",
       "hex": "#6F7377",
       "aliases": []
     },
-    "38": {
-      "slug": "bright-teal-metallic",
-      "name": "Bright Teal Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "39-9792": {
       "slug": "indigo-metallic",
       "name": "Indigo Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "3970": {
-      "slug": "sherwoo",
-      "name": "Sherwoo",
       "hex": "#6F7377",
       "aliases": []
     },
@@ -859,12 +1015,6 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "51": {
-      "slug": "dark-toreador-red-metallic-51",
-      "name": "Dark Toreador Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
     "51-203C": {
       "slug": "dark-toreador-red-metallic-51-203c",
       "name": "Dark Toreador Red Metallic",
@@ -877,22 +1027,10 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "57": {
-      "slug": "shale",
-      "name": "Shale",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "59-3863": {
       "slug": "lime-green",
       "name": "Lime Green",
       "hex": "#28503A",
-      "aliases": []
-    },
-    "61": {
-      "slug": "tan-61",
-      "name": "Tan",
-      "hex": "#6F7377",
       "aliases": []
     },
     "67-994L": {
@@ -904,18 +1042,6 @@
     "70-9075": {
       "slug": "torch-red",
       "name": "Torch Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "71": {
-      "slug": "red-orange",
-      "name": "Red-Orange",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "76": {
-      "slug": "dark-garnet-red-metallic",
-      "name": "Dark Garnet Red Metallic",
       "hex": "#B31F2B",
       "aliases": []
     },
@@ -943,58 +1069,10 @@
       "hex": "#B31F2B",
       "aliases": []
     },
-    "9018": {
-      "slug": "radar-blue-metallic",
-      "name": "Radar Blue Metallic",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "918": {
-      "slug": "turquesa",
-      "name": "Turquesa",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "93": {
-      "slug": "white-diamond-pearl",
-      "name": "White Diamond Pearl",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
     "95-111B": {
       "slug": "majestic-amethyst-metallic",
       "name": "Majestic Amethyst Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "9529": {
-      "slug": "dark-polo-green-metallic",
-      "name": "Dark Polo Green Metallic",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "9536": {
-      "slug": "gunmetal-metallic-9536",
-      "name": "Gunmetal Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "96": {
-      "slug": "elysian-green",
-      "name": "Elysian Green",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "98": {
-      "slug": "black-sapphire-metallic-98",
-      "name": "Black Sapphire Metallic",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "9916": {
-      "slug": "radisson-red-metallic",
-      "name": "Radisson Red Metallic",
-      "hex": "#B31F2B",
       "aliases": []
     },
     "P": {
@@ -1231,12 +1309,6 @@
       "hex": "#28503A",
       "aliases": []
     },
-    "69": {
-      "slug": "copper-metallic",
-      "name": "Copper Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "WA526F": {
       "slug": "redfire-metallic",
       "name": "Redfire Metallic",
@@ -1417,12 +1489,6 @@
       "hex": "#234073",
       "aliases": []
     },
-    "23": {
-      "slug": "cinza-virgo-metallic",
-      "name": "Cinza Virgo Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "23-413G": {
       "slug": "space-blue-pearl-metallic",
       "name": "Space Blue Pearl Metallic",
@@ -1441,12 +1507,6 @@
       "hex": "#234073",
       "aliases": []
     },
-    "28": {
-      "slug": "black-sapphire-metallic-28",
-      "name": "Black Sapphire Metallic",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
     "28-353E": {
       "slug": "midnight-blue-pearl",
       "name": "Midnight Blue Pearl",
@@ -1459,28 +1519,10 @@
       "hex": "#234073",
       "aliases": []
     },
-    "34": {
-      "slug": "azul-cephus-perol",
-      "name": "Azul Cephus Perol",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "37": {
-      "slug": "dark-tropic-teal-metallic",
-      "name": "Dark Tropic Teal Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "39U-856J": {
       "slug": "indigo-blue-pearl-metallic",
       "name": "Indigo Blue Pearl Metallic",
       "hex": "#234073",
-      "aliases": []
-    },
-    "42": {
-      "slug": "cottonwood-green-metallic",
-      "name": "Cottonwood Green Metallic",
-      "hex": "#28503A",
       "aliases": []
     },
     "42-725H": {
@@ -1511,12 +1553,6 @@
       "slug": "true-green-pearl-metallic",
       "name": "True Green Pearl Metallic",
       "hex": "#28503A",
-      "aliases": []
-    },
-    "49": {
-      "slug": "light-sandrift-metallic",
-      "name": "Light Sandrift Metallic",
-      "hex": "#C6B08A",
       "aliases": []
     },
     "56-329D": {
@@ -1553,12 +1589,6 @@
       "slug": "dark-meander-metallic",
       "name": "Dark Meander Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "88": {
-      "slug": "medium-spiral-gray-metallic",
-      "name": "Medium Spiral Gray Metallic",
-      "hex": "#5E6264",
       "aliases": []
     },
     "88-812K": {
@@ -1687,12 +1717,6 @@
       "hex": "#E0C23A",
       "aliases": []
     },
-    "109": {
-      "slug": "verde-hades-perol",
-      "name": "Verde Hades Perol",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "12-519F": {
       "slug": "galaxy-silver-metallic",
       "name": "Galaxy Silver Metallic",
@@ -1709,18 +1733,6 @@
       "slug": "cosmic-quartz-metallic",
       "name": "Cosmic Quartz Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "171": {
-      "slug": "preto-onix",
-      "name": "Preto Onix",
-      "hex": "#6F7377",
-      "aliases": []
-    },
-    "19": {
-      "slug": "jet-black",
-      "name": "Jet Black",
-      "hex": "#0C0D0E",
       "aliases": []
     },
     "22-640R": {
@@ -1849,22 +1861,10 @@
       "hex": "#6F7377",
       "aliases": []
     },
-    "79": {
-      "slug": "merlot-jewel-metallic",
-      "name": "Merlot Jewel Metallic",
-      "hex": "#6F7377",
-      "aliases": []
-    },
     "81-414P": {
       "slug": "cocoa-metallic-81-414p",
       "name": "Cocoa Metallic",
       "hex": "#6F7377",
-      "aliases": []
-    },
-    "8554": {
-      "slug": "white",
-      "name": "White",
-      "hex": "#F2F2EE",
       "aliases": []
     },
     "96-580Q": {
@@ -2106,6 +2106,61 @@
       "name": "Luxo Blue Metallic",
       "hex": "#234073",
       "aliases": []
+    },
+    "GAB-219K": {
+      "slug": "montero-1-metallic",
+      "name": "Montero 1 Metallic",
+      "hex": "#261D1E"
+    },
+    "GAG-221K": {
+      "slug": "habanero",
+      "name": "Habanero",
+      "hex": "#6F7377"
+    },
+    "GAI-223K": {
+      "slug": "nagini-metallic-1",
+      "name": "Nagini Metallic 1",
+      "hex": "#6F7377"
+    },
+    "GBL": {
+      "slug": "magnus-gray-metallic-matte-1",
+      "name": "Magnus Gray Metallic Matte 1",
+      "hex": "#5E6264"
+    },
+    "251F": {
+      "slug": "flare-metallic-1",
+      "name": "Flare Metallic 1",
+      "hex": "#B1B5B4"
+    },
+    "GTB-173H": {
+      "slug": "presidio-1",
+      "name": "Presidio 1",
+      "hex": "#C1392D"
+    },
+    "WA5398": {
+      "slug": "dark-green-gray-metallic-wa5398",
+      "name": "Dark Green Gray Metallic",
+      "hex": "#5E6264"
+    },
+    "WA9907": {
+      "slug": "adriatic-blue-metallic",
+      "name": "Adriatic Blue Metallic",
+      "hex": "#234073"
+    },
+    "350D": {
+      "slug": "wheatland-yellow-350d",
+      "name": "Wheatland Yellow",
+      "hex": "#E8B23A"
+    },
+    "WA9885": {
+      "slug": "black-rose-metallic",
+      "name": "Black Rose Metallic",
+      "hex": "#3B2E37"
+    },
+    "WA400P": {
+      "slug": "transition-blue-metallic",
+      "name": "Transition Blue Metallic",
+      "hex": "#2A5C8C"
     }
   },
   "models": [
@@ -9052,6 +9107,566 @@
               "code": "WA9792",
               "from": 2021,
               "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hummer-ev",
+      "display_name": "Hummer Ev",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Hummer Ev"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "826",
+              "from": 2022,
+              "to": 2024
+            },
+            {
+              "code": "8624",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "620G",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "G7X",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "625G",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "WA121J",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "GKK",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "GNO-633D",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "135H",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "WA480C",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "GLG-139H",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "8555",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GAB-219K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GAG-221K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GAI-223K",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GBL",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "251F",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "GTB-173H",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "topkick",
+      "display_name": "Topkick",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Topkick"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2009
+          },
+          "colors": [
+            {
+              "code": "8555",
+              "from": 1990,
+              "to": 2009
+            },
+            {
+              "code": "8624",
+              "from": 1990,
+              "to": 2009
+            },
+            {
+              "code": "16",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "5118",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "7349",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "WA9222",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "826",
+              "from": 1991,
+              "to": 2001
+            },
+            {
+              "code": "41U",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "46",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "71",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "72",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "9260",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "90",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "WA8265",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "WA7475",
+              "from": 1992,
+              "to": 2006
+            },
+            {
+              "code": "12",
+              "from": 1993,
+              "to": 2002
+            },
+            {
+              "code": "WA9792",
+              "from": 1993,
+              "to": 2009
+            },
+            {
+              "code": "GCD",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "16U",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "WA5398",
+              "from": 1997,
+              "to": 2002
+            },
+            {
+              "code": "WA349D",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "WA303D",
+              "from": 1997,
+              "to": 2007
+            },
+            {
+              "code": "WA9907",
+              "from": 1997,
+              "to": 2002
+            },
+            {
+              "code": "350D",
+              "from": 1997,
+              "to": 2002
+            },
+            {
+              "code": "81",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "11",
+              "from": 1998,
+              "to": 2005
+            },
+            {
+              "code": "6272",
+              "from": 1999,
+              "to": 2009
+            },
+            {
+              "code": "WA6270",
+              "from": 1999,
+              "to": 2005
+            },
+            {
+              "code": "9539",
+              "from": 2001,
+              "to": 2009
+            },
+            {
+              "code": "7154",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "WA5456",
+              "from": 2002,
+              "to": 2007
+            },
+            {
+              "code": "WA9015",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "61",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "WA9885",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "253A",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "9W4",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "25",
+              "from": 2003,
+              "to": 2009
+            },
+            {
+              "code": "WA805K",
+              "from": 2003,
+              "to": 2008
+            },
+            {
+              "code": "815K",
+              "from": 2003,
+              "to": 2008
+            },
+            {
+              "code": "GIW",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "59",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "817K",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "WA848",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "836",
+              "from": 2005,
+              "to": 2009
+            },
+            {
+              "code": "W50A848",
+              "from": 2005,
+              "to": 2009
+            },
+            {
+              "code": "W12A848",
+              "from": 2006,
+              "to": 2009
+            },
+            {
+              "code": "GAP",
+              "from": 2007,
+              "to": 2009
+            },
+            {
+              "code": "WA400P",
+              "from": 2007,
+              "to": 2008
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kodiak",
+      "display_name": "Kodiak",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Kodiak"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 2009
+          },
+          "colors": [
+            {
+              "code": "8555",
+              "from": 1990,
+              "to": 1990
+            },
+            {
+              "code": "8624",
+              "from": 1990,
+              "to": 2009
+            },
+            {
+              "code": "5118",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "7349",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "WA9222",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "826",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "41U",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "46",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "71",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "72",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "9260",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "WA8265",
+              "from": 1991,
+              "to": 2009
+            },
+            {
+              "code": "12",
+              "from": 1993,
+              "to": 2002
+            },
+            {
+              "code": "WA9792",
+              "from": 1993,
+              "to": 2009
+            },
+            {
+              "code": "GCD",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "WA5398",
+              "from": 1997,
+              "to": 2002
+            },
+            {
+              "code": "WA349D",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "WA303D",
+              "from": 1997,
+              "to": 2007
+            },
+            {
+              "code": "WA9907",
+              "from": 1997,
+              "to": 2002
+            },
+            {
+              "code": "81",
+              "from": 1997,
+              "to": 2009
+            },
+            {
+              "code": "6272",
+              "from": 1999,
+              "to": 2009
+            },
+            {
+              "code": "WA6270",
+              "from": 1999,
+              "to": 2005
+            },
+            {
+              "code": "9539",
+              "from": 2001,
+              "to": 2009
+            },
+            {
+              "code": "WA9015",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "WA9885",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "253A",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "9W4",
+              "from": 2002,
+              "to": 2009
+            },
+            {
+              "code": "GIW",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "WA848",
+              "from": 2004,
+              "to": 2009
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "c-k",
+      "display_name": "C K",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "C K"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1990,
+            "to": 1998
+          },
+          "colors": [
+            {
+              "code": "8555",
+              "from": 1990,
+              "to": 1998
             }
           ]
         }

@@ -25,30 +25,6 @@
       "hex": "#5E6264",
       "aliases": []
     },
-    "3432": {
-      "slug": "flame-red",
-      "name": "Flame Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "3548": {
-      "slug": "amber-red-metallic",
-      "name": "Amber Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "3603": {
-      "slug": "flame-red-3603",
-      "name": "Flame Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "5389": {
-      "slug": "steel-blue",
-      "name": "Steel Blue",
-      "hex": "#234073",
-      "aliases": []
-    },
     "601": {
       "slug": "black",
       "name": "Black",
@@ -70,6 +46,30 @@
     "957": {
       "slug": "vanda-blue",
       "name": "Vanda Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "3432": {
+      "slug": "flame-red",
+      "name": "Flame Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3548": {
+      "slug": "amber-red-metallic",
+      "name": "Amber Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3603": {
+      "slug": "flame-red-3603",
+      "name": "Flame Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "5389": {
+      "slug": "steel-blue",
+      "name": "Steel Blue",
       "hex": "#234073",
       "aliases": []
     },
@@ -528,6 +528,466 @@
       "name": "Deep Gray",
       "hex": "#5E6264",
       "aliases": []
+    },
+    "PX8": {
+      "slug": "black-clearcoat",
+      "name": "Black Clearcoat",
+      "hex": "#1C1C1D"
+    },
+    "PW7": {
+      "slug": "bright-white-clearcoat",
+      "name": "Bright White Clearcoat",
+      "hex": "#D4D9D5"
+    },
+    "R4": {
+      "slug": "flame-red-clearcoat",
+      "name": "Flame Red Clearcoat",
+      "hex": "#B31F2B"
+    },
+    "KPM": {
+      "slug": "true-blue-pearlcoat",
+      "name": "True Blue Pearlcoat",
+      "hex": "#234073"
+    },
+    "PAU": {
+      "slug": "granite-crystal-metallic-clearcoat",
+      "name": "Granite Crystal Metallic Clearcoat",
+      "hex": "#464646"
+    },
+    "PLB": {
+      "slug": "western-brown-pearlcoat",
+      "name": "Western Brown Pearlcoat",
+      "hex": "#723829"
+    },
+    "PL4": {
+      "slug": "prairie-pearlcoat",
+      "name": "Prairie Pearlcoat",
+      "hex": "#D64F16"
+    },
+    "PRP": {
+      "slug": "deep-cherry-red-pearlcoat",
+      "name": "Deep Cherry Red Pearlcoat",
+      "hex": "#662632"
+    },
+    "PBF": {
+      "slug": "blue-streak-pearlcoat",
+      "name": "Blue Streak Pearlcoat",
+      "hex": "#464E59"
+    },
+    "PS2": {
+      "slug": "bright-silver-met",
+      "name": "Bright Silver Met.",
+      "hex": "#AAADB1"
+    },
+    "R7": {
+      "slug": "flame-red-clearcoat-r7",
+      "name": "Flame Red Clearcoat",
+      "hex": "#B31F2B"
+    },
+    "PSC": {
+      "slug": "mocha-frost-pearl",
+      "name": "Mocha Frost Pearl",
+      "hex": "#87898B"
+    },
+    "PGZ": {
+      "slug": "black-forest-green",
+      "name": "Black Forest Green",
+      "hex": "#213A2A"
+    },
+    "P71": {
+      "slug": "blue-streak-pearl",
+      "name": "Blue Streak Pearl",
+      "hex": "#234073"
+    },
+    "PAR": {
+      "slug": "maximum-steel-met",
+      "name": "Maximum Steel Met",
+      "hex": "#3B3E43"
+    },
+    "PBU": {
+      "slug": "true-blue-pearl",
+      "name": "True Blue Pearl",
+      "hex": "#234073"
+    },
+    "PL1": {
+      "slug": "western-brown",
+      "name": "Western Brown",
+      "hex": "#E47B15"
+    },
+    "PGF": {
+      "slug": "black-forest-green-pearl",
+      "name": "Black Forest Green Pearl",
+      "hex": "#0C0D0E"
+    },
+    "PRL": {
+      "slug": "delmonico-red-pearl",
+      "name": "Delmonico Red Pearl",
+      "hex": "#B31F2B"
+    },
+    "PBJ": {
+      "slug": "hydro-blue-pearl",
+      "name": "Hydro Blue Pearl",
+      "hex": "#17477B"
+    },
+    "PWP": {
+      "slug": "ivory-tri-coat-pearl",
+      "name": "Ivory Tri-Coat Pearl",
+      "hex": "#D9DDE0"
+    },
+    "PXR": {
+      "slug": "brilliant-black-crystal-pearl",
+      "name": "Brilliant Black Crystal Pearl",
+      "hex": "#0C0D0E"
+    },
+    "PWA": {
+      "slug": "pearl-white",
+      "name": "Pearl White",
+      "hex": "#F2F2EE"
+    },
+    "GW7": {
+      "slug": "bright-white-gw7",
+      "name": "Bright White",
+      "hex": "#F2F2EE"
+    },
+    "PRV": {
+      "slug": "delmonico-red",
+      "name": "Delmonico Red",
+      "hex": "#4F2A2D"
+    },
+    "PWE": {
+      "slug": "pearl-white-pwe",
+      "name": "Pearl White",
+      "hex": "#F2F2EE"
+    },
+    "PBX": {
+      "slug": "hydro-blue",
+      "name": "Hydro Blue",
+      "hex": "#2B303E"
+    },
+    "PY3": {
+      "slug": "yellow-py3",
+      "name": "Yellow",
+      "hex": "#E0C23A"
+    },
+    "PXJ": {
+      "slug": "diamond-black-crystal-pearl",
+      "name": "Diamond Black Crystal Pearl",
+      "hex": "#0C0D0E"
+    },
+    "PWD": {
+      "slug": "ivory-white-tri-coat",
+      "name": "Ivory White Tri-Coat",
+      "hex": "#DBDAD5"
+    },
+    "PPX": {
+      "slug": "patriot-blue-pearl",
+      "name": "Patriot Blue Pearl",
+      "hex": "#234073"
+    },
+    "PR4": {
+      "slug": "flame-red-pr4",
+      "name": "Flame Red",
+      "hex": "#B31F2B"
+    },
+    "PGN": {
+      "slug": "black-forest-green-pearl-pgn",
+      "name": "Black Forest Green Pearl",
+      "hex": "#0C0D0E"
+    },
+    "PGE": {
+      "slug": "olive-green-pearl",
+      "name": "Olive Green Pearl",
+      "hex": "#1E5B3A"
+    },
+    "PFM": {
+      "slug": "walnut-brown-metallic",
+      "name": "Walnut Brown Metallic",
+      "hex": "#6B4F3A"
+    },
+    "PGT": {
+      "slug": "olive-green-pearl-pgt",
+      "name": "Olive Green Pearl",
+      "hex": "#2C3A3B"
+    },
+    "PFL": {
+      "slug": "rv-match-walnut-brown-metallic",
+      "name": "RV Match Walnut Brown Metallic",
+      "hex": "#6B4F3A"
+    },
+    "PGG": {
+      "slug": "olive-green",
+      "name": "Olive Green",
+      "hex": "#1E5B3A"
+    },
+    "PTA": {
+      "slug": "mojave-sand",
+      "name": "Mojave Sand",
+      "hex": "#C6B08A"
+    },
+    "PWQ": {
+      "slug": "ivory-white-tri-coat-pearl",
+      "name": "Ivory White Tri-Coat Pearl",
+      "hex": "#E0DFD3"
+    },
+    "PWB": {
+      "slug": "ivory-tri-coat",
+      "name": "Ivory Tri-Coat",
+      "hex": "#808080"
+    },
+    "PDN": {
+      "slug": "harvest-sunrise",
+      "name": "Harvest Sunrise",
+      "hex": "#454644"
+    },
+    "PAB": {
+      "slug": "night-edge-blue",
+      "name": "Night Edge Blue",
+      "hex": "#234073"
+    },
+    "PCQ": {
+      "slug": "recon-green",
+      "name": "Recon Green",
+      "hex": "#28503A"
+    },
+    "PUG": {
+      "slug": "black-gold-pearl",
+      "name": "Black Gold Pearl",
+      "hex": "#3D3732"
+    },
+    "PKW": {
+      "slug": "western-brown-pkw",
+      "name": "Western Brown",
+      "hex": "#6B4F3A"
+    },
+    "PCL": {
+      "slug": "blue-streak-pearl-pcl",
+      "name": "Blue Streak Pearl",
+      "hex": "#234073"
+    },
+    "PQW": {
+      "slug": "western-brown-pearl",
+      "name": "Western Brown Pearl",
+      "hex": "#6B4F3A"
+    },
+    "PBV": {
+      "slug": "holland-blue",
+      "name": "Holland Blue",
+      "hex": "#234073"
+    },
+    "PB1": {
+      "slug": "blue-streak-pearl-pb1",
+      "name": "Blue Streak Pearl",
+      "hex": "#234073"
+    },
+    "PWH": {
+      "slug": "pearl-white-pwh",
+      "name": "Pearl White",
+      "hex": "#F2F2EE"
+    },
+    "P61": {
+      "slug": "case-ih-red",
+      "name": "Case IH Red",
+      "hex": "#781818"
+    },
+    "P68": {
+      "slug": "new-holland-blue",
+      "name": "New Holland Blue",
+      "hex": "#177434"
+    },
+    "P69": {
+      "slug": "robin-egg-blue",
+      "name": "Robin Egg Blue",
+      "hex": "#2A86B7"
+    },
+    "P74": {
+      "slug": "yellow-p74",
+      "name": "Yellow",
+      "hex": "#E0C23A"
+    },
+    "PUW": {
+      "slug": "walnut-brown-metallic-puw",
+      "name": "Walnut Brown Metallic",
+      "hex": "#58504B"
+    },
+    "PLR": {
+      "slug": "rv-match-walnut-brown",
+      "name": "RV Match Walnut Brown",
+      "hex": "#6B4F3A"
+    },
+    "PRE": {
+      "slug": "case-ih-red-pre",
+      "name": "Case IH Red",
+      "hex": "#B31F2B"
+    },
+    "PVE": {
+      "slug": "omaha-orange-pve",
+      "name": "Omaha Orange",
+      "hex": "#C4622D"
+    },
+    "PVY": {
+      "slug": "national-safety-yellow",
+      "name": "National Safety Yellow",
+      "hex": "#E0C23A"
+    },
+    "PRQ": {
+      "slug": "case-ih-red-prq",
+      "name": "Case IH Red",
+      "hex": "#B31F2B"
+    },
+    "PGL": {
+      "slug": "light-green",
+      "name": "Light Green",
+      "hex": "#28503A"
+    },
+    "PYF": {
+      "slug": "national-safety-yellow-pyf",
+      "name": "National Safety Yellow",
+      "hex": "#E0C23A"
+    },
+    "PBN": {
+      "slug": "new-holland-blue-pbn",
+      "name": "New Holland Blue",
+      "hex": "#234073"
+    },
+    "PYC": {
+      "slug": "school-bus-yellow",
+      "name": "School Bus Yellow",
+      "hex": "#E8C22A"
+    },
+    "PFB": {
+      "slug": "timberline-green-pearlcoat",
+      "name": "Timberline Green Pearlcoat",
+      "hex": "#AAD757"
+    },
+    "PYJ": {
+      "slug": "yellow-pyj",
+      "name": "Yellow",
+      "hex": "#E0C23A"
+    },
+    "PGQ": {
+      "slug": "olive-green-pgq",
+      "name": "Olive Green",
+      "hex": "#1E5B3A"
+    },
+    "PPQ": {
+      "slug": "limited-longhorn-pearl",
+      "name": "Limited Longhorn Pearl",
+      "hex": "#D9DDE0"
+    },
+    "GSP": {
+      "slug": "diamond-black-crystal-pearlcoat-gsp",
+      "name": "Diamond Black Crystal Pearlcoat",
+      "hex": "#0C0D0E"
+    },
+    "PSE": {
+      "slug": "billet-silver-metallic-clearcoat",
+      "name": "Billet Silver Metallic Clearcoat",
+      "hex": "#C0C2C4"
+    },
+    "PGD": {
+      "slug": "olive-green-pearlcoat-limited-edition",
+      "name": "Olive Green Pearlcoat (LIMITED EDITION)",
+      "hex": "#1E5B3A"
+    },
+    "PWS": {
+      "slug": "ivory-tri-coat-pearl-limited-edition",
+      "name": "Ivory Tri-Coat Pearl (LIMITED EDITION)",
+      "hex": "#D9DDE0"
+    },
+    "PWW": {
+      "slug": "pearl-white-limited-edition",
+      "name": "Pearl White (LIMITED EDITION)",
+      "hex": "#F2F2EE"
+    },
+    "PBS": {
+      "slug": "patriot-blue-pearl-pbs",
+      "name": "Patriot Blue Pearl",
+      "hex": "#234073"
+    },
+    "R45": {
+      "slug": "flame-red-r45",
+      "name": "Flame Red",
+      "hex": "#B31F2B"
+    },
+    "PGJ": {
+      "slug": "olive-green-pearl-pgj",
+      "name": "Olive Green Pearl",
+      "hex": "#1E5B3A"
+    },
+    "PAE": {
+      "slug": "anvil",
+      "name": "Anvil",
+      "hex": "#6F7377"
+    },
+    "PLD": {
+      "slug": "western-brown-pld",
+      "name": "Western Brown",
+      "hex": "#6B4F3A"
+    },
+    "PWT": {
+      "slug": "pearl-white-pwt",
+      "name": "Pearl White",
+      "hex": "#F2F2EE"
+    },
+    "RPF": {
+      "slug": "flame-red-rpf",
+      "name": "Flame Red",
+      "hex": "#B31F2B"
+    },
+    "PBT": {
+      "slug": "pearl-white-pbt",
+      "name": "Pearl White",
+      "hex": "#F2F2EE"
+    },
+    "PGC": {
+      "slug": "prairie-pearl-pgc",
+      "name": "Prairie Pearl",
+      "hex": "#4A865E"
+    },
+    "PNB": {
+      "slug": "new-holland-blue-pnb",
+      "name": "New Holland Blue",
+      "hex": "#234073"
+    },
+    "PY4": {
+      "slug": "school-bus-yellow-py4",
+      "name": "School Bus Yellow",
+      "hex": "#E8C22A"
+    },
+    "PPK": {
+      "slug": "patriot-blue",
+      "name": "Patriot Blue",
+      "hex": "#234073"
+    },
+    "PGX": {
+      "slug": "olive-green-pgx",
+      "name": "Olive Green",
+      "hex": "#4C4940"
+    },
+    "PTN": {
+      "slug": "rv-match-walnut-brown-ptn",
+      "name": "RV Match Walnut Brown",
+      "hex": "#6B4F3A"
+    },
+    "PXT": {
+      "slug": "rv-match-walnut-brown-metallic-pxt",
+      "name": "RV Match Walnut Brown Metallic",
+      "hex": "#2F3034"
+    },
+    "JSC": {
+      "slug": "billet-silver-metallic-psc-jsc",
+      "name": "Billet Silver Metallic",
+      "hex": "#C2C3C3"
+    },
+    "LAU": {
+      "slug": "granite-crystal-metallic-pau-lau",
+      "name": "Granite Crystal Metallic",
+      "hex": "#6F7377"
+    },
+    "KAR": {
+      "slug": "maximum-steel-metallic-par-kar",
+      "name": "Maximum Steel Metallic",
+      "hex": "#6F7377"
     }
   },
   "models": [
@@ -1884,6 +2344,329 @@
               "code": "ZSP",
               "from": 2009,
               "to": 2010
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2011,
+            "to": 2018
+          },
+          "colors": [
+            {
+              "code": "PX8",
+              "from": 2014,
+              "to": 2016
+            },
+            {
+              "code": "PW7",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "R4",
+              "from": 2014,
+              "to": 2016
+            },
+            {
+              "code": "KPM",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PAM",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PAU",
+              "from": 2014,
+              "to": 2018
+            },
+            {
+              "code": "PLB",
+              "from": 2014,
+              "to": 2015
+            },
+            {
+              "code": "PL4",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PRP",
+              "from": 2014,
+              "to": 2015
+            },
+            {
+              "code": "PBF",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PS2",
+              "from": 2015,
+              "to": 2017
+            },
+            {
+              "code": "R7",
+              "from": 2015,
+              "to": 2017
+            },
+            {
+              "code": "PSC",
+              "from": 2015,
+              "to": 2018
+            },
+            {
+              "code": "PBM",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PGZ",
+              "from": 2016,
+              "to": 2018
+            },
+            {
+              "code": "P71",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PAR",
+              "from": 2016,
+              "to": 2018
+            },
+            {
+              "code": "PBU",
+              "from": 2016,
+              "to": 2018
+            },
+            {
+              "code": "PL1",
+              "from": 2016,
+              "to": 2018
+            },
+            {
+              "code": "PGF",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PRL",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PBJ",
+              "from": 2017,
+              "to": 2018
+            },
+            {
+              "code": "PWP",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PXR",
+              "from": 2017,
+              "to": 2018
+            },
+            {
+              "code": "PWA",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "GW7",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PRV",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PWE",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "3432",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PBX",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PY3",
+              "from": 2018,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "5g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "PXJ",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PAR",
+              "from": 2019,
+              "to": 2021
+            },
+            {
+              "code": "PAU",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PSC",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PWD",
+              "from": 2019,
+              "to": 2023
+            },
+            {
+              "code": "PRV",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PPX",
+              "from": 2019,
+              "to": 2023
+            },
+            {
+              "code": "PBJ",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PR4",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PW7",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PTW",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PGN",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PGE",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PFM",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PGT",
+              "from": 2021,
+              "to": 2021
+            },
+            {
+              "code": "PFL",
+              "from": 2021,
+              "to": 2021
+            },
+            {
+              "code": "PRL",
+              "from": 2022,
+              "to": 2022
+            },
+            {
+              "code": "R7",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "PGG",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "PGZ",
+              "from": 2022,
+              "to": 2022
+            },
+            {
+              "code": "PTA",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "PWQ",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PBU",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PWB",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PRP",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PBM",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PDN",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PGF",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PAB",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PCQ",
+              "from": 2025,
+              "to": 2025
             }
           ]
         }
@@ -3244,6 +4027,469 @@
               "to": 2010
             }
           ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2011,
+            "to": 2018
+          },
+          "colors": [
+            {
+              "code": "PW7",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PX8",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PR4",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PAR",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PBU",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PAU",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PSC",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PRP",
+              "from": 2014,
+              "to": 2015
+            },
+            {
+              "code": "PUG",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PTA",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PKW",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PCL",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PLB",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PXR",
+              "from": 2015,
+              "to": 2017
+            },
+            {
+              "code": "PGZ",
+              "from": 2015,
+              "to": 2017
+            },
+            {
+              "code": "PTW",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PQW",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PRV",
+              "from": 2015,
+              "to": 2017
+            },
+            {
+              "code": "PBV",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PS2",
+              "from": 2016,
+              "to": 2018
+            },
+            {
+              "code": "PB1",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PGN",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PL1",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PWH",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "P61",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "P68",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "P69",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "P74",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "P71",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PYB",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PGT",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PGG",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PWQ",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PUW",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "AC10812",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "JSC",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "LAU",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PXJ",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PRL",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "3432",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "KAR",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PWA",
+              "from": 2018,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "5g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "PW7",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PSC",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PAU",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PXR",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PRP",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "R7",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PBM",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PBJ",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PWA",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PLR",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PRE",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PVE",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PVY",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PGF",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PAR",
+              "from": 2019,
+              "to": 2020
+            },
+            {
+              "code": "PX8",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PRV",
+              "from": 2020,
+              "to": 2025
+            },
+            {
+              "code": "PXJ",
+              "from": 2020,
+              "to": 2025
+            },
+            {
+              "code": "PR4",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PGT",
+              "from": 2020,
+              "to": 2025
+            },
+            {
+              "code": "PPX",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PFL",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PRQ",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PYB",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PGL",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PYF",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PBN",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PL4",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PYC",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PFB",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PL1",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PYJ",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "R4",
+              "from": 2022,
+              "to": 2022
+            },
+            {
+              "code": "PWD",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "PGQ",
+              "from": 2022,
+              "to": 2022
+            },
+            {
+              "code": "PPQ",
+              "from": 2022,
+              "to": 2022
+            },
+            {
+              "code": "GW7",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "GSP",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PSE",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PGD",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PWS",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PWW",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PBS",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "R45",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PGJ",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PBX",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PAE",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
         }
       ]
     },
@@ -4600,6 +5846,334 @@
               "code": "ZSP",
               "from": 2009,
               "to": 2010
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2011,
+            "to": 2018
+          },
+          "colors": [
+            {
+              "code": "PW7",
+              "from": 2014,
+              "to": 2018
+            },
+            {
+              "code": "PGZ",
+              "from": 2014,
+              "to": 2016
+            },
+            {
+              "code": "R4",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "KPM",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PRP",
+              "from": 2014,
+              "to": 2017
+            },
+            {
+              "code": "PLD",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PAU",
+              "from": 2014,
+              "to": 2018
+            },
+            {
+              "code": "PSC",
+              "from": 2014,
+              "to": 2018
+            },
+            {
+              "code": "PAR",
+              "from": 2014,
+              "to": 2018
+            },
+            {
+              "code": "PS2",
+              "from": 2014,
+              "to": 2016
+            },
+            {
+              "code": "PDM",
+              "from": 2014,
+              "to": 2014
+            },
+            {
+              "code": "PX8",
+              "from": 2014,
+              "to": 2016
+            },
+            {
+              "code": "R7",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PBU",
+              "from": 2015,
+              "to": 2018
+            },
+            {
+              "code": "PLB",
+              "from": 2015,
+              "to": 2017
+            },
+            {
+              "code": "PXR",
+              "from": 2015,
+              "to": 2018
+            },
+            {
+              "code": "PCL",
+              "from": 2015,
+              "to": 2016
+            },
+            {
+              "code": "PWA",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PL4",
+              "from": 2015,
+              "to": 2015
+            },
+            {
+              "code": "PBM",
+              "from": 2016,
+              "to": 2017
+            },
+            {
+              "code": "PRL",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "R45",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "PWT",
+              "from": 2016,
+              "to": 2016
+            },
+            {
+              "code": "AC10812",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PGQ",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "RPF",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PBT",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PGC",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "PWQ",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PR4",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PRV",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PBJ",
+              "from": 2018,
+              "to": 2018
+            },
+            {
+              "code": "PUW",
+              "from": 2018,
+              "to": 2018
+            }
+          ]
+        },
+        {
+          "name": "5g",
+          "years": {
+            "from": 2019,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "PXJ",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PAR",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PAU",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PSC",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PW7",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PR4",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PRV",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PPX",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PFL",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PX8",
+              "from": 2019,
+              "to": 2024
+            },
+            {
+              "code": "PWA",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "P61",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PNB",
+              "from": 2019,
+              "to": 2025
+            },
+            {
+              "code": "PY4",
+              "from": 2019,
+              "to": 2019
+            },
+            {
+              "code": "PBJ",
+              "from": 2020,
+              "to": 2024
+            },
+            {
+              "code": "PUW",
+              "from": 2020,
+              "to": 2020
+            },
+            {
+              "code": "PWD",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "PRP",
+              "from": 2021,
+              "to": 2021
+            },
+            {
+              "code": "R7",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "PPK",
+              "from": 2021,
+              "to": 2021
+            },
+            {
+              "code": "PGX",
+              "from": 2021,
+              "to": 2021
+            },
+            {
+              "code": "PTN",
+              "from": 2021,
+              "to": 2021
+            },
+            {
+              "code": "PBS",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "PXT",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "PGQ",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "PGT",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PWH",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "PXR",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PFM",
+              "from": 2025,
+              "to": 2025
             }
           ]
         }

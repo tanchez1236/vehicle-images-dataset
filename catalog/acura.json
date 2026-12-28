@@ -1,6 +1,24 @@
 {
   "make": "acura",
   "colors": {
+    "720": {
+      "slug": "baltic-blue-mica",
+      "name": "Baltic Blue Mica",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "753": {
+      "slug": "light-silver-metallic",
+      "name": "Light Silver Metallic",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "871": {
+      "slug": "fir-green-mica",
+      "name": "Fir Green Mica",
+      "hex": "#28503A",
+      "aliases": []
+    },
     "B588P": {
       "slug": "obsidian-blue-pearl",
       "name": "Obsidian Blue Pearl",
@@ -709,24 +727,6 @@
       "hex": "#0C0D0E",
       "aliases": []
     },
-    "720": {
-      "slug": "baltic-blue-mica",
-      "name": "Baltic Blue Mica",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "753": {
-      "slug": "light-silver-metallic",
-      "name": "Light Silver Metallic",
-      "hex": "#C2C3C3",
-      "aliases": []
-    },
-    "871": {
-      "slug": "fir-green-mica",
-      "name": "Fir Green Mica",
-      "hex": "#28503A",
-      "aliases": []
-    },
     "W101": {
       "slug": "cream-white",
       "name": "Cream White",
@@ -768,6 +768,296 @@
       "name": "Dark Cherry Pearl",
       "hex": "#6F7377",
       "aliases": []
+    },
+    "B37M": {
+      "slug": "florence-blue-metallic",
+      "name": "Florence Blue Metallic",
+      "hex": "#343E46"
+    },
+    "B578M": {
+      "slug": "blue-sky-metallic",
+      "name": "Blue Sky Metallic",
+      "hex": "#7F8DA0"
+    },
+    "NH547": {
+      "slug": "berlina-black",
+      "name": "Berlina Black",
+      "hex": "#111113"
+    },
+    "NH552M": {
+      "slug": "sebring-silver-metallic",
+      "name": "Sebring Silver Metallic",
+      "hex": "#C9CBCE"
+    },
+    "R77": {
+      "slug": "formula-red",
+      "name": "Formula Red",
+      "hex": "#8F1718"
+    },
+    "R95P": {
+      "slug": "island-coral-pearl",
+      "name": "Island Coral Pearl",
+      "hex": "#692D2D"
+    },
+    "Y84P": {
+      "slug": "indi-yellow-pearl-ii",
+      "name": "Indi Yellow Pearl II",
+      "hex": "#FDBE44"
+    },
+    "YR528M": {
+      "slug": "shoreline-mist-metallic",
+      "name": "Shoreline Mist Metallic",
+      "hex": "#6F7377"
+    },
+    "YR592M": {
+      "slug": "orangeburst-metallic",
+      "name": "Orangeburst Metallic",
+      "hex": "#C4622D"
+    },
+    "YR601P": {
+      "slug": "black-bronze-pearl",
+      "name": "Black Bronze Pearl",
+      "hex": "#34302F"
+    },
+    "B62P": {
+      "slug": "captiva-blue-pearl",
+      "name": "Captiva Blue Pearl",
+      "hex": "#385883"
+    },
+    "GY22M": {
+      "slug": "citrous-yellow-metallic",
+      "name": "Citrous Yellow Metallic",
+      "hex": "#9BA053"
+    },
+    "G70P": {
+      "slug": "brookland-green-pearl",
+      "name": "Brookland Green Pearl",
+      "hex": "#364042"
+    },
+    "NH612M": {
+      "slug": "regent-silver-metalic",
+      "name": "Regent Silver Metalic",
+      "hex": "#A3A6AD"
+    },
+    "NH704M": {
+      "slug": "super-platinum-metallic",
+      "name": "Super Platinum Metallic",
+      "hex": "#737474"
+    },
+    "PB73P-6": {
+      "slug": "midnight-purple-pearl",
+      "name": "Midnight Purple Pearl",
+      "hex": "#36353D"
+    },
+    "Y62P": {
+      "slug": "corona-gold-pearl",
+      "name": "Corona Gold Pearl",
+      "hex": "#BC9E4F"
+    },
+    "B510P": {
+      "slug": "long-beach-blue-pearl",
+      "name": "Long Beach Blue Pearl",
+      "hex": "#21457F"
+    },
+    "B66P": {
+      "slug": "monte-carlo-blue-pearl",
+      "name": "Monte Carlo Blue Pearl",
+      "hex": "#2C3A57"
+    },
+    "NH546M": {
+      "slug": "kaiser-silver-metallic",
+      "name": "Kaiser Silver Metallic",
+      "hex": "#757776"
+    },
+    "YR514P": {
+      "slug": "imola-orange-pearl",
+      "name": "Imola Orange Pearl",
+      "hex": "#B47136"
+    },
+    "G82P": {
+      "slug": "cypress-green-pearl",
+      "name": "Cypress Green Pearl",
+      "hex": "#28503A"
+    },
+    "R510": {
+      "slug": "new-formula-red",
+      "name": "New Formula Red",
+      "hex": "#8D1717"
+    },
+    "B501P": {
+      "slug": "monaco-blue-pearl",
+      "name": "Monaco Blue Pearl",
+      "hex": "#414D77"
+    },
+    "B504P": {
+      "slug": "aegean-blue-pearl",
+      "name": "Aegean Blue Pearl",
+      "hex": "#303650"
+    },
+    "B561P": {
+      "slug": "dyno-blue-pearl",
+      "name": "Dyno Blue Pearl",
+      "hex": "#254457"
+    },
+    "G96P": {
+      "slug": "hockenheim-green-pearl",
+      "name": "Hockenheim Green Pearl",
+      "hex": "#384246"
+    },
+    "GY19M": {
+      "slug": "lime-green-metallic",
+      "name": "Lime Green Metallic",
+      "hex": "#395A46"
+    },
+    "R508P": {
+      "slug": "monza-red-pearl",
+      "name": "Monza Red Pearl",
+      "hex": "#752539"
+    },
+    "R517P": {
+      "slug": "chianti-red-pearl",
+      "name": "Chianti Red Pearl",
+      "hex": "#612830"
+    },
+    "YR536P": {
+      "slug": "imola-orange-pearl-yr536p",
+      "name": "Imola Orange Pearl",
+      "hex": "#B97132"
+    },
+    "B601M": {
+      "slug": "slate-blue-grey-metallic",
+      "name": "Slate Blue Grey Metallic",
+      "hex": "#50626D"
+    },
+    "B602P": {
+      "slug": "grand-blue-pearl",
+      "name": "Grand Blue Pearl",
+      "hex": "#263A50"
+    },
+    "BG31P": {
+      "slug": "malachite-green-pearl",
+      "name": "Malachite Green Pearl",
+      "hex": "#264D55"
+    },
+    "G536M": {
+      "slug": "new-hematite-metallic",
+      "name": "New Hematite Metallic",
+      "hex": "#484845"
+    },
+    "G542P": {
+      "slug": "black-forest-pearl",
+      "name": "Black Forest Pearl",
+      "hex": "#111113"
+    },
+    "G82P-4": {
+      "slug": "cypress-green-pearl-g82p-4",
+      "name": "Cypress Green Pearl",
+      "hex": "#28503A"
+    },
+    "NH773M": {
+      "slug": "dark-pewter-metallic",
+      "name": "Dark Pewter Metallic",
+      "hex": "#3E4041"
+    },
+    "PB89P": {
+      "slug": "premium-velvet-purple-pearl",
+      "name": "Premium Velvet Purple Pearl",
+      "hex": "#332F33"
+    },
+    "R562P": {
+      "slug": "premium-pink-pearl",
+      "name": "Premium Pink Pearl",
+      "hex": "#DAAEA5"
+    },
+    "NH821M": {
+      "slug": "ruse-black-metallic",
+      "name": "Ruse Black Metallic",
+      "hex": "#111113"
+    },
+    "Y65P": {
+      "slug": "rio-yellow-pearl",
+      "name": "Rio Yellow Pearl",
+      "hex": "#FDC540"
+    },
+    "B554P": {
+      "slug": "apex-blue-pearl",
+      "name": "Apex Blue Pearl",
+      "hex": "#236295"
+    },
+    "B605P": {
+      "slug": "immersion-blue-pearl",
+      "name": "Immersion Blue Pearl",
+      "hex": "#292C69"
+    },
+    "G544M": {
+      "slug": "titanite-gray-metallic",
+      "name": "Titanite Gray Metallic",
+      "hex": "#3E4244"
+    },
+    "NH837M": {
+      "slug": "source-silver-metallic",
+      "name": "Source Silver Metallic",
+      "hex": "#9B9B9D"
+    },
+    "NH839P": {
+      "slug": "satin-streak-pearl",
+      "name": "Satin Streak Pearl",
+      "hex": "#C2C3C0"
+    },
+    "NH854": {
+      "slug": "130r-white",
+      "name": "130R White",
+      "hex": "#E9E9E7"
+    },
+    "PB73P": {
+      "slug": "midnight-purple-pearl-pb73p",
+      "name": "Midnight Purple Pearl",
+      "hex": "#36353D"
+    },
+    "R502": {
+      "slug": "vesuvio-red",
+      "name": "Vesuvio Red",
+      "hex": "#A51C26"
+    },
+    "R539P": {
+      "slug": "passion-red-pearl",
+      "name": "Passion Red Pearl",
+      "hex": "#B31F2B"
+    },
+    "R556P": {
+      "slug": "iconic-red-pearl",
+      "name": "Iconic Red Pearl",
+      "hex": "#732329"
+    },
+    "R559": {
+      "slug": "curva-red",
+      "name": "Curva Red",
+      "hex": "#A51717"
+    },
+    "YR505M": {
+      "slug": "cashmere-silver-metallic",
+      "name": "Cashmere Silver Metallic",
+      "hex": "#C2C3C3"
+    },
+    "YR593P": {
+      "slug": "new-premium-bronze-pearl",
+      "name": "New Premium Bronze Pearl",
+      "hex": "#4D4B4C"
+    },
+    "YR647P": {
+      "slug": "thermal-orange-pearl",
+      "name": "Thermal Orange Pearl",
+      "hex": "#DD6623"
+    },
+    "NH919M": {
+      "slug": "carbon-matte-gun-metallic",
+      "name": "Carbon Matte Gun Metallic",
+      "hex": "#545A60"
+    },
+    "NH932M": {
+      "slug": "solar-silver-metallic",
+      "name": "Solar Silver Metallic",
+      "hex": "#B7BBBF"
     }
   },
   "models": [
@@ -3517,6 +3807,570 @@
               "code": "R529P",
               "from": 2010,
               "to": 2013
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nsx",
+      "display_name": "Nsx",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Nsx"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1991,
+            "to": 2005
+          },
+          "colors": [
+            {
+              "code": "B37M",
+              "from": 1991,
+              "to": 2003
+            },
+            {
+              "code": "B578M",
+              "from": 1991,
+              "to": 2002
+            },
+            {
+              "code": "B96P",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "NH547",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "NH552M",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "NH630M",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "NH797M",
+              "from": 1991,
+              "to": 2003
+            },
+            {
+              "code": "R77",
+              "from": 1991,
+              "to": 1999
+            },
+            {
+              "code": "R81",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "R95P",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "Y52P",
+              "from": 1991,
+              "to": 2003
+            },
+            {
+              "code": "Y84P",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "YR525M",
+              "from": 1991,
+              "to": 2005
+            },
+            {
+              "code": "YR528M",
+              "from": 1991,
+              "to": 2004
+            },
+            {
+              "code": "YR592M",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "YR598P",
+              "from": 1991,
+              "to": 2003
+            },
+            {
+              "code": "YR601P",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "B62P",
+              "from": 1992,
+              "to": 2005
+            },
+            {
+              "code": "GY22M",
+              "from": 1992,
+              "to": 2005
+            },
+            {
+              "code": "NH565",
+              "from": 1992,
+              "to": 2005
+            },
+            {
+              "code": "NH603P",
+              "from": 1992,
+              "to": 2005
+            },
+            {
+              "code": "G70P",
+              "from": 1993,
+              "to": 1995
+            },
+            {
+              "code": "NH612M",
+              "from": 1994,
+              "to": 2002
+            },
+            {
+              "code": "NH704M",
+              "from": 1995,
+              "to": 2002
+            },
+            {
+              "code": "PB73P-6",
+              "from": 1995,
+              "to": 1996
+            },
+            {
+              "code": "Y62P",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "B510P",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "B593M",
+              "from": 1997,
+              "to": 2003
+            },
+            {
+              "code": "B66P",
+              "from": 1997,
+              "to": 1999
+            },
+            {
+              "code": "NH546M",
+              "from": 1997,
+              "to": 1999
+            },
+            {
+              "code": "NH830M",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "R504P",
+              "from": 1997,
+              "to": 2005
+            },
+            {
+              "code": "YR514P",
+              "from": 1997,
+              "to": 2003
+            },
+            {
+              "code": "G82P",
+              "from": 1998,
+              "to": 2002
+            },
+            {
+              "code": "YR578M",
+              "from": 1998,
+              "to": 2003
+            },
+            {
+              "code": "R510",
+              "from": 1999,
+              "to": 2005
+            },
+            {
+              "code": "YR537P",
+              "from": 1999,
+              "to": 2005
+            },
+            {
+              "code": "B501P",
+              "from": 2000,
+              "to": 2001
+            },
+            {
+              "code": "B504P",
+              "from": 2000,
+              "to": 2005
+            },
+            {
+              "code": "YR524M",
+              "from": 2000,
+              "to": 2005
+            },
+            {
+              "code": "YR576M",
+              "from": 2000,
+              "to": 2005
+            },
+            {
+              "code": "B520P",
+              "from": 2002,
+              "to": 2005
+            },
+            {
+              "code": "B561P",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "G96P",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "GY19M",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "NH658P",
+              "from": 2002,
+              "to": 2005
+            },
+            {
+              "code": "R508P",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "R517P",
+              "from": 2002,
+              "to": 2002
+            },
+            {
+              "code": "YR536P",
+              "from": 2002,
+              "to": 2005
+            },
+            {
+              "code": "B601M",
+              "from": 2003,
+              "to": 2005
+            },
+            {
+              "code": "B602P",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "BG31P",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "G536M",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "G542P",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "G82P-4",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "NH773M",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "PB89P",
+              "from": 2003,
+              "to": 2005
+            },
+            {
+              "code": "R562P",
+              "from": 2003,
+              "to": 2005
+            },
+            {
+              "code": "NH821M",
+              "from": 2004,
+              "to": 2005
+            },
+            {
+              "code": "Y65P",
+              "from": 2004,
+              "to": 2005
+            },
+            {
+              "code": "NH700M",
+              "from": 2005,
+              "to": 2005
+            },
+            {
+              "code": "YR545M",
+              "from": 2005,
+              "to": 2005
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 2017,
+            "to": 2022
+          },
+          "colors": [
+            {
+              "code": "B510P",
+              "from": 2017,
+              "to": 2019
+            },
+            {
+              "code": "B553P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "B554P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "B561P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "B593M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "B605P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "G542P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "G544M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH547",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH603P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH700M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH730",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "NH731P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH797M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH821M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH830M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH837M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH839P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "NH854",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "PB73P",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "R502",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "R539P",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "R556P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "R559",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "R77",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "R81",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "YR505M",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "YR525M",
+              "from": 2017,
+              "to": 2019
+            },
+            {
+              "code": "YR545M",
+              "from": 2017,
+              "to": 2018
+            },
+            {
+              "code": "YR578M",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "YR593P",
+              "from": 2017,
+              "to": 2020
+            },
+            {
+              "code": "YR601P",
+              "from": 2017,
+              "to": 2022
+            },
+            {
+              "code": "YR647P",
+              "from": 2019,
+              "to": 2022
+            },
+            {
+              "code": "NH919M",
+              "from": 2020,
+              "to": 2022
+            },
+            {
+              "code": "Y84P",
+              "from": 2020,
+              "to": 2022
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "adx",
+      "display_name": "Adx",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Adx"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "NH731P",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "NH912P",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "B593M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "R81",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "NH932M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "NH883P",
+              "from": 2025,
+              "to": 2026
             }
           ]
         }

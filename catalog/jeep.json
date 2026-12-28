@@ -1,6 +1,29 @@
 {
   "make": "jeep",
   "colors": {
+    "296": {
+      "slug": "alpine-white",
+      "name": "Alpine White",
+      "hex": "#F2F2EE",
+      "aliases": []
+    },
+    "348": {
+      "slug": "glacier-metallic",
+      "name": "Glacier Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "366": {
+      "slug": "slash-gold-metallic",
+      "name": "Slash Gold Metallic",
+      "hex": "#6F7377",
+      "aliases": []
+    },
+    "554": {
+      "slug": "sun-yellow-metallic",
+      "name": "Sun Yellow Metallic",
+      "hex": "#A37217"
+    },
     "470C": {
       "slug": "bikini-metallic",
       "name": "Bikini Metallic",
@@ -245,18 +268,6 @@
       "slug": "white",
       "name": "White",
       "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "296": {
-      "slug": "alpine-white",
-      "name": "Alpine White",
-      "hex": "#F2F2EE",
-      "aliases": []
-    },
-    "348": {
-      "slug": "glacier-metallic",
-      "name": "Glacier Metallic",
-      "hex": "#6F7377",
       "aliases": []
     },
     "5CJ": {
@@ -691,11 +702,40 @@
       "hex": "#C4622D",
       "aliases": []
     },
-    "366": {
-      "slug": "slash-gold-metallic",
-      "name": "Slash Gold Metallic",
-      "hex": "#6F7377",
-      "aliases": []
+    "KR1": {
+      "slug": "red",
+      "name": "Red",
+      "hex": "#A51C26"
+    },
+    "636C": {
+      "slug": "stone-grey-metallic",
+      "name": "Stone Grey Metallic",
+      "hex": "#5E6264"
+    },
+    "959B": {
+      "slug": "ceramic-azure-metallic",
+      "name": "Ceramic Azure Metallic",
+      "hex": "#65908E"
+    },
+    "PNB": {
+      "slug": "grey-evoluzione-metallic",
+      "name": "Grey Evoluzione Metallic",
+      "hex": "#616568"
+    },
+    "AJ5": {
+      "slug": "41",
+      "name": "'41",
+      "hex": "#4F4837"
+    },
+    "KL4": {
+      "slug": "header-orange",
+      "name": "Header Orange",
+      "hex": "#C4622D"
+    },
+    "PR6": {
+      "slug": "red-hot-pearlcoat",
+      "name": "Red Hot Pearlcoat",
+      "hex": "#B31F2B"
     }
   },
   "models": [
@@ -3542,6 +3582,181 @@
             {
               "code": "XRV",
               "from": 2022,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "avenger",
+      "display_name": "Avenger",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Avenger"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "268A",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "RXN",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "X13",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KR1",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "554",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "636C",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "959B",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "PNB",
+              "from": 2023,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recon",
+      "display_name": "Recon",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Recon"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "PGE",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "AY110GW7",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "KXJ",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PBJ",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WAS",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "ZR6",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "PSE",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "AJ5",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "KL4",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wagoneer-s",
+      "display_name": "Wagoneer S",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Wagoneer S"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "AY110GW7",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "WAS",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "PPS",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "PR6",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "PSE",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "KXJ",
+              "from": 2024,
               "to": 2026
             }
           ]

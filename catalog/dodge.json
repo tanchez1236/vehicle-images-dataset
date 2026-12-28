@@ -1,11 +1,101 @@
 {
   "make": "dodge",
   "colors": {
+    "103": {
+      "slug": "black-gray",
+      "name": "Black Gray",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "154": {
+      "slug": "carbon-black-metallic",
+      "name": "Carbon Black Metallic",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "212": {
+      "slug": "broom-yellow",
+      "name": "Broom Yellow",
+      "hex": "#E0C23A",
+      "aliases": []
+    },
+    "224": {
+      "slug": "graphite-gray",
+      "name": "Graphite Gray",
+      "hex": "#5E6264",
+      "aliases": []
+    },
     "414": {
       "slug": "high-octane-red-pearl",
       "name": "High Octane Red Pearl",
       "hex": "#B31F2B",
       "aliases": []
+    },
+    "464": {
+      "slug": "orchid-green",
+      "name": "Orchid Green",
+      "hex": "#28503A",
+      "aliases": []
+    },
+    "598": {
+      "slug": "ochre-metallic",
+      "name": "Ochre Metallic",
+      "hex": "#9E7B35"
+    },
+    "601": {
+      "slug": "black-601",
+      "name": "Black",
+      "hex": "#0C0D0E",
+      "aliases": []
+    },
+    "708": {
+      "slug": "silver-gray",
+      "name": "Silver Gray",
+      "hex": "#C2C3C3",
+      "aliases": []
+    },
+    "830": {
+      "slug": "aqua-green",
+      "name": "Aqua Green",
+      "hex": "#3E9E9E"
+    },
+    "957": {
+      "slug": "vanda-blue",
+      "name": "Vanda Blue",
+      "hex": "#234073"
+    },
+    "3432": {
+      "slug": "flame-red-3432",
+      "name": "Flame Red",
+      "hex": "#B31F2B"
+    },
+    "3534": {
+      "slug": "flame-red-3534",
+      "name": "Flame Red",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3548": {
+      "slug": "amber-red-metallic",
+      "name": "Amber Red Metallic",
+      "hex": "#B31F2B",
+      "aliases": []
+    },
+    "3603": {
+      "slug": "flame-red-3603",
+      "name": "Flame Red",
+      "hex": "#B31F2B"
+    },
+    "5389": {
+      "slug": "steel-blue",
+      "name": "Steel Blue",
+      "hex": "#234073",
+      "aliases": []
+    },
+    "9081": {
+      "slug": "bright-platinum-metallic",
+      "name": "Bright Platinum Metallic",
+      "hex": "#8B8985"
     },
     "503B": {
       "slug": "ceramic-gray",
@@ -491,66 +581,6 @@
       "slug": "atlantic-blue-pearl",
       "name": "Atlantic Blue Pearl",
       "hex": "#234073",
-      "aliases": []
-    },
-    "103": {
-      "slug": "black-gray",
-      "name": "Black Gray",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "154": {
-      "slug": "carbon-black-metallic",
-      "name": "Carbon Black Metallic",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "212": {
-      "slug": "broom-yellow",
-      "name": "Broom Yellow",
-      "hex": "#E0C23A",
-      "aliases": []
-    },
-    "224": {
-      "slug": "graphite-gray",
-      "name": "Graphite Gray",
-      "hex": "#5E6264",
-      "aliases": []
-    },
-    "3534": {
-      "slug": "flame-red-3534",
-      "name": "Flame Red",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "3548": {
-      "slug": "amber-red-metallic",
-      "name": "Amber Red Metallic",
-      "hex": "#B31F2B",
-      "aliases": []
-    },
-    "464": {
-      "slug": "orchid-green",
-      "name": "Orchid Green",
-      "hex": "#28503A",
-      "aliases": []
-    },
-    "5389": {
-      "slug": "steel-blue",
-      "name": "Steel Blue",
-      "hex": "#234073",
-      "aliases": []
-    },
-    "601": {
-      "slug": "black-601",
-      "name": "Black",
-      "hex": "#0C0D0E",
-      "aliases": []
-    },
-    "708": {
-      "slug": "silver-gray",
-      "name": "Silver Gray",
-      "hex": "#C2C3C3",
       "aliases": []
     },
     "AJC": {
@@ -1188,6 +1218,526 @@
       "name": "Nightwatch Blue",
       "hex": "#234073",
       "aliases": []
+    },
+    "PAH": {
+      "slug": "q-ball",
+      "name": "Q Ball",
+      "hex": "#DCE1E2"
+    },
+    "332A": {
+      "slug": "blue-steele",
+      "name": "Blue Steele",
+      "hex": "#374149"
+    },
+    "756A": {
+      "slug": "arienzo-blue-pearl",
+      "name": "Arienzo Blue Pearl",
+      "hex": "#234073"
+    },
+    "C7": {
+      "slug": "twilight-blue-metallic",
+      "name": "Twilight Blue Metallic",
+      "hex": "#23406B"
+    },
+    "PA1": {
+      "slug": "radiant-silver-metallic",
+      "name": "Radiant Silver Metallic",
+      "hex": "#DAD9DE"
+    },
+    "DB1": {
+      "slug": "ice-blue-metallic",
+      "name": "Ice Blue Metallic",
+      "hex": "#234073"
+    },
+    "FM9": {
+      "slug": "black-cherry-pearl",
+      "name": "Black Cherry Pearl",
+      "hex": "#3B3032"
+    },
+    "FS8": {
+      "slug": "charcoal-metallic-fs8",
+      "name": "Charcoal Metallic",
+      "hex": "#6F7377"
+    },
+    "PK4": {
+      "slug": "medium-suede-metallic",
+      "name": "Medium Suede Metallic",
+      "hex": "#83715A"
+    },
+    "PK9": {
+      "slug": "dark-suede-metallic",
+      "name": "Dark Suede Metallic",
+      "hex": "#615349"
+    },
+    "AY97GM4": {
+      "slug": "claret-red-metallic",
+      "name": "Claret Red Metallic",
+      "hex": "#B31F2B"
+    },
+    "AY96HD1": {
+      "slug": "platinum-silver-metallic",
+      "name": "Platinum Silver Metallic",
+      "hex": "#B7BBBF"
+    },
+    "PD8": {
+      "slug": "dark-quartz-gray-metallic",
+      "name": "Dark Quartz Gray Metallic",
+      "hex": "#616061"
+    },
+    "JG5": {
+      "slug": "hunter-green-metallic",
+      "name": "Hunter Green Metallic",
+      "hex": "#395A46"
+    },
+    "KTA": {
+      "slug": "sfr-brownstn-glw-metallic",
+      "name": "Sfr Brownstn Glw Metallic",
+      "hex": "#66615D"
+    },
+    "KV4": {
+      "slug": "light-champagne-metallic",
+      "name": "Light Champagne Metallic",
+      "hex": "#B2A79C"
+    },
+    "AY96HC1": {
+      "slug": "diamond-blue-metallic",
+      "name": "Diamond Blue Metallic",
+      "hex": "#A6B1B9"
+    },
+    "AY97MC9": {
+      "slug": "jewel-blue-pearl-metallic",
+      "name": "Jewel Blue Pearl Metallic",
+      "hex": "#333946"
+    },
+    "PFA": {
+      "slug": "driftwood-satin-metallic",
+      "name": "Driftwood Satin Metallic",
+      "hex": "#A4A5A3"
+    },
+    "AY97PGF": {
+      "slug": "emerald-green-metallic",
+      "name": "Emerald Green Metallic",
+      "hex": "#28503A"
+    },
+    "AY97LP5": {
+      "slug": "teal-metallic",
+      "name": "Teal Metallic",
+      "hex": "#6F7377"
+    },
+    "PBC": {
+      "slug": "light-blue-satin-metallic",
+      "name": "Light Blue Satin Metallic",
+      "hex": "#818EA5"
+    },
+    "PMB": {
+      "slug": "wildberry-metallic",
+      "name": "Wildberry Metallic",
+      "hex": "#433133"
+    },
+    "AY112PC5": {
+      "slug": "light-iris-metallic",
+      "name": "Light Iris Metallic",
+      "hex": "#72747C"
+    },
+    "PRE": {
+      "slug": "strawberry-metallic",
+      "name": "Strawberry Metallic",
+      "hex": "#6C272A"
+    },
+    "FK": {
+      "slug": "driftwood-satin-metallic-fk",
+      "name": "Driftwood Satin Metallic",
+      "hex": "#AAA8A4"
+    },
+    "LP5": {
+      "slug": "teal-metallic-lp5",
+      "name": "Teal Metallic",
+      "hex": "#6F7377"
+    },
+    "PRF": {
+      "slug": "metallic-red",
+      "name": "Metallic Red",
+      "hex": "#7F2B39"
+    },
+    "LSK": {
+      "slug": "dark-quartz-metallic",
+      "name": "Dark Quartz Metallic",
+      "hex": "#5F6369"
+    },
+    "RBK": {
+      "slug": "medium-blue-metallic-rbk",
+      "name": "Medium Blue Metallic",
+      "hex": "#234073"
+    },
+    "AY112RCW": {
+      "slug": "dark-iris-pearl",
+      "name": "Dark Iris Pearl",
+      "hex": "#434146"
+    },
+    "REG": {
+      "slug": "dark-rosewood-metallic",
+      "name": "Dark Rosewood Metallic",
+      "hex": "#6F7377"
+    },
+    "DT9307": {
+      "slug": "deep-hunter-green-pearl",
+      "name": "Deep Hunter Green Pearl",
+      "hex": "#28503A"
+    },
+    "RH2": {
+      "slug": "candyapple-red-metallic-rh2",
+      "name": "Candyapple Red Metallic",
+      "hex": "#B31F2B"
+    },
+    "AY112RJM": {
+      "slug": "light-silverfern-metallic",
+      "name": "Light Silverfern Metallic",
+      "hex": "#A0A09A"
+    },
+    "AY113SPJ": {
+      "slug": "island-teal-metallic",
+      "name": "Island Teal Metallic",
+      "hex": "#4E7883"
+    },
+    "PYL": {
+      "slug": "light-gold-metallic",
+      "name": "Light Gold Metallic",
+      "hex": "#C6B08A"
+    },
+    "HS5": {
+      "slug": "dark-neutral-gray-matte-low-gloss",
+      "name": "Dark Neutral Gray Matte - Low Gloss",
+      "hex": "#39393B"
+    },
+    "AY110SCP": {
+      "slug": "pale-iris",
+      "name": "Pale Iris",
+      "hex": "#64758E"
+    },
+    "AY112REG": {
+      "slug": "dark-rosewood-metallic-ay112reg",
+      "name": "Dark Rosewood Metallic",
+      "hex": "#6F7377"
+    },
+    "AY126SWP": {
+      "slug": "golden-white-pearl",
+      "name": "Golden White Pearl",
+      "hex": "#DDE0DD"
+    },
+    "PM327SPN": {
+      "slug": "dark-teal-matte-low-gloss",
+      "name": "Dark Teal Matte - Low Gloss",
+      "hex": "#222C30"
+    },
+    "TCN": {
+      "slug": "deep-amethyst-pearl",
+      "name": "Deep Amethyst Pearl",
+      "hex": "#32333D"
+    },
+    "PGF": {
+      "slug": "emerald-green-metallic-pgf",
+      "name": "Emerald Green Metallic",
+      "hex": "#28503A"
+    },
+    "TTK": {
+      "slug": "taupe-frost-metallic",
+      "name": "Taupe Frost Metallic",
+      "hex": "#53514D"
+    },
+    "VMT": {
+      "slug": "deep-cranberry-pearl",
+      "name": "Deep Cranberry Pearl",
+      "hex": "#492F38"
+    },
+    "VAW": {
+      "slug": "dark-slate-pearl",
+      "name": "Dark Slate Pearl",
+      "hex": "#38393C"
+    },
+    "AY112VGT": {
+      "slug": "alpine-green-pearl",
+      "name": "Alpine Green Pearl",
+      "hex": "#637A6D"
+    },
+    "VTE": {
+      "slug": "champagne-pearl",
+      "name": "Champagne Pearl",
+      "hex": "#6F7377"
+    },
+    "PE5": {
+      "slug": "salsa-red-pearl",
+      "name": "Salsa Red Pearl",
+      "hex": "#81372D"
+    },
+    "WG2": {
+      "slug": "light-cypress-green-metallic",
+      "name": "Light Cypress Green Metallic",
+      "hex": "#A5A7A0"
+    },
+    "T45": {
+      "slug": "shark-blue-pearl",
+      "name": "Shark Blue Pearl",
+      "hex": "#59686A"
+    },
+    "PQW": {
+      "slug": "aquamarine-metallic",
+      "name": "Aquamarine Metallic",
+      "hex": "#6F7377"
+    },
+    "AY111XGR": {
+      "slug": "shale-green-metallic",
+      "name": "Shale Green Metallic",
+      "hex": "#424B4A"
+    },
+    "AY113YB2": {
+      "slug": "sterling-blue-pearl",
+      "name": "Sterling Blue Pearl",
+      "hex": "#A0ABAB"
+    },
+    "AJ6": {
+      "slug": "onyx-green-matte-low-gloss",
+      "name": "Onyx Green Matte - Low Gloss",
+      "hex": "#28503A"
+    },
+    "ARX": {
+      "slug": "dark-garnet-red-matte-low-gloss",
+      "name": "Dark Garnet Red Matte - Low Gloss",
+      "hex": "#B31F2B"
+    },
+    "PPV": {
+      "slug": "light-seamist-pearl",
+      "name": "Light Seamist Pearl",
+      "hex": "#7A8682"
+    },
+    "ABV": {
+      "slug": "dark-blue-matte-low-gloss",
+      "name": "Dark Blue Matte - Low Gloss",
+      "hex": "#234073"
+    },
+    "BR8": {
+      "slug": "deep-molten-red-pearl",
+      "name": "Deep Molten Red Pearl",
+      "hex": "#B31F2B"
+    },
+    "EBD": {
+      "slug": "marathon-blue-pearl",
+      "name": "Marathon Blue Pearl",
+      "hex": "#415D84"
+    },
+    "PVJ": {
+      "slug": "deep-coral-red-crystal-pearl",
+      "name": "Deep Coral Red Crystal Pearl",
+      "hex": "#573331"
+    },
+    "JB2": {
+      "slug": "light-spectrum-blue-metallic",
+      "name": "Light Spectrum Blue Metallic",
+      "hex": "#6088A5"
+    },
+    "KBD": {
+      "slug": "blue-satin-glow-metallic",
+      "name": "Blue Satin Glow Metallic",
+      "hex": "#6E809D"
+    },
+    "KC3": {
+      "slug": "banzai-blue-metallic",
+      "name": "Banzai Blue Metallic",
+      "hex": "#255F84"
+    },
+    "PBF": {
+      "slug": "medium-water-blue-satin-glow-m",
+      "name": "Medium Water Blue Satin Glow M",
+      "hex": "#465262"
+    },
+    "PM3": {
+      "slug": "raspberry-red-metallic",
+      "name": "Raspberry Red Metallic",
+      "hex": "#742E40"
+    },
+    "AY96KQ2": {
+      "slug": "glamour-turqu-metallic",
+      "name": "Glamour Turqu Metallic",
+      "hex": "#286F7C"
+    },
+    "AY103KBD": {
+      "slug": "blue-satin-glow-metallic-ay103kbd",
+      "name": "Blue Satin Glow Metallic",
+      "hex": "#6E809D"
+    },
+    "PDA": {
+      "slug": "silver-quartz-metallic",
+      "name": "Silver Quartz Metallic",
+      "hex": "#B4B5AF"
+    },
+    "AY97LQE": {
+      "slug": "aqua-metallic",
+      "name": "Aqua Metallic",
+      "hex": "#3E9E9E"
+    },
+    "AY97HM7": {
+      "slug": "dusty-rose-metallic",
+      "name": "Dusty Rose Metallic",
+      "hex": "#563C40"
+    },
+    "PM7": {
+      "slug": "dusty-rose-metallic-pm7",
+      "name": "Dusty Rose Metallic",
+      "hex": "#563C40"
+    },
+    "DT7991": {
+      "slug": "emerald-green-metallic-dt7991",
+      "name": "Emerald Green Metallic",
+      "hex": "#28503A"
+    },
+    "PME": {
+      "slug": "wildberry-metallic-pme",
+      "name": "Wildberry Metallic",
+      "hex": "#422F2F"
+    },
+    "LQE": {
+      "slug": "aqua-metallic-lqe",
+      "name": "Aqua Metallic",
+      "hex": "#3E9E9E"
+    },
+    "KS7": {
+      "slug": "dark-silver-metallic",
+      "name": "Dark Silver Metallic",
+      "hex": "#A9ACAF"
+    },
+    "PB5": {
+      "slug": "medium-blue-gray-metallic",
+      "name": "Medium Blue-Gray Metallic",
+      "hex": "#4A535B"
+    },
+    "AY97LG6": {
+      "slug": "beryl-green-metallic",
+      "name": "Beryl Green Metallic",
+      "hex": "#415C62"
+    },
+    "PD2": {
+      "slug": "medium-quartz-metallic",
+      "name": "Medium Quartz Metallic",
+      "hex": "#7A7A7C"
+    },
+    "X63": {
+      "slug": "black-x63",
+      "name": "Black",
+      "hex": "#0C0D0E"
+    },
+    "AC10925": {
+      "slug": "covert-red-pearl",
+      "name": "Covert Red Pearl",
+      "hex": "#572830"
+    },
+    "AC10938": {
+      "slug": "fire-storm",
+      "name": "Fire Storm",
+      "hex": "#AD1617"
+    },
+    "S22": {
+      "slug": "sandstorm-metallic",
+      "name": "Sandstorm Metallic",
+      "hex": "#B7B3A8"
+    },
+    "AC10872": {
+      "slug": "strata-blue-metallic",
+      "name": "Strata Blue Metallic",
+      "hex": "#29717C"
+    },
+    "AC10887": {
+      "slug": "mystic-blue-metallic",
+      "name": "Mystic Blue Metallic",
+      "hex": "#234073"
+    },
+    "AC10875": {
+      "slug": "pearl-white",
+      "name": "Pearl White",
+      "hex": "#F2F2EE"
+    },
+    "AC10984": {
+      "slug": "emerald-green-metallic-ac10984",
+      "name": "Emerald Green Metallic",
+      "hex": "#28503A"
+    },
+    "AC10960": {
+      "slug": "peacock-green",
+      "name": "Peacock Green",
+      "hex": "#184B4B"
+    },
+    "H28": {
+      "slug": "dark-silver-metallic-h28",
+      "name": "Dark Silver Metallic",
+      "hex": "#A9ACAF"
+    },
+    "R71": {
+      "slug": "fire-storm-r71",
+      "name": "Fire Storm",
+      "hex": "#AC1617"
+    },
+    "PMW": {
+      "slug": "grayish-white-pearl",
+      "name": "Grayish White Pearl",
+      "hex": "#C5C7C7"
+    },
+    "W32": {
+      "slug": "brilliant-white",
+      "name": "Brilliant White",
+      "hex": "#F2F2EE"
+    },
+    "Y99": {
+      "slug": "champagne-yellow-pearl",
+      "name": "Champagne Yellow Pearl",
+      "hex": "#E6E0AA"
+    },
+    "AC11126": {
+      "slug": "silver-metallic",
+      "name": "Silver Metallic",
+      "hex": "#C2C3C3"
+    },
+    "PRG": {
+      "slug": "kutani-red-pearl",
+      "name": "Kutani Red Pearl",
+      "hex": "#59272F"
+    },
+    "PX2": {
+      "slug": "lamp-black",
+      "name": "Lamp Black",
+      "hex": "#1C1C1C"
+    },
+    "AC11179": {
+      "slug": "selva-olive-pearl",
+      "name": "Selva Olive Pearl",
+      "hex": "#3D3F3A"
+    },
+    "AC11182": {
+      "slug": "orchid-pearl",
+      "name": "Orchid Pearl",
+      "hex": "#9A9A9A"
+    },
+    "PE2": {
+      "slug": "light-rosewood-metallic",
+      "name": "Light Rosewood Metallic",
+      "hex": "#B2A6A0"
+    },
+    "AY96HA2": {
+      "slug": "sterling-silver-metallic",
+      "name": "Sterling Silver Metallic",
+      "hex": "#C2C3C3"
+    },
+    "PE4": {
+      "slug": "colorado-red",
+      "name": "Colorado Red",
+      "hex": "#B31F2B"
+    },
+    "PAM": {
+      "slug": "velvet-red",
+      "name": "Velvet Red",
+      "hex": "#B31F2B"
+    },
+    "PAF": {
+      "slug": "hibiscus-red",
+      "name": "Hibiscus Red",
+      "hex": "#B31F2B"
     }
   },
   "models": [
@@ -5659,6 +6209,1678 @@
               "code": "X13",
               "from": 2007,
               "to": 2011
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hornet",
+      "display_name": "Hornet",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Hornet"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "503B",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "414",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "X13",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "AC10812",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "AY112KBX",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "PSE",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "PAH",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "332A",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "PA5",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "598",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "601",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "756A",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "WAS",
+              "from": 2023,
+              "to": 2025
+            },
+            {
+              "code": "KL4",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "PPS",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "MGJ",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "ZR6",
+              "from": 2024,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "caravan",
+      "display_name": "Caravan",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Caravan"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 1990
+          },
+          "colors": [
+            {
+              "code": "C7",
+              "from": 1986,
+              "to": 1990
+            },
+            {
+              "code": "PA1",
+              "from": 1987,
+              "to": 1988
+            },
+            {
+              "code": "DB1",
+              "from": 1987,
+              "to": 1988
+            },
+            {
+              "code": "X13",
+              "from": 1987,
+              "to": 1988
+            },
+            {
+              "code": "FM9",
+              "from": 1988,
+              "to": 1990
+            },
+            {
+              "code": "FS8",
+              "from": 1988,
+              "to": 1988
+            },
+            {
+              "code": "PK4",
+              "from": 1988,
+              "to": 1988
+            },
+            {
+              "code": "PK9",
+              "from": 1988,
+              "to": 1988
+            },
+            {
+              "code": "AY97GM4",
+              "from": 1988,
+              "to": 1988
+            },
+            {
+              "code": "AC10812",
+              "from": 1988,
+              "to": 1988
+            }
+          ]
+        },
+        {
+          "name": "2g",
+          "years": {
+            "from": 1991,
+            "to": 1995
+          },
+          "colors": [
+            {
+              "code": "C7",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "X13",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "FM9",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "AY97GM4",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AC10812",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AY96HD1",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "PD8",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "JG5",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AY95KRB",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "KTA",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "KV4",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "AY96HC1",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "AY97MC9",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "PFA",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "AY97PGF",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "AY97LP5",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "PBC",
+              "from": 1993,
+              "to": 1995
+            },
+            {
+              "code": "PMB",
+              "from": 1993,
+              "to": 1995
+            },
+            {
+              "code": "AY95PR4",
+              "from": 1993,
+              "to": 1995
+            },
+            {
+              "code": "AY112PC5",
+              "from": 1994,
+              "to": 1995
+            },
+            {
+              "code": "PRE",
+              "from": 1994,
+              "to": 1995
+            },
+            {
+              "code": "FK",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "LP5",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "PRF",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "LSK",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "RBK",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "AY112RCW",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "REG",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "DT9307",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "RH2",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "AY112RJM",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "AY113SPJ",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "PYL",
+              "from": 1995,
+              "to": 1995
+            }
+          ]
+        },
+        {
+          "name": "3g",
+          "years": {
+            "from": 1996,
+            "to": 2000
+          },
+          "colors": [
+            {
+              "code": "X13",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "FK",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "AY97GM4",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "AC10812",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "HS5",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "AY95KRB",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "PRF",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "AY97MC9",
+              "from": 1996,
+              "to": 1997
+            },
+            {
+              "code": "PFA",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "PMB",
+              "from": 1996,
+              "to": 1997
+            },
+            {
+              "code": "RBK",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "AY112PC5",
+              "from": 1996,
+              "to": 1999
+            },
+            {
+              "code": "AY110SCP",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "AY112RCW",
+              "from": 1996,
+              "to": 1998
+            },
+            {
+              "code": "AY112REG",
+              "from": 1996,
+              "to": 1997
+            },
+            {
+              "code": "DT9307",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "RH2",
+              "from": 1996,
+              "to": 1999
+            },
+            {
+              "code": "AY112RJM",
+              "from": 1996,
+              "to": 1997
+            },
+            {
+              "code": "AY113SPJ",
+              "from": 1996,
+              "to": 1999
+            },
+            {
+              "code": "AY95PR4",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "PRE",
+              "from": 1996,
+              "to": 1998
+            },
+            {
+              "code": "AY95SW1",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "AY126SWP",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "PYL",
+              "from": 1996,
+              "to": 1997
+            },
+            {
+              "code": "PM327SPN",
+              "from": 1996,
+              "to": 2000
+            },
+            {
+              "code": "TCN",
+              "from": 1997,
+              "to": 2000
+            },
+            {
+              "code": "PGF",
+              "from": 1997,
+              "to": 1999
+            },
+            {
+              "code": "TTK",
+              "from": 1997,
+              "to": 2000
+            },
+            {
+              "code": "VMT",
+              "from": 1998,
+              "to": 2000
+            },
+            {
+              "code": "VAW",
+              "from": 1998,
+              "to": 2000
+            },
+            {
+              "code": "AY112VGT",
+              "from": 1998,
+              "to": 1999
+            },
+            {
+              "code": "VTE",
+              "from": 1998,
+              "to": 2000
+            },
+            {
+              "code": "MS2",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "WB7",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "PBT",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "PE5",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "AY120WEL",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "WG2",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "T45",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "PQW",
+              "from": 1999,
+              "to": 2000
+            },
+            {
+              "code": "XBQ",
+              "from": 2000,
+              "to": 2000
+            },
+            {
+              "code": "AY111XGR",
+              "from": 2000,
+              "to": 2000
+            },
+            {
+              "code": "XRV",
+              "from": 2000,
+              "to": 2000
+            }
+          ]
+        },
+        {
+          "name": "4g",
+          "years": {
+            "from": 2001,
+            "to": 2007
+          },
+          "colors": [
+            {
+              "code": "9081",
+              "from": 2001,
+              "to": 2001
+            },
+            {
+              "code": "X13",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "FK",
+              "from": 2001,
+              "to": 2001
+            },
+            {
+              "code": "AC10812",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "HS5",
+              "from": 2001,
+              "to": 2002
+            },
+            {
+              "code": "AY95KRB",
+              "from": 2001,
+              "to": 2005
+            },
+            {
+              "code": "PRF",
+              "from": 2001,
+              "to": 2001
+            },
+            {
+              "code": "MS2",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "VAW",
+              "from": 2001,
+              "to": 2002
+            },
+            {
+              "code": "WB7",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "ZBJ",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "XBQ",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "PBT",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "PBW",
+              "from": 2001,
+              "to": 2005
+            },
+            {
+              "code": "PDR",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "PE5",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "AY120WEL",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "AY113YB2",
+              "from": 2001,
+              "to": 2003
+            },
+            {
+              "code": "DT9307",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "AY111XGR",
+              "from": 2001,
+              "to": 2002
+            },
+            {
+              "code": "PJR",
+              "from": 2001,
+              "to": 2004
+            },
+            {
+              "code": "AY96ZKJ",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "PQW",
+              "from": 2001,
+              "to": 2003
+            },
+            {
+              "code": "AY95PR4",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "XRV",
+              "from": 2001,
+              "to": 2004
+            },
+            {
+              "code": "VTE",
+              "from": 2001,
+              "to": 2003
+            },
+            {
+              "code": "TTK",
+              "from": 2001,
+              "to": 2001
+            },
+            {
+              "code": "AY95SW1",
+              "from": 2001,
+              "to": 2007
+            },
+            {
+              "code": "PM327SPN",
+              "from": 2001,
+              "to": 2002
+            },
+            {
+              "code": "AJ6",
+              "from": 2002,
+              "to": 2005
+            },
+            {
+              "code": "ARX",
+              "from": 2002,
+              "to": 2005
+            },
+            {
+              "code": "PPV",
+              "from": 2002,
+              "to": 2003
+            },
+            {
+              "code": "RXF",
+              "from": 2002,
+              "to": 2007
+            },
+            {
+              "code": "TAE",
+              "from": 2002,
+              "to": 2007
+            },
+            {
+              "code": "XS9",
+              "from": 2002,
+              "to": 2007
+            },
+            {
+              "code": "ZSP",
+              "from": 2002,
+              "to": 2007
+            },
+            {
+              "code": "ABE",
+              "from": 2003,
+              "to": 2003
+            },
+            {
+              "code": "ABV",
+              "from": 2003,
+              "to": 2005
+            },
+            {
+              "code": "ARH",
+              "from": 2003,
+              "to": 2007
+            },
+            {
+              "code": "AY112AXR",
+              "from": 2003,
+              "to": 2007
+            },
+            {
+              "code": "PB8",
+              "from": 2003,
+              "to": 2007
+            },
+            {
+              "code": "PA1",
+              "from": 2003,
+              "to": 2004
+            },
+            {
+              "code": "QP4",
+              "from": 2003,
+              "to": 2007
+            },
+            {
+              "code": "AY111ABE",
+              "from": 2004,
+              "to": 2006
+            },
+            {
+              "code": "BPK",
+              "from": 2004,
+              "to": 2007
+            },
+            {
+              "code": "BR8",
+              "from": 2004,
+              "to": 2005
+            },
+            {
+              "code": "PWG",
+              "from": 2004,
+              "to": 2007
+            },
+            {
+              "code": "CD7",
+              "from": 2005,
+              "to": 2007
+            },
+            {
+              "code": "CYG",
+              "from": 2005,
+              "to": 2007
+            },
+            {
+              "code": "PA4",
+              "from": 2005,
+              "to": 2007
+            },
+            {
+              "code": "ARJ",
+              "from": 2006,
+              "to": 2007
+            },
+            {
+              "code": "CB6",
+              "from": 2006,
+              "to": 2007
+            },
+            {
+              "code": "DBM",
+              "from": 2006,
+              "to": 2007
+            },
+            {
+              "code": "PV6",
+              "from": 2006,
+              "to": 2007
+            },
+            {
+              "code": "EBD",
+              "from": 2007,
+              "to": 2007
+            },
+            {
+              "code": "PBL",
+              "from": 2007,
+              "to": 2007
+            },
+            {
+              "code": "FKG",
+              "from": 2007,
+              "to": 2007
+            },
+            {
+              "code": "PVJ",
+              "from": 2007,
+              "to": 2007
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "shadow",
+      "display_name": "Shadow",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Shadow"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1987,
+            "to": 1994
+          },
+          "colors": [
+            {
+              "code": "X13",
+              "from": 1987,
+              "to": 1994
+            },
+            {
+              "code": "FM9",
+              "from": 1988,
+              "to": 1994
+            },
+            {
+              "code": "AC10812",
+              "from": 1988,
+              "to": 1994
+            },
+            {
+              "code": "AY96HD1",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "JB2",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "KBD",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "KC3",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "AY95KRB",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "KV4",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "PBF",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "PM3",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "AY96KQ2",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "AY103KBD",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "PDA",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "AY97LQE",
+              "from": 1992,
+              "to": 1994
+            },
+            {
+              "code": "PFA",
+              "from": 1992,
+              "to": 1994
+            },
+            {
+              "code": "AY97PGF",
+              "from": 1992,
+              "to": 1994
+            },
+            {
+              "code": "PMB",
+              "from": 1993,
+              "to": 1994
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spirit",
+      "display_name": "Spirit",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Spirit"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1989,
+            "to": 1995
+          },
+          "colors": [
+            {
+              "code": "AY97HM7",
+              "from": 1990,
+              "to": 1990
+            },
+            {
+              "code": "FM9",
+              "from": 1990,
+              "to": 1994
+            },
+            {
+              "code": "X13",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AY97GM4",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AC10812",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AY96HD1",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "PD8",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "AY103KBD",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "AY95KRB",
+              "from": 1991,
+              "to": 1995
+            },
+            {
+              "code": "KV4",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "PBF",
+              "from": 1991,
+              "to": 1994
+            },
+            {
+              "code": "PM7",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "PDA",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "AY97LQE",
+              "from": 1992,
+              "to": 1994
+            },
+            {
+              "code": "PFA",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "AY97PGF",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "AY97LP5",
+              "from": 1992,
+              "to": 1995
+            },
+            {
+              "code": "PBC",
+              "from": 1993,
+              "to": 1995
+            },
+            {
+              "code": "PMB",
+              "from": 1993,
+              "to": 1995
+            },
+            {
+              "code": "DT7991",
+              "from": 1994,
+              "to": 1995
+            },
+            {
+              "code": "PME",
+              "from": 1994,
+              "to": 1994
+            },
+            {
+              "code": "LQE",
+              "from": 1995,
+              "to": 1995
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dynasty",
+      "display_name": "Dynasty",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dynasty"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1988,
+            "to": 1993
+          },
+          "colors": [
+            {
+              "code": "X13",
+              "from": 1988,
+              "to": 1993
+            },
+            {
+              "code": "FM9",
+              "from": 1988,
+              "to": 1993
+            },
+            {
+              "code": "AC10812",
+              "from": 1988,
+              "to": 1993
+            },
+            {
+              "code": "AY97HM7",
+              "from": 1990,
+              "to": 1990
+            },
+            {
+              "code": "PB8",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "PD8",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "KS7",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "KV4",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "PB5",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "AY96HC1",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "PM7",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "PDA",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "AY97LG6",
+              "from": 1992,
+              "to": 1993
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "daytona",
+      "display_name": "Daytona",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Daytona"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1984,
+            "to": 1993
+          },
+          "colors": [
+            {
+              "code": "X13",
+              "from": 1987,
+              "to": 1993
+            },
+            {
+              "code": "FM9",
+              "from": 1988,
+              "to": 1993
+            },
+            {
+              "code": "AC10812",
+              "from": 1988,
+              "to": 1993
+            },
+            {
+              "code": "AY96HD1",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "PD2",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "KBD",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "KC3",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "AY95KRB",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "KV4",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "PM3",
+              "from": 1991,
+              "to": 1993
+            },
+            {
+              "code": "AY103KBD",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "PDA",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "AY97LQE",
+              "from": 1992,
+              "to": 1993
+            },
+            {
+              "code": "AY97PGF",
+              "from": 1992,
+              "to": 1993
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stealth",
+      "display_name": "Stealth",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Stealth"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1991,
+            "to": 1996
+          },
+          "colors": [
+            {
+              "code": "X63",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "AC10925",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "AC10938",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "S22",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "AC10872",
+              "from": 1991,
+              "to": 1991
+            },
+            {
+              "code": "AC10887",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "AC10875",
+              "from": 1991,
+              "to": 1996
+            },
+            {
+              "code": "AC10984",
+              "from": 1992,
+              "to": 1996
+            },
+            {
+              "code": "AC10960",
+              "from": 1993,
+              "to": 1994
+            },
+            {
+              "code": "H28",
+              "from": 1993,
+              "to": 1994
+            },
+            {
+              "code": "R71",
+              "from": 1993,
+              "to": 1996
+            },
+            {
+              "code": "PMW",
+              "from": 1993,
+              "to": 1994
+            },
+            {
+              "code": "W32",
+              "from": 1993,
+              "to": 1996
+            },
+            {
+              "code": "Y99",
+              "from": 1994,
+              "to": 1995
+            },
+            {
+              "code": "AC11126",
+              "from": 1995,
+              "to": 1996
+            },
+            {
+              "code": "PRG",
+              "from": 1995,
+              "to": 1995
+            },
+            {
+              "code": "PX2",
+              "from": 1995,
+              "to": 1996
+            },
+            {
+              "code": "AC11179",
+              "from": 1996,
+              "to": 1996
+            },
+            {
+              "code": "AC11182",
+              "from": 1996,
+              "to": 1996
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "monaco",
+      "display_name": "Monaco",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Monaco"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 1977,
+            "to": 1992
+          },
+          "colors": [
+            {
+              "code": "X13",
+              "from": 1987,
+              "to": 1992
+            },
+            {
+              "code": "PE2",
+              "from": 1988,
+              "to": 1991
+            },
+            {
+              "code": "FM9",
+              "from": 1988,
+              "to": 1992
+            },
+            {
+              "code": "AC10812",
+              "from": 1988,
+              "to": 1992
+            },
+            {
+              "code": "AY96HA2",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "KS7",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "KV4",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "PBF",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "AY96HC1",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "PE4",
+              "from": 1991,
+              "to": 1992
+            },
+            {
+              "code": "AY97LP5",
+              "from": 1992,
+              "to": 1992
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sprinter",
+      "display_name": "Sprinter",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Sprinter"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2003,
+            "to": 2009
+          },
+          "colors": [
+            {
+              "code": "ARH",
+              "from": 2003,
+              "to": 2009
+            },
+            {
+              "code": "PB8",
+              "from": 2003,
+              "to": 2007
+            },
+            {
+              "code": "MS2",
+              "from": 2003,
+              "to": 2009
+            },
+            {
+              "code": "XBQ",
+              "from": 2003,
+              "to": 2009
+            },
+            {
+              "code": "PDR",
+              "from": 2003,
+              "to": 2009
+            },
+            {
+              "code": "AY95SW1",
+              "from": 2003,
+              "to": 2009
+            },
+            {
+              "code": "103",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "P01",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "154",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "P07",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "P03",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "PBM",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "PCH",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "P05",
+              "from": 2004,
+              "to": 2007
+            },
+            {
+              "code": "5389",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "P41",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "464",
+              "from": 2004,
+              "to": 2007
+            },
+            {
+              "code": "P02",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "3534",
+              "from": 2004,
+              "to": 2007
+            },
+            {
+              "code": "3548",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "PR4/603",
+              "from": 2004,
+              "to": 2008
+            },
+            {
+              "code": "P04",
+              "from": 2004,
+              "to": 2007
+            },
+            {
+              "code": "708",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "HD3",
+              "from": 2004,
+              "to": 2009
+            },
+            {
+              "code": "212",
+              "from": 2005,
+              "to": 2009
+            },
+            {
+              "code": "224",
+              "from": 2005,
+              "to": 2009
+            },
+            {
+              "code": "P18",
+              "from": 2005,
+              "to": 2009
+            },
+            {
+              "code": "P12",
+              "from": 2005,
+              "to": 2009
+            },
+            {
+              "code": "T92",
+              "from": 2005,
+              "to": 2007
+            },
+            {
+              "code": "PAM",
+              "from": 2007,
+              "to": 2009
+            },
+            {
+              "code": "830",
+              "from": 2007,
+              "to": 2009
+            },
+            {
+              "code": "957",
+              "from": 2007,
+              "to": 2009
+            },
+            {
+              "code": "PAF",
+              "from": 2007,
+              "to": 2009
+            },
+            {
+              "code": "3432",
+              "from": 2008,
+              "to": 2009
+            },
+            {
+              "code": "3603",
+              "from": 2009,
+              "to": 2009
             }
           ]
         }
