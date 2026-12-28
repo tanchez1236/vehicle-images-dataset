@@ -1,0 +1,252 @@
+{
+  "make": "baic",
+  "colors": {
+    "EBR": {
+      "slug": "sea-breeze-blue-matt",
+      "name": "Sea Breeze Blue Matt",
+      "hex": "#668BAB"
+    },
+    "OAL": {
+      "slug": "ore-yellow",
+      "name": "Ore Yellow",
+      "hex": "#DF7409"
+    },
+    "EBQ": {
+      "slug": "sea-breeze-blue",
+      "name": "Sea Breeze Blue",
+      "hex": "#6689A6"
+    },
+    "HBE": {
+      "slug": "moss-green",
+      "name": "Moss Green",
+      "hex": "#6B845C"
+    },
+    "GAU": {
+      "slug": "platinum-grey-matt",
+      "name": "Platinum Grey Matt",
+      "hex": "#555C5E"
+    },
+    "GAT": {
+      "slug": "futuristic-grey",
+      "name": "Futuristic Grey",
+      "hex": "#545657"
+    },
+    "7007M": {
+      "slug": "quantum-blue",
+      "name": "Quantum Blue",
+      "hex": "#004F78"
+    },
+    "5007M": {
+      "slug": "nebula-pink",
+      "name": "Nebula Pink",
+      "hex": "#C5B4AA"
+    },
+    "EG31": {
+      "slug": "bubble-grey",
+      "name": "Bubble Grey",
+      "hex": "#89989E"
+    },
+    "EY30": {
+      "slug": "tech-yellow",
+      "name": "Tech Yellow",
+      "hex": "#A49B29"
+    }
+  },
+  "models": [
+    {
+      "name": "b40-plus",
+      "display_name": "B40 Plus",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "B40 Plus"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "EBR",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "OAL",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "EBQ",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bj30",
+      "display_name": "Bj30",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Bj30"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "HBE",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "GAU",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bj40",
+      "display_name": "Bj40",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Bj40"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "OAL",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "EBQ",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "EBR",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "x35",
+      "display_name": "X35",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "X35"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "GAT",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "7007M",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "5007M",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "x5",
+      "display_name": "X5",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "X5"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "EG31",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "EY30",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "x55",
+      "display_name": "X55",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "X55"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "EY30",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "EG31",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

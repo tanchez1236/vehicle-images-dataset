@@ -1,0 +1,827 @@
+{
+  "make": "jac",
+  "colors": {
+    "JH/C-O-11": {
+      "slug": "cool-black",
+      "name": "Cool Black",
+      "hex": "#0C0C0D"
+    },
+    "ST7": {
+      "slug": "rafi-red",
+      "name": "Rafi Red",
+      "hex": "#611112"
+    },
+    "2002M": {
+      "slug": "youth-green",
+      "name": "Youth Green",
+      "hex": "#AA9B25"
+    },
+    "1002M": {
+      "slug": "streamer-white",
+      "name": "Streamer White",
+      "hex": "#CFD0CC"
+    },
+    "YEL": {
+      "slug": "engineer-yellow",
+      "name": "Engineer Yellow",
+      "hex": "#D77D00"
+    },
+    "B1862": {
+      "slug": "sapphire-blue",
+      "name": "Sapphire Blue",
+      "hex": "#112238"
+    },
+    "ST12": {
+      "slug": "elegant-brown",
+      "name": "Elegant Brown",
+      "hex": "#413630"
+    },
+    "ST5": {
+      "slug": "elegance-white",
+      "name": "Elegance White",
+      "hex": "#E9E7E1"
+    }
+  },
+  "models": [
+    {
+      "name": "e-j7",
+      "display_name": "E J7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "E J7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "e10x",
+      "display_name": "E10x",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "E10x"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "2002M",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "han-tu",
+      "display_name": "Han Tu",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Han Tu"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1002M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "YEL",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "j7",
+      "display_name": "J7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "J7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "B1862",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jac-4",
+      "display_name": "Jac 4",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jac 4"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "ST12",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jac-6",
+      "display_name": "Jac 6",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jac 6"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jac-8",
+      "display_name": "Jac 8",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jac 8"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jiang-huai-ic5",
+      "display_name": "Jiang Huai Ic5",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jiang Huai Ic5"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jiang-huai-x8",
+      "display_name": "Jiang Huai X8",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jiang Huai X8"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jiayue-x7",
+      "display_name": "Jiayue X7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jiayue X7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "B1862",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "js4",
+      "display_name": "Js4",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Js4"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "ST12",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "js6",
+      "display_name": "Js6",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Js6"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "js8-pro",
+      "display_name": "Js8 Pro",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Js8 Pro"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "m4",
+      "display_name": "M4",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "M4"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "refine",
+      "display_name": "Refine",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Refine"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2003,
+            "to": 2024
+          },
+          "colors": [
+            {
+              "code": "B1862",
+              "from": 2003,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "s2",
+      "display_name": "S2",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "S2"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "ST5",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "s3",
+      "display_name": "S3",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "S3"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "ST5",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sei-2",
+      "display_name": "Sei 2",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Sei 2"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "ST5",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sei-7-pro",
+      "display_name": "Sei 7 Pro",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Sei 7 Pro"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "B1862",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "si-hao-a5",
+      "display_name": "Si Hao A5",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Si Hao A5"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "B1862",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "si-hao-qx",
+      "display_name": "Si Hao Qx",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Si Hao Qx"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "si-hao-x4",
+      "display_name": "Si Hao X4",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Si Hao X4"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "ST12",
+              "from": 2023,
+              "to": 2024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "si-hao-x8",
+      "display_name": "Si Hao X8",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Si Hao X8"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "B1862",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "t6",
+      "display_name": "T6",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "T6"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2023,
+              "to": 2024
+            },
+            {
+              "code": "1002M",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "YEL",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "t8",
+      "display_name": "T8",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "T8"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "1002M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "ST7",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "t9",
+      "display_name": "T9",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "T9"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "JH/C-O-11",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "YEL",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "1002M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "ST7",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

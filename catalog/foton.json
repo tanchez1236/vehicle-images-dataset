@@ -1,0 +1,107 @@
+{
+  "make": "foton",
+  "colors": {
+    "8001M": {
+      "slug": "star-silver",
+      "name": "Star Silver",
+      "hex": "#9D9FA0"
+    },
+    "0016": {
+      "slug": "teste2",
+      "name": "Teste2",
+      "hex": "#030303"
+    },
+    "0015": {
+      "slug": "foton-vermelho-tld",
+      "name": "Foton Vermelho TLD",
+      "hex": "#6E0908"
+    },
+    "TKHB7049": {
+      "slug": "sands-red",
+      "name": "Sands Red",
+      "hex": "#521212"
+    }
+  },
+  "models": [
+    {
+      "name": "tunland",
+      "display_name": "Tunland",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Tunland"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2014,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "8001M",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "0016",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "0015",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "TKHB7049",
+              "from": 2014,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "view",
+      "display_name": "View",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "View"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2014,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "8001M",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "0016",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "0015",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "TKHB7049",
+              "from": 2014,
+              "to": 2014
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

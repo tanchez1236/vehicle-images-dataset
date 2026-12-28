@@ -1,0 +1,567 @@
+{
+  "make": "haval",
+  "colors": {
+    "98": {
+      "slug": "simple-white",
+      "name": "Simple White",
+      "hex": "#DCE2DF"
+    },
+    "N1": {
+      "slug": "black",
+      "name": "Black",
+      "hex": "#030303"
+    },
+    "8M": {
+      "slug": "glittering-black",
+      "name": "Glittering Black",
+      "hex": "#070506"
+    },
+    "1Y": {
+      "slug": "mars-red",
+      "name": "Mars Red",
+      "hex": "#51090B"
+    },
+    "9C": {
+      "slug": "hamilton-white",
+      "name": "Hamilton White",
+      "hex": "#D3D5D1"
+    },
+    "8T": {
+      "slug": "sun-black",
+      "name": "Sun Black",
+      "hex": "#020304"
+    },
+    "C0C": {
+      "slug": "moon-grey",
+      "name": "Moon Grey",
+      "hex": "#595E5C"
+    },
+    "BP": {
+      "slug": "pittsburgh-silver",
+      "name": "Pittsburgh Silver",
+      "hex": "#7A8083"
+    },
+    "6Y": {
+      "slug": "swarovski-blue",
+      "name": "Swarovski Blue",
+      "hex": "#002957"
+    },
+    "F3": {
+      "slug": "ayers-grey",
+      "name": "Ayers Grey",
+      "hex": "#656668"
+    },
+    "9F": {
+      "slug": "white",
+      "name": "White",
+      "hex": "#B3B3B2"
+    },
+    "D6": {
+      "slug": "cocoa-brown",
+      "name": "Cocoa Brown",
+      "hex": "#3F342E"
+    },
+    "KU": {
+      "slug": "advanced-grey",
+      "name": "Advanced Grey",
+      "hex": "#4C5864"
+    },
+    "FM": {
+      "slug": "messiah-brown",
+      "name": "Messiah Brown",
+      "hex": "#36130A"
+    },
+    "4Y": {
+      "slug": "energy-green",
+      "name": "Energy Green",
+      "hex": "#5E7985"
+    },
+    "HB": {
+      "slug": "sky-blue",
+      "name": "Sky Blue",
+      "hex": "#256989"
+    },
+    "4Z": {
+      "slug": "playground-green",
+      "name": "Playground Green",
+      "hex": "#6C6C23"
+    },
+    "FB": {
+      "slug": "light-ayers-grey",
+      "name": "Light Ayers Grey",
+      "hex": "#62666A"
+    }
+  },
+  "models": [
+    {
+      "name": "dargo",
+      "display_name": "Dargo",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dargo"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "N1",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "8M",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "1Y",
+              "from": 2022,
+              "to": 2025
+            },
+            {
+              "code": "9C",
+              "from": 2022,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dargo-mk2",
+      "display_name": "Dargo Mk2",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dargo Mk2"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "8T",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "9C",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "C0C",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dargo-plus",
+      "display_name": "Dargo Plus",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dargo Plus"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "9C",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "N1",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h2",
+      "display_name": "H2",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "H2"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "BP",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "N1",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "8M",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "98",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "6Y",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "1Y",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "F3",
+              "from": 2021,
+              "to": 2022
+            },
+            {
+              "code": "9F",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "D6",
+              "from": 2021,
+              "to": 2023
+            },
+            {
+              "code": "9C",
+              "from": 2021,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h5",
+      "display_name": "H5",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "H5"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "N1",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "C0C",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h6",
+      "display_name": "H6",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "H6"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "KU",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "6Y",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "F3",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "8T",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "8M",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "FM",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "4Y",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "9C",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "HB",
+              "from": 2023,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h6l",
+      "display_name": "H6l",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "H6l"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2026,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "8T",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "9C",
+              "from": 2026,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h7",
+      "display_name": "H7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "H7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "8T",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "C0C",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "9C",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h9",
+      "display_name": "H9",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "H9"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "9C",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "N1",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "8M",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "BP",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "F3",
+              "from": 2021,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jolion",
+      "display_name": "Jolion",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Jolion"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2021,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "HB",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "F3",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "8T",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "1Y",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "4Z",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "9C",
+              "from": 2021,
+              "to": 2026
+            },
+            {
+              "code": "FB",
+              "from": 2022,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "menglong",
+      "display_name": "Menglong",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Menglong"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "C0C",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "N1",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "9C",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

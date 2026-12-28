@@ -1,0 +1,1722 @@
+{
+  "make": "byd",
+  "colors": {
+    "WAC": {
+      "slug": "bright-silver",
+      "name": "Bright Silver",
+      "hex": "#6C6F72"
+    },
+    "00AN": {
+      "slug": "space-black",
+      "name": "Space Black",
+      "hex": "#010202"
+    },
+    "HAN": {
+      "slug": "climbing-grey",
+      "name": "Climbing Grey",
+      "hex": "#4D5154"
+    },
+    "HCJ": {
+      "slug": "urdu-misty-green",
+      "name": "Urdu Misty Green",
+      "hex": "#A1A18E"
+    },
+    "UA6": {
+      "slug": "exploration-green",
+      "name": "Exploration Green",
+      "hex": "#5B6255"
+    },
+    "HA4": {
+      "slug": "time-grey",
+      "name": "Time Grey",
+      "hex": "#4F5358"
+    },
+    "LAP": {
+      "slug": "surfing-blue",
+      "name": "Surfing Blue",
+      "hex": "#003C57"
+    },
+    "RA5": {
+      "slug": "parkour-red",
+      "name": "Parkour Red",
+      "hex": "#6B0007"
+    },
+    "C9": {
+      "slug": "groovy-purple",
+      "name": "Groovy Purple",
+      "hex": "#525564"
+    },
+    "YB1": {
+      "slug": "cheese-yellow",
+      "name": "Cheese Yellow",
+      "hex": "#DED7C1"
+    },
+    "HBG": {
+      "slug": "warm-white",
+      "name": "Warm White",
+      "hex": "#C3BEB0"
+    },
+    "B1": {
+      "slug": "delan-black",
+      "name": "Delan Black",
+      "hex": "#0B0A09"
+    },
+    "UA5": {
+      "slug": "sprout-green",
+      "name": "Sprout Green",
+      "hex": "#CCC93C"
+    },
+    "UT": {
+      "slug": "rustle-green",
+      "name": "Rustle Green",
+      "hex": "#6FA021"
+    },
+    "YAK": {
+      "slug": "honey-orange",
+      "name": "Honey Orange",
+      "hex": "#A52A00"
+    },
+    "DGP": {
+      "slug": "dolphin-pearl-grey",
+      "name": "Dolphin Pearl Grey",
+      "hex": "#A1A5AC"
+    },
+    "HB5": {
+      "slug": "atlantis-grey",
+      "name": "Atlantis Grey",
+      "hex": "#2F3844"
+    },
+    "CA2": {
+      "slug": "amethyst-purple",
+      "name": "Amethyst Purple",
+      "hex": "#8488A1"
+    },
+    "LAT": {
+      "slug": "arctic-blue",
+      "name": "Arctic Blue",
+      "hex": "#708493"
+    },
+    "RA6": {
+      "slug": "peach-pink",
+      "name": "Peach Pink",
+      "hex": "#B8A29C"
+    },
+    "5014M": {
+      "slug": "blush-pink",
+      "name": "Blush Pink",
+      "hex": "#A42349"
+    },
+    "EY": {
+      "slug": "quantum-silver",
+      "name": "Quantum Silver",
+      "hex": "#9C9FA1"
+    },
+    "JD": {
+      "slug": "sunrise-gold",
+      "name": "Sunrise Gold",
+      "hex": "#90775E"
+    },
+    "UAN": {
+      "slug": "hermes-green-matt",
+      "name": "Hermes Green Matt",
+      "hex": "#556466"
+    },
+    "HCH": {
+      "slug": "gauze-grey",
+      "name": "Gauze Grey",
+      "hex": "#92918D"
+    },
+    "7008M": {
+      "slug": "icelandic-blue",
+      "name": "Icelandic Blue",
+      "hex": "#7F9599"
+    },
+    "4001M": {
+      "slug": "vibrant-orange",
+      "name": "Vibrant Orange",
+      "hex": "#742506"
+    },
+    "LBL": {
+      "slug": "misty-blue",
+      "name": "Misty Blue",
+      "hex": "#94AFB9"
+    },
+    "LAY": {
+      "slug": "sea-blue",
+      "name": "Sea Blue",
+      "hex": "#131B23"
+    },
+    "2003M": {
+      "slug": "assyrian-yellow",
+      "name": "Assyrian Yellow",
+      "hex": "#E0982B"
+    },
+    "6007M": {
+      "slug": "dolomiti-green",
+      "name": "Dolomiti Green",
+      "hex": "#A4A290"
+    },
+    "LAU": {
+      "slug": "hella-blue",
+      "name": "Hella Blue",
+      "hex": "#7A969C"
+    },
+    "R2": {
+      "slug": "falan-red",
+      "name": "Falan Red",
+      "hex": "#AD0000"
+    },
+    "B7818": {
+      "slug": "athens-silver",
+      "name": "Athens Silver",
+      "hex": "#989A95"
+    },
+    "LBK": {
+      "slug": "space-blue",
+      "name": "Space Blue",
+      "hex": "#214361"
+    },
+    "UAM": {
+      "slug": "hermes-green",
+      "name": "Hermes Green",
+      "hex": "#526164"
+    },
+    "4002M": {
+      "slug": "magic-orange",
+      "name": "Magic Orange",
+      "hex": "#752500"
+    },
+    "UAZ": {
+      "slug": "emerald-green",
+      "name": "Emerald Green",
+      "hex": "#030D11"
+    },
+    "2002M": {
+      "slug": "emerald-yellow",
+      "name": "Emerald Yellow",
+      "hex": "#86720D"
+    },
+    "LBS": {
+      "slug": "glacier-blue",
+      "name": "Glacier Blue",
+      "hex": "#47697D"
+    },
+    "WA2": {
+      "slug": "white-pearl",
+      "name": "White Pearl",
+      "hex": "#D1D4D8"
+    },
+    "HB4": {
+      "slug": "indigo-grey",
+      "name": "Indigo Grey",
+      "hex": "#8B9092"
+    },
+    "K7": {
+      "slug": "empire-red",
+      "name": "Empire Red",
+      "hex": "#5F0008"
+    },
+    "UV": {
+      "slug": "sky-blue",
+      "name": "Sky Blue",
+      "hex": "#738995"
+    },
+    "LAL": {
+      "slug": "wisdom-blue",
+      "name": "Wisdom Blue",
+      "hex": "#001E3A"
+    },
+    "FM": {
+      "slug": "inkstick-blue",
+      "name": "Inkstick Blue",
+      "hex": "#07101E"
+    },
+    "CAC": {
+      "slug": "porcelain-purple",
+      "name": "Porcelain Purple",
+      "hex": "#1B181C"
+    },
+    "LBW": {
+      "slug": "shadow-cyan",
+      "name": "Shadow Cyan",
+      "hex": "#8C989C"
+    },
+    "AAP": {
+      "slug": "obsidian-black",
+      "name": "Obsidian Black",
+      "hex": "#040404"
+    },
+    "HAZ": {
+      "slug": "hazy-grey",
+      "name": "Hazy Grey",
+      "hex": "#898582"
+    },
+    "UY": {
+      "slug": "shadow-green",
+      "name": "Shadow Green",
+      "hex": "#697265"
+    },
+    "CA3": {
+      "slug": "wine-red",
+      "name": "Wine Red",
+      "hex": "#493237"
+    },
+    "HB6": {
+      "slug": "atlantis-grey-matt",
+      "name": "Atlantis Grey Matt",
+      "hex": "#37434F"
+    },
+    "A3": {
+      "slug": "silver-sand-black",
+      "name": "Silver Sand Black",
+      "hex": "#0A0E13"
+    },
+    "DN": {
+      "slug": "mountain-grey",
+      "name": "Mountain Grey",
+      "hex": "#30363C"
+    },
+    "CA7": {
+      "slug": "argyle-purple",
+      "name": "Argyle Purple",
+      "hex": "#5A6879"
+    }
+  },
+  "models": [
+    {
+      "name": "atto-2",
+      "display_name": "Atto 2",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Atto 2"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WAC",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HAN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HCJ",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "atto-3",
+      "display_name": "Atto 3",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Atto 3"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "HAN",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "UA6",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "LAP",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "RA5",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "C9",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2022,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dolphin",
+      "display_name": "Dolphin",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dolphin"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "YB1",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HBG",
+              "from": 2024,
+              "to": 2025
+            },
+            {
+              "code": "B1",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "UA5",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "UT",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "LAP",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "YAK",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "DGP",
+              "from": 2024,
+              "to": 2024
+            },
+            {
+              "code": "HB5",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HAN",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "CA2",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dolphin-mini",
+      "display_name": "Dolphin Mini",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dolphin Mini"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "B1",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "UA5",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "LAT",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "RA6",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dolphin-surf",
+      "display_name": "Dolphin Surf",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Dolphin Surf"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "UA5",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "B1",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "LAT",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "RA6",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "e2",
+      "display_name": "E2",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "E2"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "HA4",
+              "from": 2023,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "f3",
+      "display_name": "F3",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "F3"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2006,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "5014M",
+              "from": 2026,
+              "to": 2026
+            },
+            {
+              "code": "EY",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "JD",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "UAN",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HCH",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "7008M",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "4001M",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "HAN",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "LBL",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "LAY",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "2003M",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "6007M",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "LAU",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "R2",
+              "from": 2009,
+              "to": 2026
+            },
+            {
+              "code": "B7818",
+              "from": 2006,
+              "to": 2006
+            },
+            {
+              "code": "LBK",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "UAM",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "4002M",
+              "from": 2017,
+              "to": 2017
+            },
+            {
+              "code": "UAZ",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "2002M",
+              "from": 2016,
+              "to": 2016
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fang-cheng-bao-5",
+      "display_name": "Fang Cheng Bao 5",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Fang Cheng Bao 5"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2023
+          },
+          "colors": [
+            {
+              "code": "LBS",
+              "from": 2023,
+              "to": 2023
+            },
+            {
+              "code": "HCJ",
+              "from": 2023,
+              "to": 2023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fang-cheng-bao-ti3",
+      "display_name": "Fang Cheng Bao Ti3",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Fang Cheng Bao Ti3"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "haishi-07",
+      "display_name": "Haishi 07",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Haishi 07"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HB4",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "han",
+      "display_name": "Han",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Han"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2018,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "B1",
+              "from": 2022,
+              "to": 2023
+            },
+            {
+              "code": "WA2",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "K7",
+              "from": 2018,
+              "to": 2026
+            },
+            {
+              "code": "UV",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "LAL",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "king",
+      "display_name": "King",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "King"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "FM",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "m9",
+      "display_name": "M9",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "M9"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "qin-l",
+      "display_name": "Qin L",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Qin L"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "CAC",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "qin-plus",
+      "display_name": "Qin Plus",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Qin Plus"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "LBW",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "WA2",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "FM",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "seagull",
+      "display_name": "Seagull",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Seagull"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "B1",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "UA5",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "LAT",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "RA6",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "seal",
+      "display_name": "Seal",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Seal"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HB4",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "LAT",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "AAP",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HAZ",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "UY",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "CA3",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HB6",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "seal-07",
+      "display_name": "Seal 07",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Seal 07"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "CA3",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "AAP",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "seal-u",
+      "display_name": "Seal U",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Seal U"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "B1",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "WA2",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HAZ",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "K7",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "UV",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sealion-05-ev",
+      "display_name": "Sealion 05 Ev",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Sealion 05 Ev"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "HBG",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sealion-7",
+      "display_name": "Sealion 7",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Sealion 7"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HB4",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "shark",
+      "display_name": "Shark",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Shark"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "HB5",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "AAP",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HCJ",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "song-l",
+      "display_name": "Song L",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Song L"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "song-plus",
+      "display_name": "Song Plus",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Song Plus"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "B1",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "WA2",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "K7",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HAZ",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "UV",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2023,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "song-pro",
+      "display_name": "Song Pro",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Song Pro"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2023,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "LBW",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "WA2",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "B1",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HAZ",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2023,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tang",
+      "display_name": "Tang",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Tang"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "A3",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "WA2",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "FM",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "DN",
+              "from": 2022,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tang-l",
+      "display_name": "Tang L",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Tang L"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "u9",
+      "display_name": "U9",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "U9"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2025
+          },
+          "colors": [
+            {
+              "code": "CA7",
+              "from": 2025,
+              "to": 2025
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "xia",
+      "display_name": "Xia",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Xia"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2025,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "WA2",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HB5",
+              "from": 2025,
+              "to": 2025
+            },
+            {
+              "code": "CAC",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "yuan-plus",
+      "display_name": "Yuan Plus",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Yuan Plus"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2022,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "LAP",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "HAN",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "HA4",
+              "from": 2024,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "UA6",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "RA5",
+              "from": 2022,
+              "to": 2026
+            },
+            {
+              "code": "C9",
+              "from": 2025,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "yuan-pro",
+      "display_name": "Yuan Pro",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Yuan Pro"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "00AN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HAN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HCJ",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "yuan-up",
+      "display_name": "Yuan Up",
+      "aliases": [],
+      "alias_status": {},
+      "market_names": {
+        "GT": "Yuan Up"
+      },
+      "generations": [
+        {
+          "name": "1g",
+          "years": {
+            "from": 2024,
+            "to": 2026
+          },
+          "colors": [
+            {
+              "code": "HAN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "00AN",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "WAC",
+              "from": 2025,
+              "to": 2026
+            },
+            {
+              "code": "HCJ",
+              "from": 2024,
+              "to": 2026
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
